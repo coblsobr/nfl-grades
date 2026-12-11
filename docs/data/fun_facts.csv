@@ -70,7 +70,7 @@ id,season,cat,icon,title,text,team
 2025-14,2025,Games,🎆,Highest-scoring team game,"DET put up 52 points on CHI in Week 2, the most by any team this season.",DET
 2025-15,2025,Games,💨,Biggest blowout,"MIN beat CIN 48-10 in Week 3, a 38-point win.",MIN
 2025-16,2025,Games,😰,Cardiac kids,"CAR has won 6 games by 3 points or fewer, the most nail-biter wins in the league.",CAR
-2025-17,2025,Players,🔥,Most dominant games,"Bijan Robinson (RB, ATL) has ranked top 3 at his position in 6 games, the most in the league.",ATL
+2025-17,2025,Players,🔥,Most dominant games,"Puka Nacua (WR, LA) has ranked top 3 at his position in 7 games, the most in the league.",LA
 2025-18,2025,Players,📏,Mr. Consistent,"Micah Parsons (edge rusher, GB) hasn't had an off week: his worst game still ranked #30 of 110 at his position.",GB
 2025-19,2025,Players,📈,Heating up,"Ray Davis (RB, BUF) went from beating 12% of his position each week early on to beating 76% since Week 10.",BUF
 2025-20,2025,Players,💥,Pressure machine,Myles Garrett (CLE) leads the league with 53 QB pressures.,CLE
@@ -98,7 +98,7 @@ id,season,cat,icon,title,text,team
 2026-15,2026,Games,💨,Biggest blowout,"JAX beat IND 42-7 in Week 8, a 35-point win.",JAX
 2026-16,2026,Games,😰,Cardiac kids,"CLE has won 5 games by 3 points or fewer, the most nail-biter wins in the league.",CLE
 2026-17,2026,Players,🔥,Most dominant games,"Jaxon Smith-Njigba (WR, SEA) has ranked top 3 at his position in 6 games, the most in the league.",SEA
-2026-18,2026,Players,📏,Mr. Consistent,"Puka Nacua (WR, LA) hasn't had an off week: his worst game still ranked #26 of 99 at his position.",LA
+2026-18,2026,Players,📏,Mr. Consistent,"Puka Nacua (WR, LA) hasn't had an off week: his worst game still ranked #26 of 100 at his position.",LA
 2026-19,2026,Players,📈,Heating up,"Ben Sinnott (TE, WAS) went from beating 11% of his position each week early on to beating 82% since Week 7.",WAS
 2026-20,2026,Players,💥,Pressure machine,Greg Rousseau (BUF) leads the league with 42 QB pressures.,BUF
 2026-21,2026,Players,🧲,Ballhawk,"Xavier McKinney (GB) has 7 interceptions, more than anyone.",GB
@@ -106,4 +106,4 @@ id,season,cat,icon,title,text,team
 2026-23,2026,Players,🌀,Hard to bring down,"Jaylen Warren (PIT) has broken 27 tackles, the most of any player.",PIT
 2026-24,2026,Players,🦵,Longest field goal,Tyler Loop (BAL) hit the season's longest field goal: 64 yards.,BAL
 2026-25,2026,Players,🏃,YAC king,Jahmyr Gibbs (DET) and 1 other player share the league lead with 504 yards after the catch.,DET
-2026-26,2026,Players,🚫,Nobody throws at him,"Joey Porter Jr. (DAL) is targeted once every 25 snaps, the least of any starting corner.",DAL
+2026-26,2026,Players,🚫,Nobody throws at him,"Joey Porter Jr. (DAL) is targeted once every 23 snaps, the least of any starting corner.",DAL
