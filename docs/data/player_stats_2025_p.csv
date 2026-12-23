@@ -4,7 +4,7 @@ C|00-0032383|1,C,00-0032383,1,Starts (50%+ of snaps),5,,
 C|00-0032383|2,C,00-0032383,2,Offensive snaps,329,39,64
 C|00-0032383|3,C,00-0032383,3,Penalties,1,,
 C|00-0032383|4,C,00-0032383,4,Penalty yards,5,,
-C|00-0032383|100,C,00-0032383,100,"Pressures allowed vs expected, per 100 pass snaps (20% of grade)",-0.3,23,43
+C|00-0032383|100,C,00-0032383,100,"Pressures allowed vs expected, per 100 pass snaps (20% of grade)",-0.3,25,43
 C|00-0032383|101,C,00-0032383,101,Run success through his gaps vs expected (20% of grade),2.5%,7,43
 C|00-0032383|102,C,00-0032383,102,Run EPA through his gaps vs expected (15% of grade),0.031,11,43
 C|00-0032383|103,C,00-0032383,103,Penalty rate per snap (30% of grade),0.4%,27,43
@@ -22,7 +22,7 @@ C|00-0032445|1,C,00-0032445,1,Starts (50%+ of snaps),17,,
 C|00-0032445|2,C,00-0032445,2,Offensive snaps,"1,111",9,64
 C|00-0032445|3,C,00-0032445,3,Penalties,4,,
 C|00-0032445|4,C,00-0032445,4,Penalty yards,25,,
-C|00-0032445|100,C,00-0032445,100,"Pressures allowed vs expected, per 100 pass snaps (20% of grade)",-0.3,25,43
+C|00-0032445|100,C,00-0032445,100,"Pressures allowed vs expected, per 100 pass snaps (20% of grade)",-0.3,23,43
 C|00-0032445|101,C,00-0032445,101,Run success through his gaps vs expected (20% of grade),0.1%,24,43
 C|00-0032445|102,C,00-0032445,102,Run EPA through his gaps vs expected (15% of grade),0.024,13,43
 C|00-0032445|103,C,00-0032445,103,Penalty rate per snap (30% of grade),0.3%,21,43
@@ -67,7 +67,7 @@ C|00-0034114|1,C,00-0034114,1,Starts (50%+ of snaps),20,,
 C|00-0034114|2,C,00-0034114,2,Offensive snaps,"1,335",2,64
 C|00-0034114|3,C,00-0034114,3,Penalties,3,,
 C|00-0034114|4,C,00-0034114,4,Penalty yards,25,,
-C|00-0034114|100,C,00-0034114,100,"Pressures allowed vs expected, per 100 pass snaps (20% of grade)",-0.3,16,43
+C|00-0034114|100,C,00-0034114,100,"Pressures allowed vs expected, per 100 pass snaps (20% of grade)",-0.3,17,43
 C|00-0034114|101,C,00-0034114,101,Run success through his gaps vs expected (20% of grade),2.5%,8,43
 C|00-0034114|102,C,00-0034114,102,Run EPA through his gaps vs expected (15% of grade),0.004,21,43
 C|00-0034114|103,C,00-0034114,103,Penalty rate per snap (30% of grade),0.3%,13,43
@@ -364,7 +364,7 @@ C|00-0038571|1,C,00-0038571,1,Starts (50%+ of snaps),6,,
 C|00-0038571|2,C,00-0038571,2,Offensive snaps,339,38,64
 C|00-0038571|3,C,00-0038571,3,Penalties,2,,
 C|00-0038571|4,C,00-0038571,4,Penalty yards,20,,
-C|00-0038571|100,C,00-0038571,100,"Pressures allowed vs expected, per 100 pass snaps (20% of grade)",-0.3,17,43
+C|00-0038571|100,C,00-0038571,100,"Pressures allowed vs expected, per 100 pass snaps (20% of grade)",-0.3,16,43
 C|00-0038571|101,C,00-0038571,101,Run success through his gaps vs expected (20% of grade),2.0%,10,43
 C|00-0038571|102,C,00-0038571,102,Run EPA through his gaps vs expected (15% of grade),0.041,5,43
 C|00-0038571|103,C,00-0038571,103,Penalty rate per snap (30% of grade),0.3%,26,43
@@ -463,7 +463,7 @@ C|00-0039446|1,C,00-0039446,1,Starts (50%+ of snaps),0,,
 C|00-0039446|2,C,00-0039446,2,Offensive snaps,0,50,64
 C|00-0039446|3,C,00-0039446,3,Penalties,0,,
 C|00-0039446|4,C,00-0039446,4,Penalty yards,0,,
-C|00-0039446|100,C,00-0039446,100,"Pressures allowed vs expected, per 100 pass snaps (20% of grade)",-0.2,26,43
+C|00-0039446|100,C,00-0039446,100,"Pressures allowed vs expected, per 100 pass snaps (20% of grade)",-0.2,27,43
 C|00-0039446|101,C,00-0039446,101,Run success through his gaps vs expected (20% of grade),0.6%,21,43
 C|00-0039446|102,C,00-0039446,102,Run EPA through his gaps vs expected (15% of grade),0.012,19,43
 C|00-0039446|103,C,00-0039446,103,Penalty rate per snap (30% of grade),0.4%,33,43
@@ -15359,7 +15359,7 @@ OG|00-0034495|1,OG,00-0034495,1,Starts (50%+ of snaps),11,,
 OG|00-0034495|2,OG,00-0034495,2,Offensive snaps,770,49,134
 OG|00-0034495|3,OG,00-0034495,3,Penalties,4,,
 OG|00-0034495|4,OG,00-0034495,4,Penalty yards,28,,
-OG|00-0034495|100,OG,00-0034495,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.3,29,85
+OG|00-0034495|100,OG,00-0034495,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.3,28,85
 OG|00-0034495|101,OG,00-0034495,101,Run success through his gaps vs expected (20% of grade),-2.9%,76,85
 OG|00-0034495|102,OG,00-0034495,102,Penalty rate per snap (20% of grade),0.4%,52,85
 OG|00-0034668|0,OG,00-0034668,0,Games,17,,
@@ -15367,7 +15367,7 @@ OG|00-0034668|1,OG,00-0034668,1,Starts (50%+ of snaps),1,,
 OG|00-0034668|2,OG,00-0034668,2,Offensive snaps,60,99,134
 OG|00-0034668|3,OG,00-0034668,3,Penalties,2,,
 OG|00-0034668|4,OG,00-0034668,4,Penalty yards,15,,
-OG|00-0034668|100,OG,00-0034668,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.4,23,85
+OG|00-0034668|100,OG,00-0034668,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.4,24,85
 OG|00-0034668|101,OG,00-0034668,101,Run success through his gaps vs expected (20% of grade),3.5%,4,85
 OG|00-0034668|102,OG,00-0034668,102,Penalty rate per snap (20% of grade),1.1%,86,85
 OG|00-0034978|0,OG,00-0034978,0,Games,10,,
@@ -15447,7 +15447,7 @@ OG|00-0035743|1,OG,00-0035743,1,Starts (50%+ of snaps),6,,
 OG|00-0035743|2,OG,00-0035743,2,Offensive snaps,363,72,134
 OG|00-0035743|3,OG,00-0035743,3,Penalties,3,,
 OG|00-0035743|4,OG,00-0035743,4,Penalty yards,25,,
-OG|00-0035743|100,OG,00-0035743,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.1,46,85
+OG|00-0035743|100,OG,00-0035743,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.1,47,85
 OG|00-0035743|101,OG,00-0035743,101,Run success through his gaps vs expected (20% of grade),-2.9%,79,85
 OG|00-0035743|102,OG,00-0035743,102,Penalty rate per snap (20% of grade),0.7%,80,85
 OG|00-0035764|0,OG,00-0035764,0,Games,0,,
@@ -15487,7 +15487,7 @@ OG|00-0036246|1,OG,00-0036246,1,Starts (50%+ of snaps),16,,
 OG|00-0036246|2,OG,00-0036246,2,Offensive snaps,"1,094",14,134
 OG|00-0036246|3,OG,00-0036246,3,Penalties,4,,
 OG|00-0036246|4,OG,00-0036246,4,Penalty yards,22,,
-OG|00-0036246|100,OG,00-0036246,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.4,17,85
+OG|00-0036246|100,OG,00-0036246,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.4,18,85
 OG|00-0036246|101,OG,00-0036246,101,Run success through his gaps vs expected (20% of grade),1.9%,12,85
 OG|00-0036246|102,OG,00-0036246,102,Penalty rate per snap (20% of grade),0.3%,31,85
 OG|00-0036258|0,OG,00-0036258,0,Games,19,,
@@ -15535,7 +15535,7 @@ OG|00-0036339|1,OG,00-0036339,1,Starts (50%+ of snaps),16,,
 OG|00-0036339|2,OG,00-0036339,2,Offensive snaps,"1,025",28,134
 OG|00-0036339|3,OG,00-0036339,3,Penalties,3,,
 OG|00-0036339|4,OG,00-0036339,4,Penalty yards,20,,
-OG|00-0036339|100,OG,00-0036339,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.4,22,85
+OG|00-0036339|100,OG,00-0036339,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.4,21,85
 OG|00-0036339|101,OG,00-0036339,101,Run success through his gaps vs expected (20% of grade),3.3%,5,85
 OG|00-0036339|102,OG,00-0036339,102,Penalty rate per snap (20% of grade),0.2%,23,85
 OG|00-0036354|0,OG,00-0036354,0,Games,0,,
@@ -15567,7 +15567,7 @@ OG|00-0036408|1,OG,00-0036408,1,Starts (50%+ of snaps),13,,
 OG|00-0036408|2,OG,00-0036408,2,Offensive snaps,856,42,134
 OG|00-0036408|3,OG,00-0036408,3,Penalties,4,,
 OG|00-0036408|4,OG,00-0036408,4,Penalty yards,24,,
-OG|00-0036408|100,OG,00-0036408,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.4,18,85
+OG|00-0036408|100,OG,00-0036408,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.4,17,85
 OG|00-0036408|101,OG,00-0036408,101,Run success through his gaps vs expected (20% of grade),-4.1%,83,85
 OG|00-0036408|102,OG,00-0036408,102,Penalty rate per snap (20% of grade),0.4%,45,85
 OG|00-0036417|0,OG,00-0036417,0,Games,17,,
@@ -15735,7 +15735,7 @@ OG|00-0037243|1,OG,00-0037243,1,Starts (50%+ of snaps),16,,
 OG|00-0037243|2,OG,00-0037243,2,Offensive snaps,"1,109",13,134
 OG|00-0037243|3,OG,00-0037243,3,Penalties,7,,
 OG|00-0037243|4,OG,00-0037243,4,Penalty yards,50,,
-OG|00-0037243|100,OG,00-0037243,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.3,28,85
+OG|00-0037243|100,OG,00-0037243,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.3,29,85
 OG|00-0037243|101,OG,00-0037243,101,Run success through his gaps vs expected (20% of grade),0.8%,33,85
 OG|00-0037243|102,OG,00-0037243,102,Penalty rate per snap (20% of grade),0.6%,75,85
 OG|00-0037255|0,OG,00-0037255,0,Games,15,,
@@ -15823,7 +15823,7 @@ OG|00-0038118|1,OG,00-0038118,1,Starts (50%+ of snaps),17,,
 OG|00-0038118|2,OG,00-0038118,2,Offensive snaps,"1,011",30,134
 OG|00-0038118|3,OG,00-0038118,3,Penalties,3,,
 OG|00-0038118|4,OG,00-0038118,4,Penalty yards,20,,
-OG|00-0038118|100,OG,00-0038118,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.1,47,85
+OG|00-0038118|100,OG,00-0038118,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.1,46,85
 OG|00-0038118|101,OG,00-0038118,101,Run success through his gaps vs expected (20% of grade),0.4%,40,85
 OG|00-0038118|102,OG,00-0038118,102,Penalty rate per snap (20% of grade),0.3%,36,85
 OG|00-0038131|0,OG,00-0038131,0,Games,16,,
@@ -15855,7 +15855,7 @@ OG|00-0038548|1,OG,00-0038548,1,Starts (50%+ of snaps),19,,
 OG|00-0038548|2,OG,00-0038548,2,Offensive snaps,"1,270",4,134
 OG|00-0038548|3,OG,00-0038548,3,Penalties,1,,
 OG|00-0038548|4,OG,00-0038548,4,Penalty yards,10,,
-OG|00-0038548|100,OG,00-0038548,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.4,21,85
+OG|00-0038548|100,OG,00-0038548,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.4,22,85
 OG|00-0038548|101,OG,00-0038548,101,Run success through his gaps vs expected (20% of grade),4.3%,3,85
 OG|00-0038548|102,OG,00-0038548,102,Penalty rate per snap (20% of grade),0.1%,5,85
 OG|00-0038569|0,OG,00-0038569,0,Games,0,,
@@ -15895,7 +15895,7 @@ OG|00-0038645|1,OG,00-0038645,1,Starts (50%+ of snaps),4,,
 OG|00-0038645|2,OG,00-0038645,2,Offensive snaps,388,71,134
 OG|00-0038645|3,OG,00-0038645,3,Penalties,2,,
 OG|00-0038645|4,OG,00-0038645,4,Penalty yards,15,,
-OG|00-0038645|100,OG,00-0038645,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.4,20,85
+OG|00-0038645|100,OG,00-0038645,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.4,19,85
 OG|00-0038645|101,OG,00-0038645,101,Run success through his gaps vs expected (20% of grade),1.5%,20,85
 OG|00-0038645|102,OG,00-0038645,102,Penalty rate per snap (20% of grade),0.3%,35,85
 OG|00-0038731|0,OG,00-0038731,0,Games,16,,
@@ -16239,7 +16239,7 @@ OG|00-0040245|1,OG,00-0040245,1,Starts (50%+ of snaps),7,,
 OG|00-0040245|2,OG,00-0040245,2,Offensive snaps,455,66,134
 OG|00-0040245|3,OG,00-0040245,3,Penalties,3,,
 OG|00-0040245|4,OG,00-0040245,4,Penalty yards,20,,
-OG|00-0040245|100,OG,00-0040245,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.4,19,85
+OG|00-0040245|100,OG,00-0040245,100,"Pressures allowed vs expected, per 100 pass snaps (45% of grade)",-0.4,20,85
 OG|00-0040245|101,OG,00-0040245,101,Run success through his gaps vs expected (20% of grade),1.6%,17,85
 OG|00-0040245|102,OG,00-0040245,102,Penalty rate per snap (20% of grade),0.6%,73,85
 OG|00-0040500|0,OG,00-0040500,0,Games,12,,
@@ -16311,7 +16311,7 @@ OT|00-0027857|1,OT,00-0027857,1,Starts (50%+ of snaps),17,,
 OT|00-0027857|2,OT,00-0027857,2,Offensive snaps,"1,113",11,133
 OT|00-0027857|3,OT,00-0027857,3,Penalties,4,,
 OT|00-0027857|4,OT,00-0027857,4,Penalty yards,35,,
-OT|00-0027857|100,OT,00-0027857,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.7,9,95
+OT|00-0027857|100,OT,00-0027857,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.7,10,95
 OT|00-0027857|101,OT,00-0027857,101,Run EPA through his gaps vs expected (24% of grade),-0.045,75,95
 OT|00-0027857|102,OT,00-0027857,102,Penalty rate per snap (14% of grade),0.2%,7,95
 OT|00-0027857|103,OT,00-0027857,103,Team offensive line grade (14% of grade),76.3,24,95
@@ -16320,7 +16320,7 @@ OT|00-0029316|1,OT,00-0029316,1,Starts (50%+ of snaps),9,,
 OT|00-0029316|2,OT,00-0029316,2,Offensive snaps,667,53,133
 OT|00-0029316|3,OT,00-0029316,3,Penalties,7,,
 OT|00-0029316|4,OT,00-0029316,4,Penalty yards,46,,
-OT|00-0029316|100,OT,00-0029316,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.2,78,95
+OT|00-0029316|100,OT,00-0029316,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.2,80,95
 OT|00-0029316|101,OT,00-0029316,101,Run EPA through his gaps vs expected (24% of grade),-0.094,91,95
 OT|00-0029316|102,OT,00-0029316,102,Penalty rate per snap (14% of grade),0.9%,87,95
 OT|00-0029316|103,OT,00-0029316,103,Team offensive line grade (14% of grade),60.6,78,95
@@ -16338,7 +16338,7 @@ OT|00-0030097|1,OT,00-0030097,1,Starts (50%+ of snaps),0,,
 OT|00-0030097|2,OT,00-0030097,2,Offensive snaps,0,110,133
 OT|00-0030097|3,OT,00-0030097,3,Penalties,0,,
 OT|00-0030097|4,OT,00-0030097,4,Penalty yards,0,,
-OT|00-0030097|100,OT,00-0030097,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.2,50,95
+OT|00-0030097|100,OT,00-0030097,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.2,49,95
 OT|00-0030097|101,OT,00-0030097,101,Run EPA through his gaps vs expected (24% of grade),-0.031,67,95
 OT|00-0030097|102,OT,00-0030097,102,Penalty rate per snap (14% of grade),0.4%,29,95
 OT|00-0030097|103,OT,00-0030097,103,Team offensive line grade (14% of grade),88.2,4,95
@@ -16347,7 +16347,7 @@ OT|00-0030561|1,OT,00-0030561,1,Starts (50%+ of snaps),8,,
 OT|00-0030561|2,OT,00-0030561,2,Offensive snaps,450,74,133
 OT|00-0030561|3,OT,00-0030561,3,Penalties,3,,
 OT|00-0030561|4,OT,00-0030561,4,Penalty yards,25,,
-OT|00-0030561|100,OT,00-0030561,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.8,4,95
+OT|00-0030561|100,OT,00-0030561,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.8,3,95
 OT|00-0030561|101,OT,00-0030561,101,Run EPA through his gaps vs expected (24% of grade),0.030,35,95
 OT|00-0030561|102,OT,00-0030561,102,Penalty rate per snap (14% of grade),0.6%,61,95
 OT|00-0030561|103,OT,00-0030561,103,Team offensive line grade (14% of grade),76.9,21,95
@@ -16356,7 +16356,7 @@ OT|00-0030725|1,OT,00-0030725,1,Starts (50%+ of snaps),4,,
 OT|00-0030725|2,OT,00-0030725,2,Offensive snaps,292,88,133
 OT|00-0030725|3,OT,00-0030725,3,Penalties,2,,
 OT|00-0030725|4,OT,00-0030725,4,Penalty yards,15,,
-OT|00-0030725|100,OT,00-0030725,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.3,23,95
+OT|00-0030725|100,OT,00-0030725,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.3,24,95
 OT|00-0030725|101,OT,00-0030725,101,Run EPA through his gaps vs expected (24% of grade),0.015,44,95
 OT|00-0030725|102,OT,00-0030725,102,Penalty rate per snap (14% of grade),0.6%,57,95
 OT|00-0030725|103,OT,00-0030725,103,Team offensive line grade (14% of grade),50.0,92,95
@@ -16365,7 +16365,7 @@ OT|00-0031279|1,OT,00-0031279,1,Starts (50%+ of snaps),17,,
 OT|00-0031279|2,OT,00-0031279,2,Offensive snaps,"1,062",18,133
 OT|00-0031279|3,OT,00-0031279,3,Penalties,7,,
 OT|00-0031279|4,OT,00-0031279,4,Penalty yards,50,,
-OT|00-0031279|100,OT,00-0031279,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.6,11,95
+OT|00-0031279|100,OT,00-0031279,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.5,15,95
 OT|00-0031279|101,OT,00-0031279,101,Run EPA through his gaps vs expected (24% of grade),0.018,42,95
 OT|00-0031279|102,OT,00-0031279,102,Penalty rate per snap (14% of grade),0.6%,64,95
 OT|00-0031279|103,OT,00-0031279,103,Team offensive line grade (14% of grade),78.4,16,95
@@ -16392,7 +16392,7 @@ OT|00-0031921|1,OT,00-0031921,1,Starts (50%+ of snaps),0,,
 OT|00-0031921|2,OT,00-0031921,2,Offensive snaps,0,110,133
 OT|00-0031921|3,OT,00-0031921,3,Penalties,0,,
 OT|00-0031921|4,OT,00-0031921,4,Penalty yards,0,,
-OT|00-0031921|100,OT,00-0031921,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.0,40,95
+OT|00-0031921|100,OT,00-0031921,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.0,41,95
 OT|00-0031921|101,OT,00-0031921,101,Run EPA through his gaps vs expected (24% of grade),-0.001,52,95
 OT|00-0031921|102,OT,00-0031921,102,Penalty rate per snap (14% of grade),0.4%,31,95
 OT|00-0031921|103,OT,00-0031921,103,Team offensive line grade (14% of grade),60.9,75,95
@@ -16401,7 +16401,7 @@ OT|00-0032071|1,OT,00-0032071,1,Starts (50%+ of snaps),8,,
 OT|00-0032071|2,OT,00-0032071,2,Offensive snaps,547,66,133
 OT|00-0032071|3,OT,00-0032071,3,Penalties,6,,
 OT|00-0032071|4,OT,00-0032071,4,Penalty yards,40,,
-OT|00-0032071|100,OT,00-0032071,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,31,95
+OT|00-0032071|100,OT,00-0032071,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,33,95
 OT|00-0032071|101,OT,00-0032071,101,Run EPA through his gaps vs expected (24% of grade),0.031,34,95
 OT|00-0032071|102,OT,00-0032071,102,Penalty rate per snap (14% of grade),0.9%,89,95
 OT|00-0032071|103,OT,00-0032071,103,Team offensive line grade (14% of grade),66.3,55,95
@@ -16410,7 +16410,7 @@ OT|00-0032203|1,OT,00-0032203,1,Starts (50%+ of snaps),2,,
 OT|00-0032203|2,OT,00-0032203,2,Offensive snaps,149,97,133
 OT|00-0032203|3,OT,00-0032203,3,Penalties,3,,
 OT|00-0032203|4,OT,00-0032203,4,Penalty yards,20,,
-OT|00-0032203|100,OT,00-0032203,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,30,95
+OT|00-0032203|100,OT,00-0032203,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,32,95
 OT|00-0032203|101,OT,00-0032203,101,Run EPA through his gaps vs expected (24% of grade),0.065,13,95
 OT|00-0032203|102,OT,00-0032203,102,Penalty rate per snap (14% of grade),1.1%,93,95
 OT|00-0032203|103,OT,00-0032203,103,Team offensive line grade (14% of grade),77.8,18,95
@@ -16437,7 +16437,7 @@ OT|00-0032380|1,OT,00-0032380,1,Starts (50%+ of snaps),12,,
 OT|00-0032380|2,OT,00-0032380,2,Offensive snaps,802,42,133
 OT|00-0032380|3,OT,00-0032380,3,Penalties,5,,
 OT|00-0032380|4,OT,00-0032380,4,Penalty yards,34,,
-OT|00-0032380|100,OT,00-0032380,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.0,40,95
+OT|00-0032380|100,OT,00-0032380,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.0,41,95
 OT|00-0032380|101,OT,00-0032380,101,Run EPA through his gaps vs expected (24% of grade),-0.007,54,95
 OT|00-0032380|102,OT,00-0032380,102,Penalty rate per snap (14% of grade),0.6%,59,95
 OT|00-0032380|103,OT,00-0032380,103,Team offensive line grade (14% of grade),75.6,28,95
@@ -16473,7 +16473,7 @@ OT|00-0033284|1,OT,00-0033284,1,Starts (50%+ of snaps),16,,
 OT|00-0033284|2,OT,00-0033284,2,Offensive snaps,968,35,133
 OT|00-0033284|3,OT,00-0033284,3,Penalties,5,,
 OT|00-0033284|4,OT,00-0033284,4,Penalty yards,30,,
-OT|00-0033284|100,OT,00-0033284,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.2,80,95
+OT|00-0033284|100,OT,00-0033284,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.2,79,95
 OT|00-0033284|101,OT,00-0033284,101,Run EPA through his gaps vs expected (24% of grade),0.070,9,95
 OT|00-0033284|102,OT,00-0033284,102,Penalty rate per snap (14% of grade),0.4%,30,95
 OT|00-0033284|103,OT,00-0033284,103,Team offensive line grade (14% of grade),68.2,47,95
@@ -16482,7 +16482,7 @@ OT|00-0033290|1,OT,00-0033290,1,Starts (50%+ of snaps),16,,
 OT|00-0033290|2,OT,00-0033290,2,Offensive snaps,"1,088",15,133
 OT|00-0033290|3,OT,00-0033290,3,Penalties,12,,
 OT|00-0033290|4,OT,00-0033290,4,Penalty yards,70,,
-OT|00-0033290|100,OT,00-0033290,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.3,84,95
+OT|00-0033290|100,OT,00-0033290,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.3,85,95
 OT|00-0033290|101,OT,00-0033290,101,Run EPA through his gaps vs expected (24% of grade),-0.035,69,95
 OT|00-0033290|102,OT,00-0033290,102,Penalty rate per snap (14% of grade),0.9%,90,95
 OT|00-0033290|103,OT,00-0033290,103,Team offensive line grade (14% of grade),63.2,65,95
@@ -16500,7 +16500,7 @@ OT|00-0033676|1,OT,00-0033676,1,Starts (50%+ of snaps),17,,
 OT|00-0033676|2,OT,00-0033676,2,Offensive snaps,"1,096",14,133
 OT|00-0033676|3,OT,00-0033676,3,Penalties,11,,
 OT|00-0033676|4,OT,00-0033676,4,Penalty yards,65,,
-OT|00-0033676|100,OT,00-0033676,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.1,43,95
+OT|00-0033676|100,OT,00-0033676,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.0,40,95
 OT|00-0033676|101,OT,00-0033676,101,Run EPA through his gaps vs expected (24% of grade),-0.039,72,95
 OT|00-0033676|102,OT,00-0033676,102,Penalty rate per snap (14% of grade),0.9%,88,95
 OT|00-0033676|103,OT,00-0033676,103,Team offensive line grade (14% of grade),78.4,16,95
@@ -16509,7 +16509,7 @@ OT|00-0033863|1,OT,00-0033863,1,Starts (50%+ of snaps),2,,
 OT|00-0033863|2,OT,00-0033863,2,Offensive snaps,228,92,133
 OT|00-0033863|3,OT,00-0033863,3,Penalties,1,,
 OT|00-0033863|4,OT,00-0033863,4,Penalty yards,10,,
-OT|00-0033863|100,OT,00-0033863,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.3,50,95
+OT|00-0033863|100,OT,00-0033863,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.3,49,95
 OT|00-0033863|101,OT,00-0033863,101,Run EPA through his gaps vs expected (24% of grade),-0.070,88,95
 OT|00-0033863|102,OT,00-0033863,102,Penalty rate per snap (14% of grade),0.4%,34,95
 OT|00-0033863|103,OT,00-0033863,103,Team offensive line grade (14% of grade),68.0,50,95
@@ -16572,7 +16572,7 @@ OT|00-0034759|1,OT,00-0034759,1,Starts (50%+ of snaps),0,,
 OT|00-0034759|2,OT,00-0034759,2,Offensive snaps,0,110,133
 OT|00-0034759|3,OT,00-0034759,3,Penalties,0,,
 OT|00-0034759|4,OT,00-0034759,4,Penalty yards,0,,
-OT|00-0034759|100,OT,00-0034759,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.5,15,95
+OT|00-0034759|100,OT,00-0034759,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.5,14,95
 OT|00-0034759|101,OT,00-0034759,101,Run EPA through his gaps vs expected (24% of grade),0.038,29,95
 OT|00-0034759|102,OT,00-0034759,102,Penalty rate per snap (14% of grade),0.2%,6,95
 OT|00-0034759|103,OT,00-0034759,103,Team offensive line grade (14% of grade),51.7,84,95
@@ -16581,7 +16581,7 @@ OT|00-0034803|1,OT,00-0034803,1,Starts (50%+ of snaps),3,,
 OT|00-0034803|2,OT,00-0034803,2,Offensive snaps,151,95,133
 OT|00-0034803|3,OT,00-0034803,3,Penalties,0,,
 OT|00-0034803|4,OT,00-0034803,4,Penalty yards,0,,
-OT|00-0034803|100,OT,00-0034803,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,34,95
+OT|00-0034803|100,OT,00-0034803,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,35,95
 OT|00-0034803|101,OT,00-0034803,101,Run EPA through his gaps vs expected (24% of grade),-0.107,93,95
 OT|00-0034803|102,OT,00-0034803,102,Penalty rate per snap (14% of grade),0.2%,11,95
 OT|00-0034803|103,OT,00-0034803,103,Team offensive line grade (14% of grade),73.0,35,95
@@ -16599,7 +16599,7 @@ OT|00-0034847|1,OT,00-0034847,1,Starts (50%+ of snaps),19,,
 OT|00-0034847|2,OT,00-0034847,2,Offensive snaps,"1,257",3,133
 OT|00-0034847|3,OT,00-0034847,3,Penalties,6,,
 OT|00-0034847|4,OT,00-0034847,4,Penalty yards,40,,
-OT|00-0034847|100,OT,00-0034847,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.3,22,95
+OT|00-0034847|100,OT,00-0034847,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.3,23,95
 OT|00-0034847|101,OT,00-0034847,101,Run EPA through his gaps vs expected (24% of grade),-0.053,81,95
 OT|00-0034847|102,OT,00-0034847,102,Penalty rate per snap (14% of grade),0.5%,37,95
 OT|00-0034847|103,OT,00-0034847,103,Team offensive line grade (14% of grade),76.1,26,95
@@ -16608,7 +16608,7 @@ OT|00-0034951|1,OT,00-0034951,1,Starts (50%+ of snaps),11,,
 OT|00-0034951|2,OT,00-0034951,2,Offensive snaps,698,51,133
 OT|00-0034951|3,OT,00-0034951,3,Penalties,6,,
 OT|00-0034951|4,OT,00-0034951,4,Penalty yards,39,,
-OT|00-0034951|100,OT,00-0034951,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.3,24,95
+OT|00-0034951|100,OT,00-0034951,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.3,25,95
 OT|00-0034951|101,OT,00-0034951,101,Run EPA through his gaps vs expected (24% of grade),0.052,19,95
 OT|00-0034951|102,OT,00-0034951,102,Penalty rate per snap (14% of grade),0.8%,76,95
 OT|00-0034951|103,OT,00-0034951,103,Team offensive line grade (14% of grade),76.9,21,95
@@ -16617,7 +16617,7 @@ OT|00-0034957|1,OT,00-0034957,1,Starts (50%+ of snaps),0,,
 OT|00-0034957|2,OT,00-0034957,2,Offensive snaps,0,110,133
 OT|00-0034957|3,OT,00-0034957,3,Penalties,0,,
 OT|00-0034957|4,OT,00-0034957,4,Penalty yards,0,,
-OT|00-0034957|100,OT,00-0034957,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,53,95
+OT|00-0034957|100,OT,00-0034957,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,52,95
 OT|00-0034957|101,OT,00-0034957,101,Run EPA through his gaps vs expected (24% of grade),-0.005,52,95
 OT|00-0034957|102,OT,00-0034957,102,Penalty rate per snap (14% of grade),0.4%,28,95
 OT|00-0034957|103,OT,00-0034957,103,Team offensive line grade (14% of grade),77.8,18,95
@@ -16653,7 +16653,7 @@ OT|00-0035234|1,OT,00-0035234,1,Starts (50%+ of snaps),18,,
 OT|00-0035234|2,OT,00-0035234,2,Offensive snaps,"1,162",9,133
 OT|00-0035234|3,OT,00-0035234,3,Penalties,6,,
 OT|00-0035234|4,OT,00-0035234,4,Penalty yards,55,,
-OT|00-0035234|100,OT,00-0035234,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,32,95
+OT|00-0035234|100,OT,00-0035234,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,30,95
 OT|00-0035234|101,OT,00-0035234,101,Run EPA through his gaps vs expected (24% of grade),-0.074,89,95
 OT|00-0035234|102,OT,00-0035234,102,Penalty rate per snap (14% of grade),0.5%,45,95
 OT|00-0035234|103,OT,00-0035234,103,Team offensive line grade (14% of grade),66.3,55,95
@@ -16689,7 +16689,7 @@ OT|00-0035829|1,OT,00-0035829,1,Starts (50%+ of snaps),0,,
 OT|00-0035829|2,OT,00-0035829,2,Offensive snaps,0,110,133
 OT|00-0035829|3,OT,00-0035829,3,Penalties,0,,
 OT|00-0035829|4,OT,00-0035829,4,Penalty yards,0,,
-OT|00-0035829|100,OT,00-0035829,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,57,95
+OT|00-0035829|100,OT,00-0035829,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,56,95
 OT|00-0035829|101,OT,00-0035829,101,Run EPA through his gaps vs expected (24% of grade),0.013,45,95
 OT|00-0035829|102,OT,00-0035829,102,Penalty rate per snap (14% of grade),0.3%,11,95
 OT|00-0035829|103,OT,00-0035829,103,Team offensive line grade (14% of grade),76.3,24,95
@@ -16698,7 +16698,7 @@ OT|00-0036036|1,OT,00-0036036,1,Starts (50%+ of snaps),17,,
 OT|00-0036036|2,OT,00-0036036,2,Offensive snaps,"1,162",9,133
 OT|00-0036036|3,OT,00-0036036,3,Penalties,3,,
 OT|00-0036036|4,OT,00-0036036,4,Penalty yards,25,,
-OT|00-0036036|100,OT,00-0036036,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,30,95
+OT|00-0036036|100,OT,00-0036036,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,32,95
 OT|00-0036036|101,OT,00-0036036,101,Run EPA through his gaps vs expected (24% of grade),-0.024,61,95
 OT|00-0036036|102,OT,00-0036036,102,Penalty rate per snap (14% of grade),0.3%,12,95
 OT|00-0036036|103,OT,00-0036036,103,Team offensive line grade (14% of grade),82.5,10,95
@@ -16707,7 +16707,7 @@ OT|00-0036195|1,OT,00-0036195,1,Starts (50%+ of snaps),7,,
 OT|00-0036195|2,OT,00-0036195,2,Offensive snaps,473,72,133
 OT|00-0036195|3,OT,00-0036195,3,Penalties,2,,
 OT|00-0036195|4,OT,00-0036195,4,Penalty yards,10,,
-OT|00-0036195|100,OT,00-0036195,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.2,48,95
+OT|00-0036195|100,OT,00-0036195,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.6,60,95
 OT|00-0036195|101,OT,00-0036195,101,Run EPA through his gaps vs expected (24% of grade),-0.071,88,95
 OT|00-0036195|102,OT,00-0036195,102,Penalty rate per snap (14% of grade),0.4%,32,95
 OT|00-0036195|103,OT,00-0036195,103,Team offensive line grade (14% of grade),79.4,13,95
@@ -16716,7 +16716,7 @@ OT|00-0036248|1,OT,00-0036248,1,Starts (50%+ of snaps),6,,
 OT|00-0036248|2,OT,00-0036248,2,Offensive snaps,319,83,133
 OT|00-0036248|3,OT,00-0036248,3,Penalties,3,,
 OT|00-0036248|4,OT,00-0036248,4,Penalty yards,15,,
-OT|00-0036248|100,OT,00-0036248,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.7,7,95
+OT|00-0036248|100,OT,00-0036248,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.7,8,95
 OT|00-0036248|101,OT,00-0036248,101,Run EPA through his gaps vs expected (24% of grade),0.095,5,95
 OT|00-0036248|102,OT,00-0036248,102,Penalty rate per snap (14% of grade),0.7%,72,95
 OT|00-0036248|103,OT,00-0036248,103,Team offensive line grade (14% of grade),60.9,75,95
@@ -16725,7 +16725,7 @@ OT|00-0036256|1,OT,00-0036256,1,Starts (50%+ of snaps),19,,
 OT|00-0036256|2,OT,00-0036256,2,Offensive snaps,"1,236",6,133
 OT|00-0036256|3,OT,00-0036256,3,Penalties,5,,
 OT|00-0036256|4,OT,00-0036256,4,Penalty yards,30,,
-OT|00-0036256|100,OT,00-0036256,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.1,42,95
+OT|00-0036256|100,OT,00-0036256,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.1,43,95
 OT|00-0036256|101,OT,00-0036256,101,Run EPA through his gaps vs expected (24% of grade),-0.104,92,95
 OT|00-0036256|102,OT,00-0036256,102,Penalty rate per snap (14% of grade),0.3%,22,95
 OT|00-0036256|103,OT,00-0036256,103,Team offensive line grade (14% of grade),76.3,24,95
@@ -16734,7 +16734,7 @@ OT|00-0036310|1,OT,00-0036310,1,Starts (50%+ of snaps),1,,
 OT|00-0036310|2,OT,00-0036310,2,Offensive snaps,76,104,133
 OT|00-0036310|3,OT,00-0036310,3,Penalties,1,,
 OT|00-0036310|4,OT,00-0036310,4,Penalty yards,10,,
-OT|00-0036310|100,OT,00-0036310,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,53,95
+OT|00-0036310|100,OT,00-0036310,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,52,95
 OT|00-0036310|101,OT,00-0036310,101,Run EPA through his gaps vs expected (24% of grade),-0.016,60,95
 OT|00-0036310|102,OT,00-0036310,102,Penalty rate per snap (14% of grade),0.7%,69,95
 OT|00-0036310|103,OT,00-0036310,103,Team offensive line grade (14% of grade),82.5,10,95
@@ -16752,7 +16752,7 @@ OT|00-0036363|1,OT,00-0036363,1,Starts (50%+ of snaps),0,,
 OT|00-0036363|2,OT,00-0036363,2,Offensive snaps,0,110,133
 OT|00-0036363|3,OT,00-0036363,3,Penalties,0,,
 OT|00-0036363|4,OT,00-0036363,4,Penalty yards,0,,
-OT|00-0036363|100,OT,00-0036363,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.1,34,95
+OT|00-0036363|100,OT,00-0036363,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.1,35,95
 OT|00-0036363|101,OT,00-0036363,101,Run EPA through his gaps vs expected (24% of grade),0.006,49,95
 OT|00-0036363|102,OT,00-0036363,102,Penalty rate per snap (14% of grade),0.2%,5,95
 OT|00-0036363|103,OT,00-0036363,103,Team offensive line grade (14% of grade),70.6,44,95
@@ -16761,7 +16761,7 @@ OT|00-0036386|1,OT,00-0036386,1,Starts (50%+ of snaps),11,,
 OT|00-0036386|2,OT,00-0036386,2,Offensive snaps,802,42,133
 OT|00-0036386|3,OT,00-0036386,3,Penalties,2,,
 OT|00-0036386|4,OT,00-0036386,4,Penalty yards,20,,
-OT|00-0036386|100,OT,00-0036386,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.1,74,95
+OT|00-0036386|100,OT,00-0036386,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.0,74,95
 OT|00-0036386|101,OT,00-0036386,101,Run EPA through his gaps vs expected (24% of grade),-0.033,68,95
 OT|00-0036386|102,OT,00-0036386,102,Penalty rate per snap (14% of grade),0.3%,13,95
 OT|00-0036386|103,OT,00-0036386,103,Team offensive line grade (14% of grade),63.2,65,95
@@ -16770,7 +16770,7 @@ OT|00-0036406|1,OT,00-0036406,1,Starts (50%+ of snaps),12,,
 OT|00-0036406|2,OT,00-0036406,2,Offensive snaps,777,45,133
 OT|00-0036406|3,OT,00-0036406,3,Penalties,4,,
 OT|00-0036406|4,OT,00-0036406,4,Penalty yards,30,,
-OT|00-0036406|100,OT,00-0036406,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.5,14,95
+OT|00-0036406|100,OT,00-0036406,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.8,5,95
 OT|00-0036406|101,OT,00-0036406,101,Run EPA through his gaps vs expected (24% of grade),0.065,13,95
 OT|00-0036406|102,OT,00-0036406,102,Penalty rate per snap (14% of grade),0.5%,43,95
 OT|00-0036406|103,OT,00-0036406,103,Team offensive line grade (14% of grade),79.4,13,95
@@ -16779,7 +16779,7 @@ OT|00-0036557|1,OT,00-0036557,1,Starts (50%+ of snaps),0,,
 OT|00-0036557|2,OT,00-0036557,2,Offensive snaps,0,110,133
 OT|00-0036557|3,OT,00-0036557,3,Penalties,0,,
 OT|00-0036557|4,OT,00-0036557,4,Penalty yards,0,,
-OT|00-0036557|100,OT,00-0036557,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.2,79,95
+OT|00-0036557|100,OT,00-0036557,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.2,78,95
 OT|00-0036557|101,OT,00-0036557,101,Run EPA through his gaps vs expected (24% of grade),-0.013,58,95
 OT|00-0036557|102,OT,00-0036557,102,Penalty rate per snap (14% of grade),0.1%,3,95
 OT|00-0036557|103,OT,00-0036557,103,Team offensive line grade (14% of grade),71.8,40,95
@@ -16788,7 +16788,7 @@ OT|00-0036603|1,OT,00-0036603,1,Starts (50%+ of snaps),19,,
 OT|00-0036603|2,OT,00-0036603,2,Offensive snaps,"1,266",2,133
 OT|00-0036603|3,OT,00-0036603,3,Penalties,4,,
 OT|00-0036603|4,OT,00-0036603,4,Penalty yards,30,,
-OT|00-0036603|100,OT,00-0036603,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.4,17,95
+OT|00-0036603|100,OT,00-0036603,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.4,19,95
 OT|00-0036603|101,OT,00-0036603,101,Run EPA through his gaps vs expected (24% of grade),0.107,1,95
 OT|00-0036603|102,OT,00-0036603,102,Penalty rate per snap (14% of grade),0.3%,19,95
 OT|00-0036603|103,OT,00-0036603,103,Team offensive line grade (14% of grade),88.2,4,95
@@ -16824,7 +16824,7 @@ OT|00-0036866|1,OT,00-0036866,1,Starts (50%+ of snaps),1,,
 OT|00-0036866|2,OT,00-0036866,2,Offensive snaps,85,101,133
 OT|00-0036866|3,OT,00-0036866,3,Penalties,5,,
 OT|00-0036866|4,OT,00-0036866,4,Penalty yards,50,,
-OT|00-0036866|100,OT,00-0036866,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.3,22,95
+OT|00-0036866|100,OT,00-0036866,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.3,23,95
 OT|00-0036866|101,OT,00-0036866,101,Run EPA through his gaps vs expected (24% of grade),0.000,51,95
 OT|00-0036866|102,OT,00-0036866,102,Penalty rate per snap (14% of grade),1.4%,96,95
 OT|00-0036866|103,OT,00-0036866,103,Team offensive line grade (14% of grade),63.2,65,95
@@ -16851,7 +16851,7 @@ OT|00-0036905|1,OT,00-0036905,1,Starts (50%+ of snaps),11,,
 OT|00-0036905|2,OT,00-0036905,2,Offensive snaps,662,55,133
 OT|00-0036905|3,OT,00-0036905,3,Penalties,5,,
 OT|00-0036905|4,OT,00-0036905,4,Penalty yards,35,,
-OT|00-0036905|100,OT,00-0036905,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,57,95
+OT|00-0036905|100,OT,00-0036905,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,56,95
 OT|00-0036905|101,OT,00-0036905,101,Run EPA through his gaps vs expected (24% of grade),-0.011,56,95
 OT|00-0036905|102,OT,00-0036905,102,Penalty rate per snap (14% of grade),0.6%,54,95
 OT|00-0036905|103,OT,00-0036905,103,Team offensive line grade (14% of grade),60.9,75,95
@@ -16860,7 +16860,7 @@ OT|00-0036975|1,OT,00-0036975,1,Starts (50%+ of snaps),15,,
 OT|00-0036975|2,OT,00-0036975,2,Offensive snaps,"1,025",27,133
 OT|00-0036975|3,OT,00-0036975,3,Penalties,9,,
 OT|00-0036975|4,OT,00-0036975,4,Penalty yards,50,,
-OT|00-0036975|100,OT,00-0036975,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.3,52,95
+OT|00-0036975|100,OT,00-0036975,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,52,95
 OT|00-0036975|101,OT,00-0036975,101,Run EPA through his gaps vs expected (24% of grade),0.079,7,95
 OT|00-0036975|102,OT,00-0036975,102,Penalty rate per snap (14% of grade),0.8%,81,95
 OT|00-0036975|103,OT,00-0036975,103,Team offensive line grade (14% of grade),67.8,52,95
@@ -16869,7 +16869,7 @@ OT|00-0036976|1,OT,00-0036976,1,Starts (50%+ of snaps),15,,
 OT|00-0036976|2,OT,00-0036976,2,Offensive snaps,987,32,133
 OT|00-0036976|3,OT,00-0036976,3,Penalties,4,,
 OT|00-0036976|4,OT,00-0036976,4,Penalty yards,43,,
-OT|00-0036976|100,OT,00-0036976,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.6,10,95
+OT|00-0036976|100,OT,00-0036976,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.6,11,95
 OT|00-0036976|101,OT,00-0036976,101,Run EPA through his gaps vs expected (24% of grade),0.037,30,95
 OT|00-0036976|102,OT,00-0036976,102,Penalty rate per snap (14% of grade),0.3%,18,95
 OT|00-0036976|103,OT,00-0036976,103,Team offensive line grade (14% of grade),88.4,1,95
@@ -16878,7 +16878,7 @@ OT|00-0037081|1,OT,00-0037081,1,Starts (50%+ of snaps),3,,
 OT|00-0037081|2,OT,00-0037081,2,Offensive snaps,210,93,133
 OT|00-0037081|3,OT,00-0037081,3,Penalties,1,,
 OT|00-0037081|4,OT,00-0037081,4,Penalty yards,15,,
-OT|00-0037081|100,OT,00-0037081,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.0,41,95
+OT|00-0037081|100,OT,00-0037081,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.0,42,95
 OT|00-0037081|101,OT,00-0037081,101,Run EPA through his gaps vs expected (24% of grade),-0.125,95,95
 OT|00-0037081|102,OT,00-0037081,102,Penalty rate per snap (14% of grade),0.2%,7,95
 OT|00-0037081|103,OT,00-0037081,103,Team offensive line grade (14% of grade),85.8,7,95
@@ -16887,7 +16887,7 @@ OT|00-0037194|1,OT,00-0037194,1,Starts (50%+ of snaps),3,,
 OT|00-0037194|2,OT,00-0037194,2,Offensive snaps,287,90,133
 OT|00-0037194|3,OT,00-0037194,3,Penalties,2,,
 OT|00-0037194|4,OT,00-0037194,4,Penalty yards,15,,
-OT|00-0037194|100,OT,00-0037194,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.1,73,95
+OT|00-0037194|100,OT,00-0037194,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.1,75,95
 OT|00-0037194|101,OT,00-0037194,101,Run EPA through his gaps vs expected (24% of grade),-0.055,82,95
 OT|00-0037194|102,OT,00-0037194,102,Penalty rate per snap (14% of grade),0.6%,60,95
 OT|00-0037194|103,OT,00-0037194,103,Team offensive line grade (14% of grade),72.5,37,95
@@ -16905,7 +16905,7 @@ OT|00-0037229|1,OT,00-0037229,1,Starts (50%+ of snaps),15,,
 OT|00-0037229|2,OT,00-0037229,2,Offensive snaps,951,36,133
 OT|00-0037229|3,OT,00-0037229,3,Penalties,5,,
 OT|00-0037229|4,OT,00-0037229,4,Penalty yards,39,,
-OT|00-0037229|100,OT,00-0037229,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.4,20,95
+OT|00-0037229|100,OT,00-0037229,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.4,21,95
 OT|00-0037229|101,OT,00-0037229,101,Run EPA through his gaps vs expected (24% of grade),-0.006,53,95
 OT|00-0037229|102,OT,00-0037229,102,Penalty rate per snap (14% of grade),0.4%,31,95
 OT|00-0037229|103,OT,00-0037229,103,Team offensive line grade (14% of grade),68.2,47,95
@@ -16914,7 +16914,7 @@ OT|00-0037287|1,OT,00-0037287,1,Starts (50%+ of snaps),4,,
 OT|00-0037287|2,OT,00-0037287,2,Offensive snaps,318,84,133
 OT|00-0037287|3,OT,00-0037287,3,Penalties,2,,
 OT|00-0037287|4,OT,00-0037287,4,Penalty yards,9,,
-OT|00-0037287|100,OT,00-0037287,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.1,41,95
+OT|00-0037287|100,OT,00-0037287,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.1,42,95
 OT|00-0037287|101,OT,00-0037287,101,Run EPA through his gaps vs expected (24% of grade),0.057,17,95
 OT|00-0037287|102,OT,00-0037287,102,Penalty rate per snap (14% of grade),0.6%,52,95
 OT|00-0037287|103,OT,00-0037287,103,Team offensive line grade (14% of grade),65.0,59,95
@@ -16950,7 +16950,7 @@ OT|00-0037322|1,OT,00-0037322,1,Starts (50%+ of snaps),0,,
 OT|00-0037322|2,OT,00-0037322,2,Offensive snaps,0,110,133
 OT|00-0037322|3,OT,00-0037322,3,Penalties,0,,
 OT|00-0037322|4,OT,00-0037322,4,Penalty yards,0,,
-OT|00-0037322|100,OT,00-0037322,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.0,41,95
+OT|00-0037322|100,OT,00-0037322,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.0,42,95
 OT|00-0037322|101,OT,00-0037322,101,Run EPA through his gaps vs expected (24% of grade),0.015,44,95
 OT|00-0037322|102,OT,00-0037322,102,Penalty rate per snap (14% of grade),0.3%,11,95
 OT|00-0037322|103,OT,00-0037322,103,Team offensive line grade (14% of grade),65.0,59,95
@@ -16968,7 +16968,7 @@ OT|00-0037480|1,OT,00-0037480,1,Starts (50%+ of snaps),5,,
 OT|00-0037480|2,OT,00-0037480,2,Offensive snaps,348,78,133
 OT|00-0037480|3,OT,00-0037480,3,Penalties,1,,
 OT|00-0037480|4,OT,00-0037480,4,Penalty yards,4,,
-OT|00-0037480|100,OT,00-0037480,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,55,95
+OT|00-0037480|100,OT,00-0037480,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,54,95
 OT|00-0037480|101,OT,00-0037480,101,Run EPA through his gaps vs expected (24% of grade),0.025,39,95
 OT|00-0037480|102,OT,00-0037480,102,Penalty rate per snap (14% of grade),0.3%,23,95
 OT|00-0037480|103,OT,00-0037480,103,Team offensive line grade (14% of grade),77.8,18,95
@@ -16977,7 +16977,7 @@ OT|00-0037757|1,OT,00-0037757,1,Starts (50%+ of snaps),16,,
 OT|00-0037757|2,OT,00-0037757,2,Offensive snaps,985,33,133
 OT|00-0037757|3,OT,00-0037757,3,Penalties,7,,
 OT|00-0037757|4,OT,00-0037757,4,Penalty yards,55,,
-OT|00-0037757|100,OT,00-0037757,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.7,5,95
+OT|00-0037757|100,OT,00-0037757,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.7,6,95
 OT|00-0037757|101,OT,00-0037757,101,Run EPA through his gaps vs expected (24% of grade),-0.066,87,95
 OT|00-0037757|102,OT,00-0037757,102,Penalty rate per snap (14% of grade),0.5%,40,95
 OT|00-0037757|103,OT,00-0037757,103,Team offensive line grade (14% of grade),74.7,30,95
@@ -16986,7 +16986,7 @@ OT|00-0037812|1,OT,00-0037812,1,Starts (50%+ of snaps),20,,
 OT|00-0037812|2,OT,00-0037812,2,Offensive snaps,"1,253",5,133
 OT|00-0037812|3,OT,00-0037812,3,Penalties,4,,
 OT|00-0037812|4,OT,00-0037812,4,Penalty yards,25,,
-OT|00-0037812|100,OT,00-0037812,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.2,46,95
+OT|00-0037812|100,OT,00-0037812,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.1,45,95
 OT|00-0037812|101,OT,00-0037812,101,Run EPA through his gaps vs expected (24% of grade),-0.045,74,95
 OT|00-0037812|102,OT,00-0037812,102,Penalty rate per snap (14% of grade),0.3%,20,95
 OT|00-0037812|103,OT,00-0037812,103,Team offensive line grade (14% of grade),70.6,44,95
@@ -16995,7 +16995,7 @@ OT|00-0037817|1,OT,00-0037817,1,Starts (50%+ of snaps),10,,
 OT|00-0037817|2,OT,00-0037817,2,Offensive snaps,605,60,133
 OT|00-0037817|3,OT,00-0037817,3,Penalties,0,,
 OT|00-0037817|4,OT,00-0037817,4,Penalty yards,0,,
-OT|00-0037817|100,OT,00-0037817,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.3,51,95
+OT|00-0037817|100,OT,00-0037817,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.3,49,95
 OT|00-0037817|101,OT,00-0037817,101,Run EPA through his gaps vs expected (24% of grade),0.008,47,95
 OT|00-0037817|102,OT,00-0037817,102,Penalty rate per snap (14% of grade),0.1%,2,95
 OT|00-0037817|103,OT,00-0037817,103,Team offensive line grade (14% of grade),72.5,37,95
@@ -17004,7 +17004,7 @@ OT|00-0037821|1,OT,00-0037821,1,Starts (50%+ of snaps),17,,
 OT|00-0037821|2,OT,00-0037821,2,Offensive snaps,997,29,133
 OT|00-0037821|3,OT,00-0037821,3,Penalties,5,,
 OT|00-0037821|4,OT,00-0037821,4,Penalty yards,28,,
-OT|00-0037821|100,OT,00-0037821,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.1,76,95
+OT|00-0037821|100,OT,00-0037821,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.2,77,95
 OT|00-0037821|101,OT,00-0037821,101,Run EPA through his gaps vs expected (24% of grade),0.000,51,95
 OT|00-0037821|102,OT,00-0037821,102,Penalty rate per snap (14% of grade),0.5%,39,95
 OT|00-0037821|103,OT,00-0037821,103,Team offensive line grade (14% of grade),70.6,44,95
@@ -17031,7 +17031,7 @@ OT|00-0038540|1,OT,00-0038540,1,Starts (50%+ of snaps),12,,
 OT|00-0038540|2,OT,00-0038540,2,Offensive snaps,807,41,133
 OT|00-0038540|3,OT,00-0038540,3,Penalties,6,,
 OT|00-0038540|4,OT,00-0038540,4,Penalty yards,45,,
-OT|00-0038540|100,OT,00-0038540,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.2,49,95
+OT|00-0038540|100,OT,00-0038540,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.2,48,95
 OT|00-0038540|101,OT,00-0038540,101,Run EPA through his gaps vs expected (24% of grade),0.035,32,95
 OT|00-0038540|102,OT,00-0038540,102,Penalty rate per snap (14% of grade),0.6%,56,95
 OT|00-0038540|103,OT,00-0038540,103,Team offensive line grade (14% of grade),60.6,78,95
@@ -17058,7 +17058,7 @@ OT|00-0038852|1,OT,00-0038852,1,Starts (50%+ of snaps),1,,
 OT|00-0038852|2,OT,00-0038852,2,Offensive snaps,97,99,133
 OT|00-0038852|3,OT,00-0038852,3,Penalties,2,,
 OT|00-0038852|4,OT,00-0038852,4,Penalty yards,10,,
-OT|00-0038852|100,OT,00-0038852,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,53,95
+OT|00-0038852|100,OT,00-0038852,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,52,95
 OT|00-0038852|101,OT,00-0038852,101,Run EPA through his gaps vs expected (24% of grade),0.014,45,95
 OT|00-0038852|102,OT,00-0038852,102,Penalty rate per snap (14% of grade),1.0%,91,95
 OT|00-0038852|103,OT,00-0038852,103,Team offensive line grade (14% of grade),61.4,72,95
@@ -17085,7 +17085,7 @@ OT|00-0038934|1,OT,00-0038934,1,Starts (50%+ of snaps),16,,
 OT|00-0038934|2,OT,00-0038934,2,Offensive snaps,"1,029",26,133
 OT|00-0038934|3,OT,00-0038934,3,Penalties,6,,
 OT|00-0038934|4,OT,00-0038934,4,Penalty yards,43,,
-OT|00-0038934|100,OT,00-0038934,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,54,95
+OT|00-0038934|100,OT,00-0038934,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.3,51,95
 OT|00-0038934|101,OT,00-0038934,101,Run EPA through his gaps vs expected (24% of grade),0.063,14,95
 OT|00-0038934|102,OT,00-0038934,102,Penalty rate per snap (14% of grade),0.4%,28,95
 OT|00-0038934|103,OT,00-0038934,103,Team offensive line grade (14% of grade),67.8,52,95
@@ -17094,7 +17094,7 @@ OT|00-0038981|1,OT,00-0038981,1,Starts (50%+ of snaps),0,,
 OT|00-0038981|2,OT,00-0038981,2,Offensive snaps,66,108,133
 OT|00-0038981|3,OT,00-0038981,3,Penalties,2,,
 OT|00-0038981|4,OT,00-0038981,4,Penalty yards,20,,
-OT|00-0038981|100,OT,00-0038981,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.3,50,95
+OT|00-0038981|100,OT,00-0038981,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.3,49,95
 OT|00-0038981|101,OT,00-0038981,101,Run EPA through his gaps vs expected (24% of grade),0.005,51,95
 OT|00-0038981|102,OT,00-0038981,102,Penalty rate per snap (14% of grade),1.1%,91,95
 OT|00-0038981|103,OT,00-0038981,103,Team offensive line grade (14% of grade),71.8,40,95
@@ -17103,7 +17103,7 @@ OT|00-0039014|1,OT,00-0039014,1,Starts (50%+ of snaps),2,,
 OT|00-0039014|2,OT,00-0039014,2,Offensive snaps,143,98,133
 OT|00-0039014|3,OT,00-0039014,3,Penalties,3,,
 OT|00-0039014|4,OT,00-0039014,4,Penalty yards,18,,
-OT|00-0039014|100,OT,00-0039014,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.3,25,95
+OT|00-0039014|100,OT,00-0039014,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.3,26,95
 OT|00-0039014|101,OT,00-0039014,101,Run EPA through his gaps vs expected (24% of grade),0.008,48,95
 OT|00-0039014|102,OT,00-0039014,102,Penalty rate per snap (14% of grade),1.1%,94,95
 OT|00-0039014|103,OT,00-0039014,103,Team offensive line grade (14% of grade),50.0,92,95
@@ -17112,7 +17112,7 @@ OT|00-0039077|1,OT,00-0039077,1,Starts (50%+ of snaps),0,,
 OT|00-0039077|2,OT,00-0039077,2,Offensive snaps,0,110,133
 OT|00-0039077|3,OT,00-0039077,3,Penalties,0,,
 OT|00-0039077|4,OT,00-0039077,4,Penalty yards,0,,
-OT|00-0039077|100,OT,00-0039077,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.1,35,95
+OT|00-0039077|100,OT,00-0039077,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,31,95
 OT|00-0039077|101,OT,00-0039077,101,Run EPA through his gaps vs expected (24% of grade),-0.023,60,95
 OT|00-0039077|102,OT,00-0039077,102,Penalty rate per snap (14% of grade),0.1%,1,95
 OT|00-0039077|103,OT,00-0039077,103,Team offensive line grade (14% of grade),88.2,4,95
@@ -17130,7 +17130,7 @@ OT|00-0039174|1,OT,00-0039174,1,Starts (50%+ of snaps),4,,
 OT|00-0039174|2,OT,00-0039174,2,Offensive snaps,186,94,133
 OT|00-0039174|3,OT,00-0039174,3,Penalties,4,,
 OT|00-0039174|4,OT,00-0039174,4,Penalty yards,30,,
-OT|00-0039174|100,OT,00-0039174,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.9,93,95
+OT|00-0039174|100,OT,00-0039174,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.9,94,95
 OT|00-0039174|101,OT,00-0039174,101,Run EPA through his gaps vs expected (24% of grade),0.003,51,95
 OT|00-0039174|102,OT,00-0039174,102,Penalty rate per snap (14% of grade),1.0%,91,95
 OT|00-0039174|103,OT,00-0039174,103,Team offensive line grade (14% of grade),71.8,40,95
@@ -17139,7 +17139,7 @@ OT|00-0039233|1,OT,00-0039233,1,Starts (50%+ of snaps),17,,
 OT|00-0039233|2,OT,00-0039233,2,Offensive snaps,"1,014",28,133
 OT|00-0039233|3,OT,00-0039233,3,Penalties,4,,
 OT|00-0039233|4,OT,00-0039233,4,Penalty yards,19,,
-OT|00-0039233|100,OT,00-0039233,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,58,95
+OT|00-0039233|100,OT,00-0039233,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,57,95
 OT|00-0039233|101,OT,00-0039233,101,Run EPA through his gaps vs expected (24% of grade),0.086,6,95
 OT|00-0039233|102,OT,00-0039233,102,Penalty rate per snap (14% of grade),0.3%,15,95
 OT|00-0039233|103,OT,00-0039233,103,Team offensive line grade (14% of grade),73.0,35,95
@@ -17148,7 +17148,7 @@ OT|00-0039339|1,OT,00-0039339,1,Starts (50%+ of snaps),13,,
 OT|00-0039339|2,OT,00-0039339,2,Offensive snaps,814,40,133
 OT|00-0039339|3,OT,00-0039339,3,Penalties,6,,
 OT|00-0039339|4,OT,00-0039339,4,Penalty yards,40,,
-OT|00-0039339|100,OT,00-0039339,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.1,75,95
+OT|00-0039339|100,OT,00-0039339,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.0,73,95
 OT|00-0039339|101,OT,00-0039339,101,Run EPA through his gaps vs expected (24% of grade),-0.025,62,95
 OT|00-0039339|102,OT,00-0039339,102,Penalty rate per snap (14% of grade),0.6%,55,95
 OT|00-0039339|103,OT,00-0039339,103,Team offensive line grade (14% of grade),63.5,62,95
@@ -17157,7 +17157,7 @@ OT|00-0039341|1,OT,00-0039341,1,Starts (50%+ of snaps),10,,
 OT|00-0039341|2,OT,00-0039341,2,Offensive snaps,650,57,133
 OT|00-0039341|3,OT,00-0039341,3,Penalties,7,,
 OT|00-0039341|4,OT,00-0039341,4,Penalty yards,49,,
-OT|00-0039341|100,OT,00-0039341,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,33,95
+OT|00-0039341|100,OT,00-0039341,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,34,95
 OT|00-0039341|101,OT,00-0039341,101,Run EPA through his gaps vs expected (24% of grade),-0.061,85,95
 OT|00-0039341|102,OT,00-0039341,102,Penalty rate per snap (14% of grade),0.7%,69,95
 OT|00-0039341|103,OT,00-0039341,103,Team offensive line grade (14% of grade),82.5,10,95
@@ -17175,7 +17175,7 @@ OT|00-0039362|1,OT,00-0039362,1,Starts (50%+ of snaps),0,,
 OT|00-0039362|2,OT,00-0039362,2,Offensive snaps,0,110,133
 OT|00-0039362|3,OT,00-0039362,3,Penalties,0,,
 OT|00-0039362|4,OT,00-0039362,4,Penalty yards,0,,
-OT|00-0039362|100,OT,00-0039362,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.0,73,95
+OT|00-0039362|100,OT,00-0039362,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.0,74,95
 OT|00-0039362|101,OT,00-0039362,101,Run EPA through his gaps vs expected (24% of grade),0.039,29,95
 OT|00-0039362|102,OT,00-0039362,102,Penalty rate per snap (14% of grade),0.3%,18,95
 OT|00-0039362|103,OT,00-0039362,103,Team offensive line grade (14% of grade),68.0,50,95
@@ -17193,7 +17193,7 @@ OT|00-0039459|1,OT,00-0039459,1,Starts (50%+ of snaps),8,,
 OT|00-0039459|2,OT,00-0039459,2,Offensive snaps,585,63,133
 OT|00-0039459|3,OT,00-0039459,3,Penalties,7,,
 OT|00-0039459|4,OT,00-0039459,4,Penalty yards,37,,
-OT|00-0039459|100,OT,00-0039459,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.5,59,95
+OT|00-0039459|100,OT,00-0039459,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.5,58,95
 OT|00-0039459|101,OT,00-0039459,101,Run EPA through his gaps vs expected (24% of grade),0.074,8,95
 OT|00-0039459|102,OT,00-0039459,102,Penalty rate per snap (14% of grade),0.9%,86,95
 OT|00-0039459|103,OT,00-0039459,103,Team offensive line grade (14% of grade),85.8,7,95
@@ -17229,7 +17229,7 @@ OT|00-0039790|1,OT,00-0039790,1,Starts (50%+ of snaps),17,,
 OT|00-0039790|2,OT,00-0039790,2,Offensive snaps,"1,040",25,133
 OT|00-0039790|3,OT,00-0039790,3,Penalties,3,,
 OT|00-0039790|4,OT,00-0039790,4,Penalty yards,20,,
-OT|00-0039790|100,OT,00-0039790,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.1,77,95
+OT|00-0039790|100,OT,00-0039790,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.1,76,95
 OT|00-0039790|101,OT,00-0039790,101,Run EPA through his gaps vs expected (24% of grade),-0.053,80,95
 OT|00-0039790|102,OT,00-0039790,102,Penalty rate per snap (14% of grade),0.3%,14,95
 OT|00-0039790|103,OT,00-0039790,103,Team offensive line grade (14% of grade),58.8,82,95
@@ -17238,7 +17238,7 @@ OT|00-0039828|1,OT,00-0039828,1,Starts (50%+ of snaps),1,,
 OT|00-0039828|2,OT,00-0039828,2,Offensive snaps,88,100,133
 OT|00-0039828|3,OT,00-0039828,3,Penalties,1,,
 OT|00-0039828|4,OT,00-0039828,4,Penalty yards,10,,
-OT|00-0039828|100,OT,00-0039828,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.5,16,95
+OT|00-0039828|100,OT,00-0039828,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.5,15,95
 OT|00-0039828|101,OT,00-0039828,101,Run EPA through his gaps vs expected (24% of grade),-0.025,63,95
 OT|00-0039828|102,OT,00-0039828,102,Penalty rate per snap (14% of grade),0.7%,69,95
 OT|00-0039828|103,OT,00-0039828,103,Team offensive line grade (14% of grade),62.3,68,95
@@ -17247,7 +17247,7 @@ OT|00-0039832|1,OT,00-0039832,1,Starts (50%+ of snaps),0,,
 OT|00-0039832|2,OT,00-0039832,2,Offensive snaps,0,110,133
 OT|00-0039832|3,OT,00-0039832,3,Penalties,0,,
 OT|00-0039832|4,OT,00-0039832,4,Penalty yards,0,,
-OT|00-0039832|100,OT,00-0039832,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.3,52,95
+OT|00-0039832|100,OT,00-0039832,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.3,51,95
 OT|00-0039832|101,OT,00-0039832,101,Run EPA through his gaps vs expected (24% of grade),0.018,43,95
 OT|00-0039832|102,OT,00-0039832,102,Penalty rate per snap (14% of grade),0.4%,28,95
 OT|00-0039832|103,OT,00-0039832,103,Team offensive line grade (14% of grade),66.3,55,95
@@ -17256,7 +17256,7 @@ OT|00-0039842|1,OT,00-0039842,1,Starts (50%+ of snaps),0,,
 OT|00-0039842|2,OT,00-0039842,2,Offensive snaps,0,110,133
 OT|00-0039842|3,OT,00-0039842,3,Penalties,0,,
 OT|00-0039842|4,OT,00-0039842,4,Penalty yards,0,,
-OT|00-0039842|100,OT,00-0039842,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.3,23,95
+OT|00-0039842|100,OT,00-0039842,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.3,24,95
 OT|00-0039842|101,OT,00-0039842,101,Run EPA through his gaps vs expected (24% of grade),-0.007,54,95
 OT|00-0039842|102,OT,00-0039842,102,Penalty rate per snap (14% of grade),0.4%,28,95
 OT|00-0039842|103,OT,00-0039842,103,Team offensive line grade (14% of grade),78.4,16,95
@@ -17265,7 +17265,7 @@ OT|00-0039857|1,OT,00-0039857,1,Starts (50%+ of snaps),2,,
 OT|00-0039857|2,OT,00-0039857,2,Offensive snaps,377,76,133
 OT|00-0039857|3,OT,00-0039857,3,Penalties,5,,
 OT|00-0039857|4,OT,00-0039857,4,Penalty yards,39,,
-OT|00-0039857|100,OT,00-0039857,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.3,25,95
+OT|00-0039857|100,OT,00-0039857,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.3,22,95
 OT|00-0039857|101,OT,00-0039857,101,Run EPA through his gaps vs expected (24% of grade),-0.015,59,95
 OT|00-0039857|102,OT,00-0039857,102,Penalty rate per snap (14% of grade),0.5%,42,95
 OT|00-0039857|103,OT,00-0039857,103,Team offensive line grade (14% of grade),66.3,55,95
@@ -17283,7 +17283,7 @@ OT|00-0039882|1,OT,00-0039882,1,Starts (50%+ of snaps),0,,
 OT|00-0039882|2,OT,00-0039882,2,Offensive snaps,0,110,133
 OT|00-0039882|3,OT,00-0039882,3,Penalties,0,,
 OT|00-0039882|4,OT,00-0039882,4,Penalty yards,0,,
-OT|00-0039882|100,OT,00-0039882,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,30,95
+OT|00-0039882|100,OT,00-0039882,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,32,95
 OT|00-0039882|101,OT,00-0039882,101,Run EPA through his gaps vs expected (24% of grade),0.096,5,95
 OT|00-0039882|102,OT,00-0039882,102,Penalty rate per snap (14% of grade),0.3%,16,95
 OT|00-0039882|103,OT,00-0039882,103,Team offensive line grade (14% of grade),88.4,1,95
@@ -17301,7 +17301,7 @@ OT|00-0039899|1,OT,00-0039899,1,Starts (50%+ of snaps),17,,
 OT|00-0039899|2,OT,00-0039899,2,Offensive snaps,974,34,133
 OT|00-0039899|3,OT,00-0039899,3,Penalties,8,,
 OT|00-0039899|4,OT,00-0039899,4,Penalty yards,47,,
-OT|00-0039899|100,OT,00-0039899,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.5,60,95
+OT|00-0039899|100,OT,00-0039899,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.5,59,95
 OT|00-0039899|101,OT,00-0039899,101,Run EPA through his gaps vs expected (24% of grade),0.030,36,95
 OT|00-0039899|102,OT,00-0039899,102,Penalty rate per snap (14% of grade),0.8%,74,95
 OT|00-0039899|103,OT,00-0039899,103,Team offensive line grade (14% of grade),60.9,75,95
@@ -17310,7 +17310,7 @@ OT|00-0039925|1,OT,00-0039925,1,Starts (50%+ of snaps),17,,
 OT|00-0039925|2,OT,00-0039925,2,Offensive snaps,"1,051",21,133
 OT|00-0039925|3,OT,00-0039925,3,Penalties,3,,
 OT|00-0039925|4,OT,00-0039925,4,Penalty yards,14,,
-OT|00-0039925|100,OT,00-0039925,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.4,19,95
+OT|00-0039925|100,OT,00-0039925,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.4,18,95
 OT|00-0039925|101,OT,00-0039925,101,Run EPA through his gaps vs expected (24% of grade),-0.052,78,95
 OT|00-0039925|102,OT,00-0039925,102,Penalty rate per snap (14% of grade),0.1%,4,95
 OT|00-0039925|103,OT,00-0039925,103,Team offensive line grade (14% of grade),74.4,33,95
@@ -17346,7 +17346,7 @@ OT|00-0040116|1,OT,00-0040116,1,Starts (50%+ of snaps),8,,
 OT|00-0040116|2,OT,00-0040116,2,Offensive snaps,526,67,133
 OT|00-0040116|3,OT,00-0040116,3,Penalties,7,,
 OT|00-0040116|4,OT,00-0040116,4,Penalty yards,55,,
-OT|00-0040116|100,OT,00-0040116,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.7,8,95
+OT|00-0040116|100,OT,00-0040116,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.7,9,95
 OT|00-0040116|101,OT,00-0040116,101,Run EPA through his gaps vs expected (24% of grade),0.030,37,95
 OT|00-0040116|102,OT,00-0040116,102,Penalty rate per snap (14% of grade),1.1%,91,95
 OT|00-0040116|103,OT,00-0040116,103,Team offensive line grade (14% of grade),71.8,40,95
@@ -17355,7 +17355,7 @@ OT|00-0040123|1,OT,00-0040123,1,Starts (50%+ of snaps),17,,
 OT|00-0040123|2,OT,00-0040123,2,Offensive snaps,"1,047",22,133
 OT|00-0040123|3,OT,00-0040123,3,Penalties,8,,
 OT|00-0040123|4,OT,00-0040123,4,Penalty yards,45,,
-OT|00-0040123|100,OT,00-0040123,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.3,85,95
+OT|00-0040123|100,OT,00-0040123,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",1.3,84,95
 OT|00-0040123|101,OT,00-0040123,101,Run EPA through his gaps vs expected (24% of grade),-0.076,90,95
 OT|00-0040123|102,OT,00-0040123,102,Penalty rate per snap (14% of grade),0.6%,67,95
 OT|00-0040123|103,OT,00-0040123,103,Team offensive line grade (14% of grade),58.8,82,95
@@ -17364,7 +17364,7 @@ OT|00-0040125|1,OT,00-0040125,1,Starts (50%+ of snaps),16,,
 OT|00-0040125|2,OT,00-0040125,2,Offensive snaps,"1,066",17,133
 OT|00-0040125|3,OT,00-0040125,3,Penalties,9,,
 OT|00-0040125|4,OT,00-0040125,4,Penalty yards,65,,
-OT|00-0040125|100,OT,00-0040125,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.1,45,95
+OT|00-0040125|100,OT,00-0040125,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.2,46,95
 OT|00-0040125|101,OT,00-0040125,101,Run EPA through his gaps vs expected (24% of grade),0.045,23,95
 OT|00-0040125|102,OT,00-0040125,102,Penalty rate per snap (14% of grade),0.6%,63,95
 OT|00-0040125|103,OT,00-0040125,103,Team offensive line grade (14% of grade),63.5,62,95
@@ -17373,7 +17373,7 @@ OT|00-0040151|1,OT,00-0040151,1,Starts (50%+ of snaps),0,,
 OT|00-0040151|2,OT,00-0040151,2,Offensive snaps,0,110,133
 OT|00-0040151|3,OT,00-0040151,3,Penalties,0,,
 OT|00-0040151|4,OT,00-0040151,4,Penalty yards,0,,
-OT|00-0040151|100,OT,00-0040151,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.0,41,95
+OT|00-0040151|100,OT,00-0040151,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.0,42,95
 OT|00-0040151|101,OT,00-0040151,101,Run EPA through his gaps vs expected (24% of grade),0.023,40,95
 OT|00-0040151|102,OT,00-0040151,102,Penalty rate per snap (14% of grade),0.3%,22,95
 OT|00-0040151|103,OT,00-0040151,103,Team offensive line grade (14% of grade),51.7,84,95
@@ -17382,7 +17382,7 @@ OT|00-0040163|1,OT,00-0040163,1,Starts (50%+ of snaps),5,,
 OT|00-0040163|2,OT,00-0040163,2,Offensive snaps,315,85,133
 OT|00-0040163|3,OT,00-0040163,3,Penalties,2,,
 OT|00-0040163|4,OT,00-0040163,4,Penalty yards,10,,
-OT|00-0040163|100,OT,00-0040163,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.7,6,95
+OT|00-0040163|100,OT,00-0040163,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.7,7,95
 OT|00-0040163|101,OT,00-0040163,101,Run EPA through his gaps vs expected (24% of grade),-0.064,86,95
 OT|00-0040163|102,OT,00-0040163,102,Penalty rate per snap (14% of grade),0.4%,25,95
 OT|00-0040163|103,OT,00-0040163,103,Team offensive line grade (14% of grade),74.7,30,95
@@ -17400,7 +17400,7 @@ OT|00-0040217|1,OT,00-0040217,1,Starts (50%+ of snaps),0,,
 OT|00-0040217|2,OT,00-0040217,2,Offensive snaps,0,110,133
 OT|00-0040217|3,OT,00-0040217,3,Penalties,0,,
 OT|00-0040217|4,OT,00-0040217,4,Penalty yards,0,,
-OT|00-0040217|100,OT,00-0040217,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,53,95
+OT|00-0040217|100,OT,00-0040217,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,52,95
 OT|00-0040217|101,OT,00-0040217,101,Run EPA through his gaps vs expected (24% of grade),-0.014,59,95
 OT|00-0040217|102,OT,00-0040217,102,Penalty rate per snap (14% of grade),0.4%,34,95
 OT|00-0040217|103,OT,00-0040217,103,Team offensive line grade (14% of grade),88.4,1,95
@@ -17409,7 +17409,7 @@ OT|00-0040224|1,OT,00-0040224,1,Starts (50%+ of snaps),0,,
 OT|00-0040224|2,OT,00-0040224,2,Offensive snaps,4,109,133
 OT|00-0040224|3,OT,00-0040224,3,Penalties,0,,
 OT|00-0040224|4,OT,00-0040224,4,Penalty yards,0,,
-OT|00-0040224|100,OT,00-0040224,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.2,49,95
+OT|00-0040224|100,OT,00-0040224,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.2,48,95
 OT|00-0040224|101,OT,00-0040224,101,Run EPA through his gaps vs expected (24% of grade),0.006,50,95
 OT|00-0040224|102,OT,00-0040224,102,Penalty rate per snap (14% of grade),0.4%,34,95
 OT|00-0040224|103,OT,00-0040224,103,Team offensive line grade (14% of grade),78.4,16,95
@@ -17418,7 +17418,7 @@ OT|00-0040226|1,OT,00-0040226,1,Starts (50%+ of snaps),0,,
 OT|00-0040226|2,OT,00-0040226,2,Offensive snaps,0,110,133
 OT|00-0040226|3,OT,00-0040226,3,Penalties,0,,
 OT|00-0040226|4,OT,00-0040226,4,Penalty yards,0,,
-OT|00-0040226|100,OT,00-0040226,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,30,95
+OT|00-0040226|100,OT,00-0040226,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.2,32,95
 OT|00-0040226|101,OT,00-0040226,101,Run EPA through his gaps vs expected (24% of grade),0.019,42,95
 OT|00-0040226|102,OT,00-0040226,102,Penalty rate per snap (14% of grade),0.4%,29,95
 OT|00-0040226|103,OT,00-0040226,103,Team offensive line grade (14% of grade),65.0,59,95
@@ -17427,7 +17427,7 @@ OT|00-0040382|1,OT,00-0040382,1,Starts (50%+ of snaps),5,,
 OT|00-0040382|2,OT,00-0040382,2,Offensive snaps,289,89,133
 OT|00-0040382|3,OT,00-0040382,3,Penalties,4,,
 OT|00-0040382|4,OT,00-0040382,4,Penalty yards,25,,
-OT|00-0040382|100,OT,00-0040382,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.3,21,95
+OT|00-0040382|100,OT,00-0040382,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.4,20,95
 OT|00-0040382|101,OT,00-0040382,101,Run EPA through his gaps vs expected (24% of grade),0.049,20,95
 OT|00-0040382|102,OT,00-0040382,102,Penalty rate per snap (14% of grade),0.8%,79,95
 OT|00-0040382|103,OT,00-0040382,103,Team offensive line grade (14% of grade),60.6,78,95
@@ -17436,7 +17436,7 @@ OT|00-0040417|1,OT,00-0040417,1,Starts (50%+ of snaps),2,,
 OT|00-0040417|2,OT,00-0040417,2,Offensive snaps,151,95,133
 OT|00-0040417|3,OT,00-0040417,3,Penalties,1,,
 OT|00-0040417|4,OT,00-0040417,4,Penalty yards,5,,
-OT|00-0040417|100,OT,00-0040417,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.5,15,95
+OT|00-0040417|100,OT,00-0040417,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.5,14,95
 OT|00-0040417|101,OT,00-0040417,101,Run EPA through his gaps vs expected (24% of grade),0.015,44,95
 OT|00-0040417|102,OT,00-0040417,102,Penalty rate per snap (14% of grade),0.2%,11,95
 OT|00-0040417|103,OT,00-0040417,103,Team offensive line grade (14% of grade),79.4,13,95
@@ -17454,7 +17454,7 @@ OT|00-0040652|1,OT,00-0040652,1,Starts (50%+ of snaps),0,,
 OT|00-0040652|2,OT,00-0040652,2,Offensive snaps,0,110,133
 OT|00-0040652|3,OT,00-0040652,3,Penalties,0,,
 OT|00-0040652|4,OT,00-0040652,4,Penalty yards,0,,
-OT|00-0040652|100,OT,00-0040652,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.0,40,95
+OT|00-0040652|100,OT,00-0040652,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.0,41,95
 OT|00-0040652|101,OT,00-0040652,101,Run EPA through his gaps vs expected (24% of grade),0.001,51,95
 OT|00-0040652|102,OT,00-0040652,102,Penalty rate per snap (14% of grade),0.4%,34,95
 OT|00-0040652|103,OT,00-0040652,103,Team offensive line grade (14% of grade),70.6,44,95
@@ -17463,7 +17463,7 @@ OT|00-0040686|1,OT,00-0040686,1,Starts (50%+ of snaps),17,,
 OT|00-0040686|2,OT,00-0040686,2,Offensive snaps,"1,054",20,133
 OT|00-0040686|3,OT,00-0040686,3,Penalties,9,,
 OT|00-0040686|4,OT,00-0040686,4,Penalty yards,60,,
-OT|00-0040686|100,OT,00-0040686,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.4,18,95
+OT|00-0040686|100,OT,00-0040686,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.4,17,95
 OT|00-0040686|101,OT,00-0040686,101,Run EPA through his gaps vs expected (24% of grade),0.057,16,95
 OT|00-0040686|102,OT,00-0040686,102,Penalty rate per snap (14% of grade),0.8%,78,95
 OT|00-0040686|103,OT,00-0040686,103,Team offensive line grade (14% of grade),75.6,28,95
@@ -17472,7 +17472,7 @@ OT|00-0040687|1,OT,00-0040687,1,Starts (50%+ of snaps),0,,
 OT|00-0040687|2,OT,00-0040687,2,Offensive snaps,0,110,133
 OT|00-0040687|3,OT,00-0040687,3,Penalties,0,,
 OT|00-0040687|4,OT,00-0040687,4,Penalty yards,0,,
-OT|00-0040687|100,OT,00-0040687,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.2,49,95
+OT|00-0040687|100,OT,00-0040687,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.2,48,95
 OT|00-0040687|101,OT,00-0040687,101,Run EPA through his gaps vs expected (24% of grade),0.017,43,95
 OT|00-0040687|102,OT,00-0040687,102,Penalty rate per snap (14% of grade),0.3%,24,95
 OT|00-0040687|103,OT,00-0040687,103,Team offensive line grade (14% of grade),76.9,21,95
@@ -17481,7 +17481,7 @@ OT|00-0040699|1,OT,00-0040699,1,Starts (50%+ of snaps),17,,
 OT|00-0040699|2,OT,00-0040699,2,Offensive snaps,"1,047",22,133
 OT|00-0040699|3,OT,00-0040699,3,Penalties,7,,
 OT|00-0040699|4,OT,00-0040699,4,Penalty yards,40,,
-OT|00-0040699|100,OT,00-0040699,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,56,95
+OT|00-0040699|100,OT,00-0040699,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",0.4,55,95
 OT|00-0040699|101,OT,00-0040699,101,Run EPA through his gaps vs expected (24% of grade),0.043,25,95
 OT|00-0040699|102,OT,00-0040699,102,Penalty rate per snap (14% of grade),0.6%,67,95
 OT|00-0040699|103,OT,00-0040699,103,Team offensive line grade (14% of grade),65.0,59,95
@@ -17499,7 +17499,7 @@ OT|00-0040745|1,OT,00-0040745,1,Starts (50%+ of snaps),18,,
 OT|00-0040745|2,OT,00-0040745,2,Offensive snaps,"1,225",8,133
 OT|00-0040745|3,OT,00-0040745,3,Penalties,9,,
 OT|00-0040745|4,OT,00-0040745,4,Penalty yards,71,,
-OT|00-0040745|100,OT,00-0040745,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.9,3,95
+OT|00-0040745|100,OT,00-0040745,100,"Pressures allowed vs expected, per 100 pass snaps (33% of grade)",-0.8,4,95
 OT|00-0040745|101,OT,00-0040745,101,Run EPA through his gaps vs expected (24% of grade),-0.051,77,95
 OT|00-0040745|102,OT,00-0040745,102,Penalty rate per snap (14% of grade),0.6%,51,95
 OT|00-0040745|103,OT,00-0040745,103,Team offensive line grade (14% of grade),66.3,55,95
