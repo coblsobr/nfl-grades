@@ -11071,32 +11071,32 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|ARI|9,2026,regular,ARI,Offense,9,Sacks allowed,38,20
 2026|regular|TEN|9,2026,regular,TEN,Offense,9,Sacks allowed,31,13
 2026|regular|MIA|9,2026,regular,MIA,Offense,9,Sacks allowed,44,28
-2026|regular|SF|10,2026,regular,SF,Offense,10,Pressure rate allowed,18.2%,5
+2026|regular|SF|10,2026,regular,SF,Offense,10,Pressure rate allowed,18.2%,4
 2026|regular|BUF|10,2026,regular,BUF,Offense,10,Pressure rate allowed,16.6%,3
-2026|regular|JAX|10,2026,regular,JAX,Offense,10,Pressure rate allowed,18.8%,8
-2026|regular|CHI|10,2026,regular,CHI,Offense,10,Pressure rate allowed,18.9%,9
+2026|regular|JAX|10,2026,regular,JAX,Offense,10,Pressure rate allowed,18.8%,7
+2026|regular|CHI|10,2026,regular,CHI,Offense,10,Pressure rate allowed,18.9%,8
 2026|regular|SEA|10,2026,regular,SEA,Offense,10,Pressure rate allowed,25.5%,31
-2026|regular|KC|10,2026,regular,KC,Offense,10,Pressure rate allowed,17.8%,4
-2026|regular|DET|10,2026,regular,DET,Offense,10,Pressure rate allowed,19.3%,11
-2026|regular|MIN|10,2026,regular,MIN,Offense,10,Pressure rate allowed,21.5%,20
+2026|regular|KC|10,2026,regular,KC,Offense,10,Pressure rate allowed,19.5%,11
+2026|regular|DET|10,2026,regular,DET,Offense,10,Pressure rate allowed,19.3%,10
+2026|regular|MIN|10,2026,regular,MIN,Offense,10,Pressure rate allowed,21.5%,19
 2026|regular|LA|10,2026,regular,LA,Offense,10,Pressure rate allowed,15.5%,2
-2026|regular|DEN|10,2026,regular,DEN,Offense,10,Pressure rate allowed,18.2%,6
+2026|regular|DEN|10,2026,regular,DEN,Offense,10,Pressure rate allowed,18.2%,5
 2026|regular|CIN|10,2026,regular,CIN,Offense,10,Pressure rate allowed,22.3%,22
-2026|regular|NE|10,2026,regular,NE,Offense,10,Pressure rate allowed,19.5%,12
-2026|regular|GB|10,2026,regular,GB,Offense,10,Pressure rate allowed,19.6%,14
+2026|regular|NE|10,2026,regular,NE,Offense,10,Pressure rate allowed,22.3%,21
+2026|regular|GB|10,2026,regular,GB,Offense,10,Pressure rate allowed,19.6%,13
 2026|regular|CAR|10,2026,regular,CAR,Offense,10,Pressure rate allowed,27.1%,32
-2026|regular|HOU|10,2026,regular,HOU,Offense,10,Pressure rate allowed,20.2%,16
-2026|regular|TB|10,2026,regular,TB,Offense,10,Pressure rate allowed,18.9%,10
-2026|regular|PIT|10,2026,regular,PIT,Offense,10,Pressure rate allowed,18.8%,7
+2026|regular|HOU|10,2026,regular,HOU,Offense,10,Pressure rate allowed,20.2%,15
+2026|regular|TB|10,2026,regular,TB,Offense,10,Pressure rate allowed,18.9%,9
+2026|regular|PIT|10,2026,regular,PIT,Offense,10,Pressure rate allowed,18.8%,6
 2026|regular|CLE|10,2026,regular,CLE,Offense,10,Pressure rate allowed,23.3%,26
-2026|regular|NYG|10,2026,regular,NYG,Offense,10,Pressure rate allowed,20.7%,17
-2026|regular|NYJ|10,2026,regular,NYJ,Offense,10,Pressure rate allowed,21.1%,18
-2026|regular|DAL|10,2026,regular,DAL,Offense,10,Pressure rate allowed,19.5%,13
-2026|regular|WAS|10,2026,regular,WAS,Offense,10,Pressure rate allowed,19.8%,15
+2026|regular|NYG|10,2026,regular,NYG,Offense,10,Pressure rate allowed,20.7%,16
+2026|regular|NYJ|10,2026,regular,NYJ,Offense,10,Pressure rate allowed,21.1%,17
+2026|regular|DAL|10,2026,regular,DAL,Offense,10,Pressure rate allowed,19.5%,12
+2026|regular|WAS|10,2026,regular,WAS,Offense,10,Pressure rate allowed,19.8%,14
 2026|regular|LV|10,2026,regular,LV,Offense,10,Pressure rate allowed,24.5%,28
-2026|regular|BAL|10,2026,regular,BAL,Offense,10,Pressure rate allowed,22.1%,21
+2026|regular|BAL|10,2026,regular,BAL,Offense,10,Pressure rate allowed,22.1%,20
 2026|regular|ATL|10,2026,regular,ATL,Offense,10,Pressure rate allowed,14.6%,1
-2026|regular|NO|10,2026,regular,NO,Offense,10,Pressure rate allowed,21.5%,19
+2026|regular|NO|10,2026,regular,NO,Offense,10,Pressure rate allowed,21.5%,18
 2026|regular|IND|10,2026,regular,IND,Offense,10,Pressure rate allowed,22.4%,23
 2026|regular|LAC|10,2026,regular,LAC,Offense,10,Pressure rate allowed,23.0%,25
 2026|regular|PHI|10,2026,regular,PHI,Offense,10,Pressure rate allowed,23.9%,27
@@ -11428,20 +11428,20 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|JAX|21,2026,regular,JAX,Defense,21,Pressure rate,23.1%,16
 2026|regular|CHI|21,2026,regular,CHI,Defense,21,Pressure rate,23.8%,10
 2026|regular|SEA|21,2026,regular,SEA,Defense,21,Pressure rate,27.6%,2
-2026|regular|KC|21,2026,regular,KC,Defense,21,Pressure rate,17.9%,29
+2026|regular|KC|21,2026,regular,KC,Defense,21,Pressure rate,20.8%,25
 2026|regular|DET|21,2026,regular,DET,Defense,21,Pressure rate,23.6%,13
 2026|regular|MIN|21,2026,regular,MIN,Defense,21,Pressure rate,34.2%,1
 2026|regular|LA|21,2026,regular,LA,Defense,21,Pressure rate,17.5%,31
 2026|regular|DEN|21,2026,regular,DEN,Defense,21,Pressure rate,25.4%,3
 2026|regular|CIN|21,2026,regular,CIN,Defense,21,Pressure rate,24.4%,6
-2026|regular|NE|21,2026,regular,NE,Defense,21,Pressure rate,19.8%,26
+2026|regular|NE|21,2026,regular,NE,Defense,21,Pressure rate,21.5%,23
 2026|regular|GB|21,2026,regular,GB,Defense,21,Pressure rate,22.2%,19
-2026|regular|CAR|21,2026,regular,CAR,Defense,21,Pressure rate,21.3%,23
+2026|regular|CAR|21,2026,regular,CAR,Defense,21,Pressure rate,21.3%,24
 2026|regular|HOU|21,2026,regular,HOU,Defense,21,Pressure rate,24.9%,4
-2026|regular|TB|21,2026,regular,TB,Defense,21,Pressure rate,20.7%,24
+2026|regular|TB|21,2026,regular,TB,Defense,21,Pressure rate,20.7%,26
 2026|regular|PIT|21,2026,regular,PIT,Defense,21,Pressure rate,16.6%,32
 2026|regular|CLE|21,2026,regular,CLE,Defense,21,Pressure rate,23.4%,14
-2026|regular|NYG|21,2026,regular,NYG,Defense,21,Pressure rate,20.5%,25
+2026|regular|NYG|21,2026,regular,NYG,Defense,21,Pressure rate,20.5%,27
 2026|regular|NYJ|21,2026,regular,NYJ,Defense,21,Pressure rate,23.2%,15
 2026|regular|DAL|21,2026,regular,DAL,Defense,21,Pressure rate,23.6%,12
 2026|regular|WAS|21,2026,regular,WAS,Defense,21,Pressure rate,24.1%,8
@@ -11450,8 +11450,8 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|ATL|21,2026,regular,ATL,Defense,21,Pressure rate,24.1%,9
 2026|regular|NO|21,2026,regular,NO,Defense,21,Pressure rate,22.4%,17
 2026|regular|IND|21,2026,regular,IND,Defense,21,Pressure rate,21.8%,22
-2026|regular|LAC|21,2026,regular,LAC,Defense,21,Pressure rate,19.6%,27
-2026|regular|PHI|21,2026,regular,PHI,Defense,21,Pressure rate,18.8%,28
+2026|regular|LAC|21,2026,regular,LAC,Defense,21,Pressure rate,19.6%,28
+2026|regular|PHI|21,2026,regular,PHI,Defense,21,Pressure rate,18.8%,29
 2026|regular|ARI|21,2026,regular,ARI,Defense,21,Pressure rate,17.8%,30
 2026|regular|TEN|21,2026,regular,TEN,Defense,21,Pressure rate,21.9%,20
 2026|regular|MIA|21,2026,regular,MIA,Defense,21,Pressure rate,21.9%,21
@@ -11584,23 +11584,23 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|TEN|25,2026,regular,TEN,Offense,25,Average depth of target (yds),6.7,30
 2026|regular|MIA|25,2026,regular,MIA,Offense,25,Average depth of target (yds),9.1,3
 2026|regular|SF|26,2026,regular,SF,Offense,26,QB time to throw (sec),3.03,3
-2026|regular|BUF|26,2026,regular,BUF,Offense,26,QB time to throw (sec),2.90,11
-2026|regular|JAX|26,2026,regular,JAX,Offense,26,QB time to throw (sec),2.88,12
+2026|regular|BUF|26,2026,regular,BUF,Offense,26,QB time to throw (sec),2.90,10
+2026|regular|JAX|26,2026,regular,JAX,Offense,26,QB time to throw (sec),2.88,11
 2026|regular|CHI|26,2026,regular,CHI,Offense,26,QB time to throw (sec),3.30,1
 2026|regular|SEA|26,2026,regular,SEA,Offense,26,QB time to throw (sec),2.92,9
 2026|regular|KC|26,2026,regular,KC,Offense,26,QB time to throw (sec),2.73,28
 2026|regular|DET|26,2026,regular,DET,Offense,26,QB time to throw (sec),2.81,19
-2026|regular|MIN|26,2026,regular,MIN,Offense,26,QB time to throw (sec),2.86,15
+2026|regular|MIN|26,2026,regular,MIN,Offense,26,QB time to throw (sec),2.86,14
 2026|regular|LA|26,2026,regular,LA,Offense,26,QB time to throw (sec),2.73,29
 2026|regular|DEN|26,2026,regular,DEN,Offense,26,QB time to throw (sec),2.94,8
 2026|regular|CIN|26,2026,regular,CIN,Offense,26,QB time to throw (sec),2.75,25
 2026|regular|NE|26,2026,regular,NE,Offense,26,QB time to throw (sec),3.09,2
 2026|regular|GB|26,2026,regular,GB,Offense,26,QB time to throw (sec),2.60,30
 2026|regular|CAR|26,2026,regular,CAR,Offense,26,QB time to throw (sec),2.75,26
-2026|regular|HOU|26,2026,regular,HOU,Offense,26,QB time to throw (sec),2.87,13
-2026|regular|TB|26,2026,regular,TB,Offense,26,QB time to throw (sec),2.86,14
+2026|regular|HOU|26,2026,regular,HOU,Offense,26,QB time to throw (sec),2.87,12
+2026|regular|TB|26,2026,regular,TB,Offense,26,QB time to throw (sec),2.86,13
 2026|regular|PIT|26,2026,regular,PIT,Offense,26,QB time to throw (sec),2.80,21
-2026|regular|CLE|26,2026,regular,CLE,Offense,26,QB time to throw (sec),2.91,10
+2026|regular|CLE|26,2026,regular,CLE,Offense,26,QB time to throw (sec),2.83,15
 2026|regular|NYG|26,2026,regular,NYG,Offense,26,QB time to throw (sec),2.77,24
 2026|regular|NYJ|26,2026,regular,NYJ,Offense,26,QB time to throw (sec),2.96,7
 2026|regular|DAL|26,2026,regular,DAL,Offense,26,QB time to throw (sec),2.81,17
