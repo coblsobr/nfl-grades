@@ -10911,7 +10911,7 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|TEN|4,2026,regular,TEN,Offense,4,Points added per play (EPA),-0.013,21
 2026|regular|ARI|4,2026,regular,ARI,Offense,4,Points added per play (EPA),-0.064,27
 2026|regular|MIA|4,2026,regular,MIA,Offense,4,Points added per play (EPA),-0.077,30
-2026|regular|BUF|5,2026,regular,BUF,Offense,5,Success rate,48.4%,6
+2026|regular|BUF|5,2026,regular,BUF,Offense,5,Success rate,48.3%,6
 2026|regular|SF|5,2026,regular,SF,Offense,5,Success rate,51.0%,1
 2026|regular|JAX|5,2026,regular,JAX,Offense,5,Success rate,45.4%,12
 2026|regular|SEA|5,2026,regular,SEA,Offense,5,Success rate,45.8%,10
@@ -11072,34 +11072,34 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|ARI|9,2026,regular,ARI,Offense,9,Sacks allowed,40,20
 2026|regular|MIA|9,2026,regular,MIA,Offense,9,Sacks allowed,48,29
 2026|regular|BUF|10,2026,regular,BUF,Offense,10,Pressure rate allowed,16.8%,3
-2026|regular|SF|10,2026,regular,SF,Offense,10,Pressure rate allowed,18.3%,6
-2026|regular|JAX|10,2026,regular,JAX,Offense,10,Pressure rate allowed,18.5%,8
+2026|regular|SF|10,2026,regular,SF,Offense,10,Pressure rate allowed,18.3%,5
+2026|regular|JAX|10,2026,regular,JAX,Offense,10,Pressure rate allowed,18.5%,7
 2026|regular|SEA|10,2026,regular,SEA,Offense,10,Pressure rate allowed,25.7%,31
-2026|regular|KC|10,2026,regular,KC,Offense,10,Pressure rate allowed,19.4%,11
-2026|regular|CHI|10,2026,regular,CHI,Offense,10,Pressure rate allowed,19.5%,12
-2026|regular|DET|10,2026,regular,DET,Offense,10,Pressure rate allowed,17.9%,4
-2026|regular|DEN|10,2026,regular,DEN,Offense,10,Pressure rate allowed,18.0%,5
+2026|regular|KC|10,2026,regular,KC,Offense,10,Pressure rate allowed,19.4%,9
+2026|regular|CHI|10,2026,regular,CHI,Offense,10,Pressure rate allowed,19.5%,10
+2026|regular|DET|10,2026,regular,DET,Offense,10,Pressure rate allowed,20.3%,14
+2026|regular|DEN|10,2026,regular,DEN,Offense,10,Pressure rate allowed,18.0%,4
 2026|regular|MIN|10,2026,regular,MIN,Offense,10,Pressure rate allowed,21.7%,19
 2026|regular|CIN|10,2026,regular,CIN,Offense,10,Pressure rate allowed,22.2%,21
 2026|regular|LA|10,2026,regular,LA,Offense,10,Pressure rate allowed,16.3%,2
-2026|regular|GB|10,2026,regular,GB,Offense,10,Pressure rate allowed,20.0%,14
+2026|regular|GB|10,2026,regular,GB,Offense,10,Pressure rate allowed,20.0%,12
 2026|regular|CAR|10,2026,regular,CAR,Offense,10,Pressure rate allowed,26.9%,32
-2026|regular|TB|10,2026,regular,TB,Offense,10,Pressure rate allowed,18.6%,9
+2026|regular|TB|10,2026,regular,TB,Offense,10,Pressure rate allowed,18.6%,8
 2026|regular|NE|10,2026,regular,NE,Offense,10,Pressure rate allowed,22.5%,23
-2026|regular|HOU|10,2026,regular,HOU,Offense,10,Pressure rate allowed,20.6%,16
+2026|regular|HOU|10,2026,regular,HOU,Offense,10,Pressure rate allowed,20.6%,15
 2026|regular|NYJ|10,2026,regular,NYJ,Offense,10,Pressure rate allowed,21.3%,17
-2026|regular|PIT|10,2026,regular,PIT,Offense,10,Pressure rate allowed,18.4%,7
-2026|regular|CLE|10,2026,regular,CLE,Offense,10,Pressure rate allowed,24.6%,27
-2026|regular|NYG|10,2026,regular,NYG,Offense,10,Pressure rate allowed,19.4%,10
-2026|regular|WAS|10,2026,regular,WAS,Offense,10,Pressure rate allowed,19.9%,13
-2026|regular|DAL|10,2026,regular,DAL,Offense,10,Pressure rate allowed,20.1%,15
+2026|regular|PIT|10,2026,regular,PIT,Offense,10,Pressure rate allowed,18.4%,6
+2026|regular|CLE|10,2026,regular,CLE,Offense,10,Pressure rate allowed,24.6%,28
+2026|regular|NYG|10,2026,regular,NYG,Offense,10,Pressure rate allowed,20.6%,16
+2026|regular|WAS|10,2026,regular,WAS,Offense,10,Pressure rate allowed,19.9%,11
+2026|regular|DAL|10,2026,regular,DAL,Offense,10,Pressure rate allowed,20.1%,13
 2026|regular|LV|10,2026,regular,LV,Offense,10,Pressure rate allowed,23.8%,26
 2026|regular|BAL|10,2026,regular,BAL,Offense,10,Pressure rate allowed,23.6%,25
 2026|regular|NO|10,2026,regular,NO,Offense,10,Pressure rate allowed,21.5%,18
 2026|regular|ATL|10,2026,regular,ATL,Offense,10,Pressure rate allowed,15.4%,1
 2026|regular|LAC|10,2026,regular,LAC,Offense,10,Pressure rate allowed,22.7%,24
 2026|regular|IND|10,2026,regular,IND,Offense,10,Pressure rate allowed,21.8%,20
-2026|regular|PHI|10,2026,regular,PHI,Offense,10,Pressure rate allowed,24.6%,28
+2026|regular|PHI|10,2026,regular,PHI,Offense,10,Pressure rate allowed,24.5%,27
 2026|regular|TEN|10,2026,regular,TEN,Offense,10,Pressure rate allowed,24.8%,29
 2026|regular|ARI|10,2026,regular,ARI,Offense,10,Pressure rate allowed,22.2%,22
 2026|regular|MIA|10,2026,regular,MIA,Offense,10,Pressure rate allowed,25.1%,30
@@ -11289,7 +11289,7 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|BAL|16,2026,regular,BAL,Defense,16,Success rate allowed,44.6%,16
 2026|regular|NO|16,2026,regular,NO,Defense,16,Success rate allowed,45.8%,21
 2026|regular|ATL|16,2026,regular,ATL,Defense,16,Success rate allowed,45.5%,20
-2026|regular|LAC|16,2026,regular,LAC,Defense,16,Success rate allowed,44.1%,13
+2026|regular|LAC|16,2026,regular,LAC,Defense,16,Success rate allowed,44.0%,13
 2026|regular|IND|16,2026,regular,IND,Defense,16,Success rate allowed,44.2%,14
 2026|regular|PHI|16,2026,regular,PHI,Defense,16,Success rate allowed,44.9%,19
 2026|regular|TEN|16,2026,regular,TEN,Defense,16,Success rate allowed,48.0%,30
@@ -11423,58 +11423,58 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|TEN|20,2026,regular,TEN,Defense,20,Sacks,30,24
 2026|regular|ARI|20,2026,regular,ARI,Defense,20,Sacks,29,27
 2026|regular|MIA|20,2026,regular,MIA,Defense,20,Sacks,25,32
-2026|regular|BUF|21,2026,regular,BUF,Defense,21,Pressure rate,23.1%,16
+2026|regular|BUF|21,2026,regular,BUF,Defense,21,Pressure rate,23.1%,17
 2026|regular|SF|21,2026,regular,SF,Defense,21,Pressure rate,24.1%,8
-2026|regular|JAX|21,2026,regular,JAX,Defense,21,Pressure rate,23.4%,14
+2026|regular|JAX|21,2026,regular,JAX,Defense,21,Pressure rate,23.4%,15
 2026|regular|SEA|21,2026,regular,SEA,Defense,21,Pressure rate,27.5%,2
-2026|regular|KC|21,2026,regular,KC,Defense,21,Pressure rate,20.7%,26
+2026|regular|KC|21,2026,regular,KC,Defense,21,Pressure rate,20.7%,27
 2026|regular|CHI|21,2026,regular,CHI,Defense,21,Pressure rate,23.9%,10
-2026|regular|DET|21,2026,regular,DET,Defense,21,Pressure rate,22.3%,18
+2026|regular|DET|21,2026,regular,DET,Defense,21,Pressure rate,23.6%,12
 2026|regular|DEN|21,2026,regular,DEN,Defense,21,Pressure rate,25.1%,4
 2026|regular|MIN|21,2026,regular,MIN,Defense,21,Pressure rate,33.6%,1
 2026|regular|CIN|21,2026,regular,CIN,Defense,21,Pressure rate,23.7%,11
 2026|regular|LA|21,2026,regular,LA,Defense,21,Pressure rate,18.2%,31
-2026|regular|GB|21,2026,regular,GB,Defense,21,Pressure rate,22.7%,17
-2026|regular|CAR|21,2026,regular,CAR,Defense,21,Pressure rate,21.0%,25
-2026|regular|TB|21,2026,regular,TB,Defense,21,Pressure rate,21.2%,24
+2026|regular|GB|21,2026,regular,GB,Defense,21,Pressure rate,22.7%,18
+2026|regular|CAR|21,2026,regular,CAR,Defense,21,Pressure rate,21.0%,26
+2026|regular|TB|21,2026,regular,TB,Defense,21,Pressure rate,21.2%,25
 2026|regular|NE|21,2026,regular,NE,Defense,21,Pressure rate,21.7%,21
 2026|regular|HOU|21,2026,regular,HOU,Defense,21,Pressure rate,25.3%,3
-2026|regular|NYJ|21,2026,regular,NYJ,Defense,21,Pressure rate,23.4%,15
+2026|regular|NYJ|21,2026,regular,NYJ,Defense,21,Pressure rate,23.4%,16
 2026|regular|PIT|21,2026,regular,PIT,Defense,21,Pressure rate,17.1%,32
 2026|regular|CLE|21,2026,regular,CLE,Defense,21,Pressure rate,24.7%,5
-2026|regular|NYG|21,2026,regular,NYG,Defense,21,Pressure rate,19.1%,29
+2026|regular|NYG|21,2026,regular,NYG,Defense,21,Pressure rate,21.4%,24
 2026|regular|WAS|21,2026,regular,WAS,Defense,21,Pressure rate,24.2%,7
-2026|regular|DAL|21,2026,regular,DAL,Defense,21,Pressure rate,23.5%,13
+2026|regular|DAL|21,2026,regular,DAL,Defense,21,Pressure rate,23.4%,14
 2026|regular|LV|21,2026,regular,LV,Defense,21,Pressure rate,24.3%,6
 2026|regular|BAL|21,2026,regular,BAL,Defense,21,Pressure rate,23.9%,9
 2026|regular|NO|21,2026,regular,NO,Defense,21,Pressure rate,22.1%,19
-2026|regular|ATL|21,2026,regular,ATL,Defense,21,Pressure rate,23.6%,12
-2026|regular|LAC|21,2026,regular,LAC,Defense,21,Pressure rate,20.4%,27
+2026|regular|ATL|21,2026,regular,ATL,Defense,21,Pressure rate,23.6%,13
+2026|regular|LAC|21,2026,regular,LAC,Defense,21,Pressure rate,20.3%,28
 2026|regular|IND|21,2026,regular,IND,Defense,21,Pressure rate,21.7%,20
-2026|regular|PHI|21,2026,regular,PHI,Defense,21,Pressure rate,19.5%,28
+2026|regular|PHI|21,2026,regular,PHI,Defense,21,Pressure rate,19.4%,29
 2026|regular|TEN|21,2026,regular,TEN,Defense,21,Pressure rate,21.4%,23
 2026|regular|ARI|21,2026,regular,ARI,Defense,21,Pressure rate,18.3%,30
 2026|regular|MIA|21,2026,regular,MIA,Defense,21,Pressure rate,21.7%,22
 2026|regular|BUF|22,2026,regular,BUF,Offense,22,Explosive play rate,10.3%,3
 2026|regular|SF|22,2026,regular,SF,Offense,22,Explosive play rate,10.5%,2
 2026|regular|JAX|22,2026,regular,JAX,Offense,22,Explosive play rate,8.6%,11
-2026|regular|SEA|22,2026,regular,SEA,Offense,22,Explosive play rate,7.9%,21
+2026|regular|SEA|22,2026,regular,SEA,Offense,22,Explosive play rate,7.9%,20
 2026|regular|KC|22,2026,regular,KC,Offense,22,Explosive play rate,9.2%,6
 2026|regular|CHI|22,2026,regular,CHI,Offense,22,Explosive play rate,8.6%,10
 2026|regular|DET|22,2026,regular,DET,Offense,22,Explosive play rate,10.6%,1
 2026|regular|DEN|22,2026,regular,DEN,Offense,22,Explosive play rate,7.5%,26
 2026|regular|MIN|22,2026,regular,MIN,Offense,22,Explosive play rate,8.3%,14
 2026|regular|CIN|22,2026,regular,CIN,Offense,22,Explosive play rate,9.1%,8
-2026|regular|LA|22,2026,regular,LA,Offense,22,Explosive play rate,7.9%,20
+2026|regular|LA|22,2026,regular,LA,Offense,22,Explosive play rate,7.9%,19
 2026|regular|GB|22,2026,regular,GB,Offense,22,Explosive play rate,9.4%,4
 2026|regular|CAR|22,2026,regular,CAR,Offense,22,Explosive play rate,9.2%,7
 2026|regular|TB|22,2026,regular,TB,Offense,22,Explosive play rate,7.5%,25
 2026|regular|NE|22,2026,regular,NE,Offense,22,Explosive play rate,8.4%,12
-2026|regular|HOU|22,2026,regular,HOU,Offense,22,Explosive play rate,7.9%,22
+2026|regular|HOU|22,2026,regular,HOU,Offense,22,Explosive play rate,7.9%,21
 2026|regular|NYJ|22,2026,regular,NYJ,Offense,22,Explosive play rate,9.3%,5
 2026|regular|PIT|22,2026,regular,PIT,Offense,22,Explosive play rate,7.8%,24
 2026|regular|CLE|22,2026,regular,CLE,Offense,22,Explosive play rate,7.3%,27
-2026|regular|NYG|22,2026,regular,NYG,Offense,22,Explosive play rate,8.0%,18
+2026|regular|NYG|22,2026,regular,NYG,Offense,22,Explosive play rate,7.9%,22
 2026|regular|WAS|22,2026,regular,WAS,Offense,22,Explosive play rate,8.2%,15
 2026|regular|DAL|22,2026,regular,DAL,Offense,22,Explosive play rate,7.8%,23
 2026|regular|LV|22,2026,regular,LV,Offense,22,Explosive play rate,8.0%,17
@@ -11482,10 +11482,10 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|NO|22,2026,regular,NO,Offense,22,Explosive play rate,7.3%,28
 2026|regular|ATL|22,2026,regular,ATL,Offense,22,Explosive play rate,8.4%,13
 2026|regular|LAC|22,2026,regular,LAC,Offense,22,Explosive play rate,7.3%,29
-2026|regular|IND|22,2026,regular,IND,Offense,22,Explosive play rate,8.0%,19
-2026|regular|PHI|22,2026,regular,PHI,Offense,22,Explosive play rate,6.2%,31
+2026|regular|IND|22,2026,regular,IND,Offense,22,Explosive play rate,8.0%,18
+2026|regular|PHI|22,2026,regular,PHI,Offense,22,Explosive play rate,6.1%,32
 2026|regular|TEN|22,2026,regular,TEN,Offense,22,Explosive play rate,6.8%,30
-2026|regular|ARI|22,2026,regular,ARI,Offense,22,Explosive play rate,6.2%,32
+2026|regular|ARI|22,2026,regular,ARI,Offense,22,Explosive play rate,6.2%,31
 2026|regular|MIA|22,2026,regular,MIA,Offense,22,Explosive play rate,8.1%,16
 2026|regular|BUF|23,2026,regular,BUF,Offense,23,Early-down EPA per play,0.090,5
 2026|regular|SF|23,2026,regular,SF,Offense,23,Early-down EPA per play,0.137,1
@@ -11533,37 +11533,37 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|GB|24,2026,regular,GB,Offense,24,Pass rate over expected,+3.8%,4
 2026|regular|CAR|24,2026,regular,CAR,Offense,24,Pass rate over expected,+1.5%,9
 2026|regular|TB|24,2026,regular,TB,Offense,24,Pass rate over expected,-6.7%,31
-2026|regular|NE|24,2026,regular,NE,Offense,24,Pass rate over expected,-1.5%,17
+2026|regular|NE|24,2026,regular,NE,Offense,24,Pass rate over expected,-1.5%,18
 2026|regular|HOU|24,2026,regular,HOU,Offense,24,Pass rate over expected,+2.1%,6
-2026|regular|NYJ|24,2026,regular,NYJ,Offense,24,Pass rate over expected,-3.5%,24
-2026|regular|PIT|24,2026,regular,PIT,Offense,24,Pass rate over expected,-1.6%,18
+2026|regular|NYJ|24,2026,regular,NYJ,Offense,24,Pass rate over expected,-3.5%,25
+2026|regular|PIT|24,2026,regular,PIT,Offense,24,Pass rate over expected,-1.5%,17
 2026|regular|CLE|24,2026,regular,CLE,Offense,24,Pass rate over expected,+1.0%,10
-2026|regular|NYG|24,2026,regular,NYG,Offense,24,Pass rate over expected,-3.6%,25
+2026|regular|NYG|24,2026,regular,NYG,Offense,24,Pass rate over expected,-3.5%,24
 2026|regular|WAS|24,2026,regular,WAS,Offense,24,Pass rate over expected,-0.0%,13
 2026|regular|DAL|24,2026,regular,DAL,Offense,24,Pass rate over expected,+1.6%,8
-2026|regular|LV|24,2026,regular,LV,Offense,24,Pass rate over expected,-2.6%,19
+2026|regular|LV|24,2026,regular,LV,Offense,24,Pass rate over expected,-2.5%,19
 2026|regular|BAL|24,2026,regular,BAL,Offense,24,Pass rate over expected,-2.7%,20
 2026|regular|NO|24,2026,regular,NO,Offense,24,Pass rate over expected,+0.2%,11
 2026|regular|ATL|24,2026,regular,ATL,Offense,24,Pass rate over expected,-5.3%,28
 2026|regular|LAC|24,2026,regular,LAC,Offense,24,Pass rate over expected,-6.6%,30
-2026|regular|IND|24,2026,regular,IND,Offense,24,Pass rate over expected,-4.8%,27
-2026|regular|PHI|24,2026,regular,PHI,Offense,24,Pass rate over expected,-2.9%,21
+2026|regular|IND|24,2026,regular,IND,Offense,24,Pass rate over expected,-4.7%,27
+2026|regular|PHI|24,2026,regular,PHI,Offense,24,Pass rate over expected,-2.8%,21
 2026|regular|TEN|24,2026,regular,TEN,Offense,24,Pass rate over expected,-3.6%,26
 2026|regular|ARI|24,2026,regular,ARI,Offense,24,Pass rate over expected,-2.9%,22
 2026|regular|MIA|24,2026,regular,MIA,Offense,24,Pass rate over expected,-8.9%,32
-2026|regular|BUF|25,2026,regular,BUF,Offense,25,Average depth of target (yds),8.9,5
+2026|regular|BUF|25,2026,regular,BUF,Offense,25,Average depth of target (yds),8.9,4
 2026|regular|SF|25,2026,regular,SF,Offense,25,Average depth of target (yds),7.5,19
 2026|regular|JAX|25,2026,regular,JAX,Offense,25,Average depth of target (yds),8.8,6
 2026|regular|SEA|25,2026,regular,SEA,Offense,25,Average depth of target (yds),7.0,27
 2026|regular|KC|25,2026,regular,KC,Offense,25,Average depth of target (yds),6.4,32
 2026|regular|CHI|25,2026,regular,CHI,Offense,25,Average depth of target (yds),8.1,10
 2026|regular|DET|25,2026,regular,DET,Offense,25,Average depth of target (yds),7.4,22
-2026|regular|DEN|25,2026,regular,DEN,Offense,25,Average depth of target (yds),6.5,31
+2026|regular|DEN|25,2026,regular,DEN,Offense,25,Average depth of target (yds),6.6,31
 2026|regular|MIN|25,2026,regular,MIN,Offense,25,Average depth of target (yds),7.4,24
 2026|regular|CIN|25,2026,regular,CIN,Offense,25,Average depth of target (yds),7.6,18
 2026|regular|LA|25,2026,regular,LA,Offense,25,Average depth of target (yds),7.0,28
 2026|regular|GB|25,2026,regular,GB,Offense,25,Average depth of target (yds),9.4,2
-2026|regular|CAR|25,2026,regular,CAR,Offense,25,Average depth of target (yds),7.5,20
+2026|regular|CAR|25,2026,regular,CAR,Offense,25,Average depth of target (yds),7.5,21
 2026|regular|TB|25,2026,regular,TB,Offense,25,Average depth of target (yds),7.1,26
 2026|regular|NE|25,2026,regular,NE,Offense,25,Average depth of target (yds),8.2,9
 2026|regular|HOU|25,2026,regular,HOU,Offense,25,Average depth of target (yds),8.5,7
@@ -11572,8 +11572,8 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|CLE|25,2026,regular,CLE,Offense,25,Average depth of target (yds),6.8,30
 2026|regular|NYG|25,2026,regular,NYG,Offense,25,Average depth of target (yds),10.1,1
 2026|regular|WAS|25,2026,regular,WAS,Offense,25,Average depth of target (yds),8.5,8
-2026|regular|DAL|25,2026,regular,DAL,Offense,25,Average depth of target (yds),8.9,4
-2026|regular|LV|25,2026,regular,LV,Offense,25,Average depth of target (yds),7.5,21
+2026|regular|DAL|25,2026,regular,DAL,Offense,25,Average depth of target (yds),8.9,5
+2026|regular|LV|25,2026,regular,LV,Offense,25,Average depth of target (yds),7.5,20
 2026|regular|BAL|25,2026,regular,BAL,Offense,25,Average depth of target (yds),7.2,25
 2026|regular|NO|25,2026,regular,NO,Offense,25,Average depth of target (yds),7.9,13
 2026|regular|ATL|25,2026,regular,ATL,Offense,25,Average depth of target (yds),7.8,17
@@ -11587,32 +11587,32 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|SF|26,2026,regular,SF,Offense,26,QB time to throw (sec),3.03,3
 2026|regular|JAX|26,2026,regular,JAX,Offense,26,QB time to throw (sec),2.88,12
 2026|regular|SEA|26,2026,regular,SEA,Offense,26,QB time to throw (sec),2.92,10
-2026|regular|KC|26,2026,regular,KC,Offense,26,QB time to throw (sec),2.72,30
+2026|regular|KC|26,2026,regular,KC,Offense,26,QB time to throw (sec),2.72,29
 2026|regular|CHI|26,2026,regular,CHI,Offense,26,QB time to throw (sec),3.30,1
-2026|regular|DET|26,2026,regular,DET,Offense,26,QB time to throw (sec),2.82,21
+2026|regular|DET|26,2026,regular,DET,Offense,26,QB time to throw (sec),2.82,20
 2026|regular|DEN|26,2026,regular,DEN,Offense,26,QB time to throw (sec),2.94,8
-2026|regular|MIN|26,2026,regular,MIN,Offense,26,QB time to throw (sec),2.85,15
-2026|regular|CIN|26,2026,regular,CIN,Offense,26,QB time to throw (sec),2.76,26
-2026|regular|LA|26,2026,regular,LA,Offense,26,QB time to throw (sec),2.75,28
-2026|regular|GB|26,2026,regular,GB,Offense,26,QB time to throw (sec),2.63,31
-2026|regular|CAR|26,2026,regular,CAR,Offense,26,QB time to throw (sec),2.75,27
-2026|regular|TB|26,2026,regular,TB,Offense,26,QB time to throw (sec),2.83,17
+2026|regular|MIN|26,2026,regular,MIN,Offense,26,QB time to throw (sec),2.85,14
+2026|regular|CIN|26,2026,regular,CIN,Offense,26,QB time to throw (sec),2.76,24
+2026|regular|LA|26,2026,regular,LA,Offense,26,QB time to throw (sec),2.75,26
+2026|regular|GB|26,2026,regular,GB,Offense,26,QB time to throw (sec),2.63,30
+2026|regular|CAR|26,2026,regular,CAR,Offense,26,QB time to throw (sec),2.75,25
+2026|regular|TB|26,2026,regular,TB,Offense,26,QB time to throw (sec),2.83,16
 2026|regular|NE|26,2026,regular,NE,Offense,26,QB time to throw (sec),3.08,2
 2026|regular|HOU|26,2026,regular,HOU,Offense,26,QB time to throw (sec),2.87,13
 2026|regular|NYJ|26,2026,regular,NYJ,Offense,26,QB time to throw (sec),2.96,7
-2026|regular|PIT|26,2026,regular,PIT,Offense,26,QB time to throw (sec),2.80,22
+2026|regular|PIT|26,2026,regular,PIT,Offense,26,QB time to throw (sec),2.72,28
 2026|regular|CLE|26,2026,regular,CLE,Offense,26,QB time to throw (sec),2.94,9
-2026|regular|NYG|26,2026,regular,NYG,Offense,26,QB time to throw (sec),2.79,23
-2026|regular|WAS|26,2026,regular,WAS,Offense,26,QB time to throw (sec),2.77,25
-2026|regular|DAL|26,2026,regular,DAL,Offense,26,QB time to throw (sec),2.82,19
+2026|regular|NYG|26,2026,regular,NYG,Offense,26,QB time to throw (sec),2.79,22
+2026|regular|WAS|26,2026,regular,WAS,Offense,26,QB time to throw (sec),2.77,23
+2026|regular|DAL|26,2026,regular,DAL,Offense,26,QB time to throw (sec),2.82,18
 2026|regular|LV|26,2026,regular,LV,Offense,26,QB time to throw (sec),2.98,4
-2026|regular|BAL|26,2026,regular,BAL,Offense,26,QB time to throw (sec),2.84,16
-2026|regular|NO|26,2026,regular,NO,Offense,26,QB time to throw (sec),2.79,24
-2026|regular|ATL|26,2026,regular,ATL,Offense,26,QB time to throw (sec),2.74,29
-2026|regular|LAC|26,2026,regular,LAC,Offense,26,QB time to throw (sec),2.82,18
-2026|regular|IND|26,2026,regular,IND,Offense,26,QB time to throw (sec),2.86,14
+2026|regular|BAL|26,2026,regular,BAL,Offense,26,QB time to throw (sec),2.84,15
+2026|regular|NO|26,2026,regular,NO,Offense,26,QB time to throw (sec),2.79,21
+2026|regular|ATL|26,2026,regular,ATL,Offense,26,QB time to throw (sec),2.74,27
+2026|regular|LAC|26,2026,regular,LAC,Offense,26,QB time to throw (sec),2.82,17
+2026|regular|IND|26,2026,regular,IND,Offense,26,QB time to throw (sec),,
 2026|regular|PHI|26,2026,regular,PHI,Offense,26,QB time to throw (sec),2.97,6
-2026|regular|TEN|26,2026,regular,TEN,Offense,26,QB time to throw (sec),2.82,20
+2026|regular|TEN|26,2026,regular,TEN,Offense,26,QB time to throw (sec),2.82,19
 2026|regular|ARI|26,2026,regular,ARI,Offense,26,QB time to throw (sec),,
 2026|regular|MIA|26,2026,regular,MIA,Offense,26,QB time to throw (sec),2.98,5
 2026|regular|BUF|27,2026,regular,BUF,Offense,27,Go-for-it rate on 4th and 1-2,93.8%,1
@@ -11655,27 +11655,27 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|CHI|28,2026,regular,CHI,Defense,28,Explosive plays allowed rate,8.9%,19
 2026|regular|DET|28,2026,regular,DET,Defense,28,Explosive plays allowed rate,7.6%,11
 2026|regular|DEN|28,2026,regular,DEN,Defense,28,Explosive plays allowed rate,8.1%,12
-2026|regular|MIN|28,2026,regular,MIN,Defense,28,Explosive plays allowed rate,8.2%,14
+2026|regular|MIN|28,2026,regular,MIN,Defense,28,Explosive plays allowed rate,8.2%,15
 2026|regular|CIN|28,2026,regular,CIN,Defense,28,Explosive plays allowed rate,9.9%,31
 2026|regular|LA|28,2026,regular,LA,Defense,28,Explosive plays allowed rate,7.1%,7
 2026|regular|GB|28,2026,regular,GB,Defense,28,Explosive plays allowed rate,7.1%,8
-2026|regular|CAR|28,2026,regular,CAR,Defense,28,Explosive plays allowed rate,8.3%,16
+2026|regular|CAR|28,2026,regular,CAR,Defense,28,Explosive plays allowed rate,8.3%,17
 2026|regular|TB|28,2026,regular,TB,Defense,28,Explosive plays allowed rate,7.4%,10
 2026|regular|NE|28,2026,regular,NE,Defense,28,Explosive plays allowed rate,9.5%,26
 2026|regular|HOU|28,2026,regular,HOU,Defense,28,Explosive plays allowed rate,8.6%,18
 2026|regular|NYJ|28,2026,regular,NYJ,Defense,28,Explosive plays allowed rate,8.2%,13
 2026|regular|PIT|28,2026,regular,PIT,Defense,28,Explosive plays allowed rate,7.1%,9
 2026|regular|CLE|28,2026,regular,CLE,Defense,28,Explosive plays allowed rate,10.1%,32
-2026|regular|NYG|28,2026,regular,NYG,Defense,28,Explosive plays allowed rate,8.3%,17
+2026|regular|NYG|28,2026,regular,NYG,Defense,28,Explosive plays allowed rate,8.2%,14
 2026|regular|WAS|28,2026,regular,WAS,Defense,28,Explosive plays allowed rate,6.6%,4
-2026|regular|DAL|28,2026,regular,DAL,Defense,28,Explosive plays allowed rate,9.8%,29
-2026|regular|LV|28,2026,regular,LV,Defense,28,Explosive plays allowed rate,9.8%,28
+2026|regular|DAL|28,2026,regular,DAL,Defense,28,Explosive plays allowed rate,9.7%,28
+2026|regular|LV|28,2026,regular,LV,Defense,28,Explosive plays allowed rate,9.8%,29
 2026|regular|BAL|28,2026,regular,BAL,Defense,28,Explosive plays allowed rate,6.8%,5
 2026|regular|NO|28,2026,regular,NO,Defense,28,Explosive plays allowed rate,9.2%,23
 2026|regular|ATL|28,2026,regular,ATL,Defense,28,Explosive plays allowed rate,9.7%,27
 2026|regular|LAC|28,2026,regular,LAC,Defense,28,Explosive plays allowed rate,9.0%,22
 2026|regular|IND|28,2026,regular,IND,Defense,28,Explosive plays allowed rate,9.9%,30
-2026|regular|PHI|28,2026,regular,PHI,Defense,28,Explosive plays allowed rate,8.3%,15
+2026|regular|PHI|28,2026,regular,PHI,Defense,28,Explosive plays allowed rate,8.3%,16
 2026|regular|TEN|28,2026,regular,TEN,Defense,28,Explosive plays allowed rate,9.4%,25
 2026|regular|ARI|28,2026,regular,ARI,Defense,28,Explosive plays allowed rate,9.0%,20
 2026|regular|MIA|28,2026,regular,MIA,Defense,28,Explosive plays allowed rate,9.3%,24
@@ -11812,7 +11812,7 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|JAX|33,2026,regular,JAX,Special teams,33,Special teams points added per game,0.79,9
 2026|regular|SEA|33,2026,regular,SEA,Special teams,33,Special teams points added per game,2.01,4
 2026|regular|KC|33,2026,regular,KC,Special teams,33,Special teams points added per game,-2.57,31
-2026|regular|CHI|33,2026,regular,CHI,Special teams,33,Special teams points added per game,2.29,3
+2026|regular|CHI|33,2026,regular,CHI,Special teams,33,Special teams points added per game,2.28,3
 2026|regular|DET|33,2026,regular,DET,Special teams,33,Special teams points added per game,1.62,5
 2026|regular|DEN|33,2026,regular,DEN,Special teams,33,Special teams points added per game,1.05,7
 2026|regular|MIN|33,2026,regular,MIN,Special teams,33,Special teams points added per game,2.63,1
@@ -11883,18 +11883,18 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|DEN|201,2026,regular,DEN,Coaching,201,Play-calling rank,,5
 2026|regular|DET|201,2026,regular,DET,Coaching,201,Play-calling rank,,15
 2026|regular|GB|201,2026,regular,GB,Coaching,201,Play-calling rank,,4
-2026|regular|HOU|201,2026,regular,HOU,Coaching,201,Play-calling rank,,7
-2026|regular|IND|201,2026,regular,IND,Coaching,201,Play-calling rank,,20
+2026|regular|HOU|201,2026,regular,HOU,Coaching,201,Play-calling rank,,8
+2026|regular|IND|201,2026,regular,IND,Coaching,201,Play-calling rank,,19
 2026|regular|JAX|201,2026,regular,JAX,Coaching,201,Play-calling rank,,14
 2026|regular|KC|201,2026,regular,KC,Coaching,201,Play-calling rank,,1
 2026|regular|LA|201,2026,regular,LA,Coaching,201,Play-calling rank,,9
-2026|regular|LAC|201,2026,regular,LAC,Coaching,201,Play-calling rank,,27
+2026|regular|LAC|201,2026,regular,LAC,Coaching,201,Play-calling rank,,28
 2026|regular|LV|201,2026,regular,LV,Coaching,201,Play-calling rank,,10
 2026|regular|MIA|201,2026,regular,MIA,Coaching,201,Play-calling rank,,30
 2026|regular|MIN|201,2026,regular,MIN,Coaching,201,Play-calling rank,,18
 2026|regular|NE|201,2026,regular,NE,Coaching,201,Play-calling rank,,24
 2026|regular|NO|201,2026,regular,NO,Coaching,201,Play-calling rank,,26
-2026|regular|NYG|201,2026,regular,NYG,Coaching,201,Play-calling rank,,19
+2026|regular|NYG|201,2026,regular,NYG,Coaching,201,Play-calling rank,,20
 2026|regular|NYJ|201,2026,regular,NYJ,Coaching,201,Play-calling rank,,11
 2026|regular|PHI|201,2026,regular,PHI,Coaching,201,Play-calling rank,,31
 2026|regular|PIT|201,2026,regular,PIT,Coaching,201,Play-calling rank,,25
@@ -12066,7 +12066,7 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|ARI|207,2026,regular,ARI,Play calling,207,Early-down pass rate vs. expected (neutral),-5.5%,26
 2026|regular|ATL|207,2026,regular,ATL,Play calling,207,Early-down pass rate vs. expected (neutral),-7.7%,28
 2026|regular|BAL|207,2026,regular,BAL,Play calling,207,Early-down pass rate vs. expected (neutral),-1.4%,16
-2026|regular|BUF|207,2026,regular,BUF,Play calling,207,Early-down pass rate vs. expected (neutral),-2.3%,19
+2026|regular|BUF|207,2026,regular,BUF,Play calling,207,Early-down pass rate vs. expected (neutral),-2.3%,20
 2026|regular|CAR|207,2026,regular,CAR,Play calling,207,Early-down pass rate vs. expected (neutral),+4.5%,5
 2026|regular|CHI|207,2026,regular,CHI,Play calling,207,Early-down pass rate vs. expected (neutral),-0.2%,11
 2026|regular|CIN|207,2026,regular,CIN,Play calling,207,Early-down pass rate vs. expected (neutral),+13.5%,1
@@ -12076,17 +12076,17 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|DET|207,2026,regular,DET,Play calling,207,Early-down pass rate vs. expected (neutral),-0.6%,13
 2026|regular|GB|207,2026,regular,GB,Play calling,207,Early-down pass rate vs. expected (neutral),+0.7%,9
 2026|regular|HOU|207,2026,regular,HOU,Play calling,207,Early-down pass rate vs. expected (neutral),+2.8%,7
-2026|regular|IND|207,2026,regular,IND,Play calling,207,Early-down pass rate vs. expected (neutral),-2.3%,18
+2026|regular|IND|207,2026,regular,IND,Play calling,207,Early-down pass rate vs. expected (neutral),-2.3%,19
 2026|regular|JAX|207,2026,regular,JAX,Play calling,207,Early-down pass rate vs. expected (neutral),-3.9%,23
 2026|regular|KC|207,2026,regular,KC,Play calling,207,Early-down pass rate vs. expected (neutral),+2.7%,8
 2026|regular|LA|207,2026,regular,LA,Play calling,207,Early-down pass rate vs. expected (neutral),+5.0%,2
 2026|regular|LAC|207,2026,regular,LAC,Play calling,207,Early-down pass rate vs. expected (neutral),-10.0%,31
-2026|regular|LV|207,2026,regular,LV,Play calling,207,Early-down pass rate vs. expected (neutral),-2.3%,20
-2026|regular|MIA|207,2026,regular,MIA,Play calling,207,Early-down pass rate vs. expected (neutral),-8.7%,30
+2026|regular|LV|207,2026,regular,LV,Play calling,207,Early-down pass rate vs. expected (neutral),-2.1%,18
+2026|regular|MIA|207,2026,regular,MIA,Play calling,207,Early-down pass rate vs. expected (neutral),-8.6%,30
 2026|regular|MIN|207,2026,regular,MIN,Play calling,207,Early-down pass rate vs. expected (neutral),-0.5%,12
 2026|regular|NE|207,2026,regular,NE,Play calling,207,Early-down pass rate vs. expected (neutral),-3.4%,22
 2026|regular|NO|207,2026,regular,NO,Play calling,207,Early-down pass rate vs. expected (neutral),+0.4%,10
-2026|regular|NYG|207,2026,regular,NYG,Play calling,207,Early-down pass rate vs. expected (neutral),-6.2%,27
+2026|regular|NYG|207,2026,regular,NYG,Play calling,207,Early-down pass rate vs. expected (neutral),-5.9%,27
 2026|regular|NYJ|207,2026,regular,NYJ,Play calling,207,Early-down pass rate vs. expected (neutral),-4.9%,24
 2026|regular|PHI|207,2026,regular,PHI,Play calling,207,Early-down pass rate vs. expected (neutral),-5.0%,25
 2026|regular|PIT|207,2026,regular,PIT,Play calling,207,Early-down pass rate vs. expected (neutral),-0.7%,14
@@ -12182,7 +12182,7 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|MIN|210,2026,regular,MIN,Play calling,210,Pass rate inside the 3 vs. expected,+14.3%,3
 2026|regular|NE|210,2026,regular,NE,Play calling,210,Pass rate inside the 3 vs. expected,+18.2%,1
 2026|regular|NO|210,2026,regular,NO,Play calling,210,Pass rate inside the 3 vs. expected,-10.6%,23
-2026|regular|NYG|210,2026,regular,NYG,Play calling,210,Pass rate inside the 3 vs. expected,-6.1%,18
+2026|regular|NYG|210,2026,regular,NYG,Play calling,210,Pass rate inside the 3 vs. expected,-6.2%,18
 2026|regular|NYJ|210,2026,regular,NYJ,Play calling,210,Pass rate inside the 3 vs. expected,-7.8%,21
 2026|regular|PHI|210,2026,regular,PHI,Play calling,210,Pass rate inside the 3 vs. expected,-31.4%,32
 2026|regular|PIT|210,2026,regular,PIT,Play calling,210,Pass rate inside the 3 vs. expected,+16.7%,2
@@ -12236,7 +12236,7 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|DET|212,2026,regular,DET,Play calling,212,Play-action rate,31%,3
 2026|regular|GB|212,2026,regular,GB,Play calling,212,Play-action rate,18%,27
 2026|regular|HOU|212,2026,regular,HOU,Play calling,212,Play-action rate,21%,23
-2026|regular|IND|212,2026,regular,IND,Play calling,212,Play-action rate,28%,5
+2026|regular|IND|212,2026,regular,IND,Play calling,212,Play-action rate,29%,4
 2026|regular|JAX|212,2026,regular,JAX,Play calling,212,Play-action rate,25%,11
 2026|regular|KC|212,2026,regular,KC,Play calling,212,Play-action rate,28%,6
 2026|regular|LA|212,2026,regular,LA,Play calling,212,Play-action rate,27%,7
@@ -12250,38 +12250,38 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|NYJ|212,2026,regular,NYJ,Play calling,212,Play-action rate,21%,21
 2026|regular|PHI|212,2026,regular,PHI,Play calling,212,Play-action rate,18%,29
 2026|regular|PIT|212,2026,regular,PIT,Play calling,212,Play-action rate,16%,31
-2026|regular|SEA|212,2026,regular,SEA,Play calling,212,Play-action rate,28%,4
+2026|regular|SEA|212,2026,regular,SEA,Play calling,212,Play-action rate,28%,5
 2026|regular|SF|212,2026,regular,SF,Play calling,212,Play-action rate,22%,16
 2026|regular|TB|212,2026,regular,TB,Play calling,212,Play-action rate,18%,28
 2026|regular|TEN|212,2026,regular,TEN,Play calling,212,Play-action rate,22%,15
 2026|regular|WAS|212,2026,regular,WAS,Play calling,212,Play-action rate,21%,19
 2026|regular|ARI|213,2026,regular,ARI,Play calling,213,Play-action EPA boost,+0.015,17
-2026|regular|ATL|213,2026,regular,ATL,Play calling,213,Play-action EPA boost,+0.031,13
+2026|regular|ATL|213,2026,regular,ATL,Play calling,213,Play-action EPA boost,+0.031,14
 2026|regular|BAL|213,2026,regular,BAL,Play calling,213,Play-action EPA boost,+0.097,8
-2026|regular|BUF|213,2026,regular,BUF,Play calling,213,Play-action EPA boost,-0.014,23
+2026|regular|BUF|213,2026,regular,BUF,Play calling,213,Play-action EPA boost,-0.014,22
 2026|regular|CAR|213,2026,regular,CAR,Play calling,213,Play-action EPA boost,-0.054,27
 2026|regular|CHI|213,2026,regular,CHI,Play calling,213,Play-action EPA boost,+0.018,16
 2026|regular|CIN|213,2026,regular,CIN,Play calling,213,Play-action EPA boost,-0.007,21
 2026|regular|CLE|213,2026,regular,CLE,Play calling,213,Play-action EPA boost,-0.050,25
-2026|regular|DAL|213,2026,regular,DAL,Play calling,213,Play-action EPA boost,-0.014,22
+2026|regular|DAL|213,2026,regular,DAL,Play calling,213,Play-action EPA boost,-0.014,23
 2026|regular|DEN|213,2026,regular,DEN,Play calling,213,Play-action EPA boost,+0.064,11
 2026|regular|DET|213,2026,regular,DET,Play calling,213,Play-action EPA boost,-0.083,28
 2026|regular|GB|213,2026,regular,GB,Play calling,213,Play-action EPA boost,+0.197,3
 2026|regular|HOU|213,2026,regular,HOU,Play calling,213,Play-action EPA boost,+0.071,9
-2026|regular|IND|213,2026,regular,IND,Play calling,213,Play-action EPA boost,+0.020,15
+2026|regular|IND|213,2026,regular,IND,Play calling,213,Play-action EPA boost,+0.033,13
 2026|regular|JAX|213,2026,regular,JAX,Play calling,213,Play-action EPA boost,+0.236,1
 2026|regular|KC|213,2026,regular,KC,Play calling,213,Play-action EPA boost,+0.121,7
 2026|regular|LA|213,2026,regular,LA,Play calling,213,Play-action EPA boost,-0.001,20
 2026|regular|LAC|213,2026,regular,LAC,Play calling,213,Play-action EPA boost,-0.149,31
-2026|regular|LV|213,2026,regular,LV,Play calling,213,Play-action EPA boost,+0.219,2
-2026|regular|MIA|213,2026,regular,MIA,Play calling,213,Play-action EPA boost,+0.029,14
+2026|regular|LV|213,2026,regular,LV,Play calling,213,Play-action EPA boost,+0.218,2
+2026|regular|MIA|213,2026,regular,MIA,Play calling,213,Play-action EPA boost,+0.029,15
 2026|regular|MIN|213,2026,regular,MIN,Play calling,213,Play-action EPA boost,+0.121,6
 2026|regular|NE|213,2026,regular,NE,Play calling,213,Play-action EPA boost,-0.053,26
 2026|regular|NO|213,2026,regular,NO,Play calling,213,Play-action EPA boost,+0.139,5
-2026|regular|NYG|213,2026,regular,NYG,Play calling,213,Play-action EPA boost,+0.002,19
+2026|regular|NYG|213,2026,regular,NYG,Play calling,213,Play-action EPA boost,+0.000,19
 2026|regular|NYJ|213,2026,regular,NYJ,Play calling,213,Play-action EPA boost,+0.011,18
 2026|regular|PHI|213,2026,regular,PHI,Play calling,213,Play-action EPA boost,-0.106,29
-2026|regular|PIT|213,2026,regular,PIT,Play calling,213,Play-action EPA boost,+0.069,10
+2026|regular|PIT|213,2026,regular,PIT,Play calling,213,Play-action EPA boost,+0.068,10
 2026|regular|SEA|213,2026,regular,SEA,Play calling,213,Play-action EPA boost,-0.135,30
 2026|regular|SF|213,2026,regular,SF,Play calling,213,Play-action EPA boost,-0.209,32
 2026|regular|TB|213,2026,regular,TB,Play calling,213,Play-action EPA boost,-0.048,24
@@ -12353,36 +12353,36 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|WAS|215,2026,regular,WAS,Play calling,215,Screen rate,5%,29
 2026|regular|ARI|216,2026,regular,ARI,Play calling,216,Predictability (shotgun vs under-center pass gap),56%,31
 2026|regular|ATL|216,2026,regular,ATL,Play calling,216,Predictability (shotgun vs under-center pass gap),52%,27
-2026|regular|BAL|216,2026,regular,BAL,Play calling,216,Predictability (shotgun vs under-center pass gap),46%,17
+2026|regular|BAL|216,2026,regular,BAL,Play calling,216,Predictability (shotgun vs under-center pass gap),45%,14
 2026|regular|BUF|216,2026,regular,BUF,Play calling,216,Predictability (shotgun vs under-center pass gap),50%,25
 2026|regular|CAR|216,2026,regular,CAR,Play calling,216,Predictability (shotgun vs under-center pass gap),44%,10
 2026|regular|CHI|216,2026,regular,CHI,Play calling,216,Predictability (shotgun vs under-center pass gap),43%,9
 2026|regular|CIN|216,2026,regular,CIN,Play calling,216,Predictability (shotgun vs under-center pass gap),54%,30
-2026|regular|CLE|216,2026,regular,CLE,Play calling,216,Predictability (shotgun vs under-center pass gap),46%,16
-2026|regular|DAL|216,2026,regular,DAL,Play calling,216,Predictability (shotgun vs under-center pass gap),46%,19
-2026|regular|DEN|216,2026,regular,DEN,Play calling,216,Predictability (shotgun vs under-center pass gap),46%,18
+2026|regular|CLE|216,2026,regular,CLE,Play calling,216,Predictability (shotgun vs under-center pass gap),46%,19
+2026|regular|DAL|216,2026,regular,DAL,Play calling,216,Predictability (shotgun vs under-center pass gap),46%,18
+2026|regular|DEN|216,2026,regular,DEN,Play calling,216,Predictability (shotgun vs under-center pass gap),46%,17
 2026|regular|DET|216,2026,regular,DET,Play calling,216,Predictability (shotgun vs under-center pass gap),56%,32
-2026|regular|GB|216,2026,regular,GB,Play calling,216,Predictability (shotgun vs under-center pass gap),39%,4
-2026|regular|HOU|216,2026,regular,HOU,Play calling,216,Predictability (shotgun vs under-center pass gap),45%,12
+2026|regular|GB|216,2026,regular,GB,Play calling,216,Predictability (shotgun vs under-center pass gap),39%,2
+2026|regular|HOU|216,2026,regular,HOU,Play calling,216,Predictability (shotgun vs under-center pass gap),45%,13
 2026|regular|IND|216,2026,regular,IND,Play calling,216,Predictability (shotgun vs under-center pass gap),39%,3
 2026|regular|JAX|216,2026,regular,JAX,Play calling,216,Predictability (shotgun vs under-center pass gap),50%,24
 2026|regular|KC|216,2026,regular,KC,Play calling,216,Predictability (shotgun vs under-center pass gap),34%,1
 2026|regular|LA|216,2026,regular,LA,Play calling,216,Predictability (shotgun vs under-center pass gap),54%,29
-2026|regular|LAC|216,2026,regular,LAC,Play calling,216,Predictability (shotgun vs under-center pass gap),39%,2
-2026|regular|LV|216,2026,regular,LV,Play calling,216,Predictability (shotgun vs under-center pass gap),41%,6
+2026|regular|LAC|216,2026,regular,LAC,Play calling,216,Predictability (shotgun vs under-center pass gap),39%,4
+2026|regular|LV|216,2026,regular,LV,Play calling,216,Predictability (shotgun vs under-center pass gap),40%,5
 2026|regular|MIA|216,2026,regular,MIA,Play calling,216,Predictability (shotgun vs under-center pass gap),45%,11
-2026|regular|MIN|216,2026,regular,MIN,Play calling,216,Predictability (shotgun vs under-center pass gap),42%,7
+2026|regular|MIN|216,2026,regular,MIN,Play calling,216,Predictability (shotgun vs under-center pass gap),41%,7
 2026|regular|NE|216,2026,regular,NE,Play calling,216,Predictability (shotgun vs under-center pass gap),51%,26
-2026|regular|NO|216,2026,regular,NO,Play calling,216,Predictability (shotgun vs under-center pass gap),46%,20
-2026|regular|NYG|216,2026,regular,NYG,Play calling,216,Predictability (shotgun vs under-center pass gap),42%,8
-2026|regular|NYJ|216,2026,regular,NYJ,Play calling,216,Predictability (shotgun vs under-center pass gap),46%,14
-2026|regular|PHI|216,2026,regular,PHI,Play calling,216,Predictability (shotgun vs under-center pass gap),46%,15
+2026|regular|NO|216,2026,regular,NO,Play calling,216,Predictability (shotgun vs under-center pass gap),47%,21
+2026|regular|NYG|216,2026,regular,NYG,Play calling,216,Predictability (shotgun vs under-center pass gap),43%,8
+2026|regular|NYJ|216,2026,regular,NYJ,Play calling,216,Predictability (shotgun vs under-center pass gap),46%,15
+2026|regular|PHI|216,2026,regular,PHI,Play calling,216,Predictability (shotgun vs under-center pass gap),46%,16
 2026|regular|PIT|216,2026,regular,PIT,Play calling,216,Predictability (shotgun vs under-center pass gap),48%,22
-2026|regular|SEA|216,2026,regular,SEA,Play calling,216,Predictability (shotgun vs under-center pass gap),45%,13
-2026|regular|SF|216,2026,regular,SF,Play calling,216,Predictability (shotgun vs under-center pass gap),47%,21
+2026|regular|SEA|216,2026,regular,SEA,Play calling,216,Predictability (shotgun vs under-center pass gap),45%,12
+2026|regular|SF|216,2026,regular,SF,Play calling,216,Predictability (shotgun vs under-center pass gap),47%,20
 2026|regular|TB|216,2026,regular,TB,Play calling,216,Predictability (shotgun vs under-center pass gap),53%,28
-2026|regular|TEN|216,2026,regular,TEN,Play calling,216,Predictability (shotgun vs under-center pass gap),40%,5
-2026|regular|WAS|216,2026,regular,WAS,Play calling,216,Predictability (shotgun vs under-center pass gap),48%,23
+2026|regular|TEN|216,2026,regular,TEN,Play calling,216,Predictability (shotgun vs under-center pass gap),40%,6
+2026|regular|WAS|216,2026,regular,WAS,Play calling,216,Predictability (shotgun vs under-center pass gap),49%,23
 2026|regular|ARI|217,2026,regular,ARI,Luck & expectations,217,Beat-expectations rank,,19
 2026|regular|ATL|217,2026,regular,ATL,Luck & expectations,217,Beat-expectations rank,,25
 2026|regular|BAL|217,2026,regular,BAL,Luck & expectations,217,Beat-expectations rank,,27
@@ -12511,35 +12511,35 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|TB|220,2026,regular,TB,Luck & expectations,220,Record in one-score games,3-6,24
 2026|regular|TEN|220,2026,regular,TEN,Luck & expectations,220,Record in one-score games,3-7,25
 2026|regular|WAS|220,2026,regular,WAS,Luck & expectations,220,Record in one-score games,5.5-5.5,14
-2026|regular|ARI|221,2026,regular,ARI,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),46%,19
-2026|regular|ATL|221,2026,regular,ATL,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),50%,12
-2026|regular|BAL|221,2026,regular,BAL,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),46%,21
-2026|regular|BUF|221,2026,regular,BUF,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),45%,23
-2026|regular|CAR|221,2026,regular,CAR,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),40%,30
-2026|regular|CHI|221,2026,regular,CHI,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),41%,29
-2026|regular|CIN|221,2026,regular,CIN,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),46%,19
+2026|regular|ARI|221,2026,regular,ARI,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),46%,20
+2026|regular|ATL|221,2026,regular,ATL,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),51%,12
+2026|regular|BAL|221,2026,regular,BAL,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),46%,22
+2026|regular|BUF|221,2026,regular,BUF,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),47%,18
+2026|regular|CAR|221,2026,regular,CAR,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),40%,29
+2026|regular|CHI|221,2026,regular,CHI,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),40%,29
+2026|regular|CIN|221,2026,regular,CIN,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),46%,20
 2026|regular|CLE|221,2026,regular,CLE,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),43%,27
-2026|regular|DAL|221,2026,regular,DAL,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),46%,22
-2026|regular|DEN|221,2026,regular,DEN,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),50%,12
-2026|regular|DET|221,2026,regular,DET,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),48%,15
+2026|regular|DAL|221,2026,regular,DAL,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),46%,23
+2026|regular|DEN|221,2026,regular,DEN,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),50%,13
+2026|regular|DET|221,2026,regular,DET,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),50%,13
 2026|regular|GB|221,2026,regular,GB,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),52%,10
 2026|regular|HOU|221,2026,regular,HOU,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),48%,16
 2026|regular|IND|221,2026,regular,IND,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),54%,8
 2026|regular|JAX|221,2026,regular,JAX,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),56%,6
 2026|regular|KC|221,2026,regular,KC,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),74%,1
 2026|regular|LA|221,2026,regular,LA,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),36%,32
-2026|regular|LAC|221,2026,regular,LAC,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),45%,25
+2026|regular|LAC|221,2026,regular,LAC,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),45%,24
 2026|regular|LV|221,2026,regular,LV,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),59%,5
-2026|regular|MIA|221,2026,regular,MIA,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),40%,30
+2026|regular|MIA|221,2026,regular,MIA,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),40%,29
 2026|regular|MIN|221,2026,regular,MIN,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),62%,4
-2026|regular|NE|221,2026,regular,NE,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),50%,12
-2026|regular|NO|221,2026,regular,NO,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),45%,23
+2026|regular|NE|221,2026,regular,NE,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),50%,13
+2026|regular|NO|221,2026,regular,NO,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),44%,25
 2026|regular|NYG|221,2026,regular,NYG,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),52%,10
 2026|regular|NYJ|221,2026,regular,NYJ,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),48%,17
 2026|regular|PHI|221,2026,regular,PHI,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),41%,28
 2026|regular|PIT|221,2026,regular,PIT,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),67%,2
-2026|regular|SEA|221,2026,regular,SEA,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),47%,18
-2026|regular|SF|221,2026,regular,SF,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),44%,26
+2026|regular|SEA|221,2026,regular,SEA,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),47%,19
+2026|regular|SF|221,2026,regular,SF,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),43%,26
 2026|regular|TB|221,2026,regular,TB,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),55%,7
 2026|regular|TEN|221,2026,regular,TEN,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),54%,8
 2026|regular|WAS|221,2026,regular,WAS,Luck & expectations,221,Fumble recovery rate (all fumbles in its games),65%,3
@@ -17580,20 +17580,20 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|DET|301,2026,regular,DET,Pass offense,301,EPA per dropback,0.186,4
 2026|regular|GB|301,2026,regular,GB,Pass offense,301,EPA per dropback,0.148,6
 2026|regular|HOU|301,2026,regular,HOU,Pass offense,301,EPA per dropback,0.105,10
-2026|regular|IND|301,2026,regular,IND,Pass offense,301,EPA per dropback,-0.136,32
+2026|regular|IND|301,2026,regular,IND,Pass offense,301,EPA per dropback,-0.132,32
 2026|regular|JAX|301,2026,regular,JAX,Pass offense,301,EPA per dropback,0.096,13
 2026|regular|KC|301,2026,regular,KC,Pass offense,301,EPA per dropback,0.114,9
 2026|regular|LA|301,2026,regular,LA,Pass offense,301,EPA per dropback,0.077,15
 2026|regular|LAC|301,2026,regular,LAC,Pass offense,301,EPA per dropback,-0.064,28
-2026|regular|LV|301,2026,regular,LV,Pass offense,301,EPA per dropback,0.074,16
+2026|regular|LV|301,2026,regular,LV,Pass offense,301,EPA per dropback,0.075,16
 2026|regular|MIA|301,2026,regular,MIA,Pass offense,301,EPA per dropback,-0.062,27
 2026|regular|MIN|301,2026,regular,MIN,Pass offense,301,EPA per dropback,-0.047,25
 2026|regular|NE|301,2026,regular,NE,Pass offense,301,EPA per dropback,0.079,14
 2026|regular|NO|301,2026,regular,NO,Pass offense,301,EPA per dropback,0.046,19
-2026|regular|NYG|301,2026,regular,NYG,Pass offense,301,EPA per dropback,0.073,17
+2026|regular|NYG|301,2026,regular,NYG,Pass offense,301,EPA per dropback,0.074,17
 2026|regular|NYJ|301,2026,regular,NYJ,Pass offense,301,EPA per dropback,0.103,11
 2026|regular|PHI|301,2026,regular,PHI,Pass offense,301,EPA per dropback,-0.056,26
-2026|regular|PIT|301,2026,regular,PIT,Pass offense,301,EPA per dropback,-0.066,29
+2026|regular|PIT|301,2026,regular,PIT,Pass offense,301,EPA per dropback,-0.065,29
 2026|regular|SEA|301,2026,regular,SEA,Pass offense,301,EPA per dropback,0.130,7
 2026|regular|SF|301,2026,regular,SF,Pass offense,301,EPA per dropback,0.251,1
 2026|regular|TB|301,2026,regular,TB,Pass offense,301,EPA per dropback,-0.038,24
@@ -17611,25 +17611,25 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|DEN|302,2026,regular,DEN,Pass offense,302,Pass success rate,44.3%,25
 2026|regular|DET|302,2026,regular,DET,Pass offense,302,Pass success rate,51.6%,3
 2026|regular|GB|302,2026,regular,GB,Pass offense,302,Pass success rate,46.4%,14
-2026|regular|HOU|302,2026,regular,HOU,Pass offense,302,Pass success rate,46.0%,16
-2026|regular|IND|302,2026,regular,IND,Pass offense,302,Pass success rate,39.9%,30
+2026|regular|HOU|302,2026,regular,HOU,Pass offense,302,Pass success rate,46.0%,17
+2026|regular|IND|302,2026,regular,IND,Pass offense,302,Pass success rate,40.0%,30
 2026|regular|JAX|302,2026,regular,JAX,Pass offense,302,Pass success rate,47.1%,12
 2026|regular|KC|302,2026,regular,KC,Pass offense,302,Pass success rate,49.0%,9
 2026|regular|LA|302,2026,regular,LA,Pass offense,302,Pass success rate,49.9%,6
 2026|regular|LAC|302,2026,regular,LAC,Pass offense,302,Pass success rate,41.4%,28
-2026|regular|LV|302,2026,regular,LV,Pass offense,302,Pass success rate,46.0%,17
+2026|regular|LV|302,2026,regular,LV,Pass offense,302,Pass success rate,46.1%,15
 2026|regular|MIA|302,2026,regular,MIA,Pass offense,302,Pass success rate,39.9%,31
 2026|regular|MIN|302,2026,regular,MIN,Pass offense,302,Pass success rate,44.7%,22
 2026|regular|NE|302,2026,regular,NE,Pass offense,302,Pass success rate,48.5%,10
 2026|regular|NO|302,2026,regular,NO,Pass offense,302,Pass success rate,44.7%,21
-2026|regular|NYG|302,2026,regular,NYG,Pass offense,302,Pass success rate,43.4%,26
+2026|regular|NYG|302,2026,regular,NYG,Pass offense,302,Pass success rate,43.5%,26
 2026|regular|NYJ|302,2026,regular,NYJ,Pass offense,302,Pass success rate,48.0%,11
-2026|regular|PHI|302,2026,regular,PHI,Pass offense,302,Pass success rate,38.6%,32
-2026|regular|PIT|302,2026,regular,PIT,Pass offense,302,Pass success rate,40.0%,29
+2026|regular|PHI|302,2026,regular,PHI,Pass offense,302,Pass success rate,38.5%,32
+2026|regular|PIT|302,2026,regular,PIT,Pass offense,302,Pass success rate,40.1%,29
 2026|regular|SEA|302,2026,regular,SEA,Pass offense,302,Pass success rate,49.7%,8
 2026|regular|SF|302,2026,regular,SF,Pass offense,302,Pass success rate,55.4%,1
 2026|regular|TB|302,2026,regular,TB,Pass offense,302,Pass success rate,44.7%,23
-2026|regular|TEN|302,2026,regular,TEN,Pass offense,302,Pass success rate,46.1%,15
+2026|regular|TEN|302,2026,regular,TEN,Pass offense,302,Pass success rate,46.1%,16
 2026|regular|WAS|302,2026,regular,WAS,Pass offense,302,Pass success rate,44.5%,24
 2026|regular|ARI|303,2026,regular,ARI,Pass offense,303,Completion %,58.2%,23
 2026|regular|ATL|303,2026,regular,ATL,Pass offense,303,Completion %,56.3%,27
@@ -17747,13 +17747,13 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|LAC|306,2026,regular,LAC,Pass offense,306,Big pass plays (20+ yds),6.1%,27
 2026|regular|LV|306,2026,regular,LV,Pass offense,306,Big pass plays (20+ yds),8.0%,15
 2026|regular|MIA|306,2026,regular,MIA,Pass offense,306,Big pass plays (20+ yds),7.1%,25
-2026|regular|MIN|306,2026,regular,MIN,Pass offense,306,Big pass plays (20+ yds),7.4%,22
+2026|regular|MIN|306,2026,regular,MIN,Pass offense,306,Big pass plays (20+ yds),7.4%,21
 2026|regular|NE|306,2026,regular,NE,Pass offense,306,Big pass plays (20+ yds),8.5%,10
 2026|regular|NO|306,2026,regular,NO,Pass offense,306,Big pass plays (20+ yds),7.2%,24
-2026|regular|NYG|306,2026,regular,NYG,Pass offense,306,Big pass plays (20+ yds),8.7%,9
+2026|regular|NYG|306,2026,regular,NYG,Pass offense,306,Big pass plays (20+ yds),8.6%,9
 2026|regular|NYJ|306,2026,regular,NYJ,Pass offense,306,Big pass plays (20+ yds),9.3%,5
 2026|regular|PHI|306,2026,regular,PHI,Pass offense,306,Big pass plays (20+ yds),6.0%,28
-2026|regular|PIT|306,2026,regular,PIT,Pass offense,306,Big pass plays (20+ yds),7.4%,21
+2026|regular|PIT|306,2026,regular,PIT,Pass offense,306,Big pass plays (20+ yds),7.4%,22
 2026|regular|SEA|306,2026,regular,SEA,Pass offense,306,Big pass plays (20+ yds),7.8%,16
 2026|regular|SF|306,2026,regular,SF,Pass offense,306,Big pass plays (20+ yds),9.5%,3
 2026|regular|TB|306,2026,regular,TB,Pass offense,306,Big pass plays (20+ yds),5.2%,32
@@ -17766,7 +17766,7 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|CAR|307,2026,regular,CAR,Run offense,307,Yards per carry,4.3,8
 2026|regular|CHI|307,2026,regular,CHI,Run offense,307,Yards per carry,4.1,11
 2026|regular|CIN|307,2026,regular,CIN,Run offense,307,Yards per carry,4.0,13
-2026|regular|CLE|307,2026,regular,CLE,Run offense,307,Yards per carry,3.5,28
+2026|regular|CLE|307,2026,regular,CLE,Run offense,307,Yards per carry,3.5,27
 2026|regular|DAL|307,2026,regular,DAL,Run offense,307,Yards per carry,3.8,22
 2026|regular|DEN|307,2026,regular,DEN,Run offense,307,Yards per carry,3.4,29
 2026|regular|DET|307,2026,regular,DET,Run offense,307,Yards per carry,4.6,2
@@ -17781,10 +17781,10 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|MIA|307,2026,regular,MIA,Run offense,307,Yards per carry,3.6,26
 2026|regular|MIN|307,2026,regular,MIN,Run offense,307,Yards per carry,3.9,17
 2026|regular|NE|307,2026,regular,NE,Run offense,307,Yards per carry,3.8,21
-2026|regular|NO|307,2026,regular,NO,Run offense,307,Yards per carry,3.6,25
-2026|regular|NYG|307,2026,regular,NYG,Run offense,307,Yards per carry,3.7,24
+2026|regular|NO|307,2026,regular,NO,Run offense,307,Yards per carry,3.6,24
+2026|regular|NYG|307,2026,regular,NYG,Run offense,307,Yards per carry,3.6,25
 2026|regular|NYJ|307,2026,regular,NYJ,Run offense,307,Yards per carry,3.9,19
-2026|regular|PHI|307,2026,regular,PHI,Run offense,307,Yards per carry,3.5,27
+2026|regular|PHI|307,2026,regular,PHI,Run offense,307,Yards per carry,3.5,28
 2026|regular|PIT|307,2026,regular,PIT,Run offense,307,Yards per carry,4.0,14
 2026|regular|SEA|307,2026,regular,SEA,Run offense,307,Yards per carry,3.9,16
 2026|regular|SF|307,2026,regular,SF,Run offense,307,Yards per carry,4.4,5
@@ -17802,19 +17802,19 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|DAL|308,2026,regular,DAL,Run offense,308,EPA per run,0.014,5
 2026|regular|DEN|308,2026,regular,DEN,Run offense,308,EPA per run,-0.046,15
 2026|regular|DET|308,2026,regular,DET,Run offense,308,EPA per run,0.008,7
-2026|regular|GB|308,2026,regular,GB,Run offense,308,EPA per run,-0.125,30
+2026|regular|GB|308,2026,regular,GB,Run offense,308,EPA per run,-0.125,29
 2026|regular|HOU|308,2026,regular,HOU,Run offense,308,EPA per run,-0.135,32
-2026|regular|IND|308,2026,regular,IND,Run offense,308,EPA per run,0.007,8
+2026|regular|IND|308,2026,regular,IND,Run offense,308,EPA per run,0.003,8
 2026|regular|JAX|308,2026,regular,JAX,Run offense,308,EPA per run,-0.008,10
 2026|regular|KC|308,2026,regular,KC,Run offense,308,EPA per run,0.031,3
 2026|regular|LA|308,2026,regular,LA,Run offense,308,EPA per run,0.033,2
 2026|regular|LAC|308,2026,regular,LAC,Run offense,308,EPA per run,-0.130,31
-2026|regular|LV|308,2026,regular,LV,Run offense,308,EPA per run,-0.124,29
+2026|regular|LV|308,2026,regular,LV,Run offense,308,EPA per run,-0.126,30
 2026|regular|MIA|308,2026,regular,MIA,Run offense,308,EPA per run,-0.101,26
 2026|regular|MIN|308,2026,regular,MIN,Run offense,308,EPA per run,-0.070,22
 2026|regular|NE|308,2026,regular,NE,Run offense,308,EPA per run,-0.094,25
 2026|regular|NO|308,2026,regular,NO,Run offense,308,EPA per run,-0.093,24
-2026|regular|NYG|308,2026,regular,NYG,Run offense,308,EPA per run,-0.060,20
+2026|regular|NYG|308,2026,regular,NYG,Run offense,308,EPA per run,-0.062,20
 2026|regular|NYJ|308,2026,regular,NYJ,Run offense,308,EPA per run,-0.069,21
 2026|regular|PHI|308,2026,regular,PHI,Run offense,308,EPA per run,-0.122,28
 2026|regular|PIT|308,2026,regular,PIT,Run offense,308,EPA per run,-0.056,17
@@ -17826,30 +17826,30 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|ARI|309,2026,regular,ARI,Run offense,309,Run success rate,42.7%,11
 2026|regular|ATL|309,2026,regular,ATL,Run offense,309,Run success rate,42.6%,12
 2026|regular|BAL|309,2026,regular,BAL,Run offense,309,Run success rate,42.5%,14
-2026|regular|BUF|309,2026,regular,BUF,Run offense,309,Run success rate,46.2%,3
+2026|regular|BUF|309,2026,regular,BUF,Run offense,309,Run success rate,46.0%,4
 2026|regular|CAR|309,2026,regular,CAR,Run offense,309,Run success rate,41.0%,20
 2026|regular|CHI|309,2026,regular,CHI,Run offense,309,Run success rate,40.7%,21
 2026|regular|CIN|309,2026,regular,CIN,Run offense,309,Run success rate,42.0%,16
 2026|regular|CLE|309,2026,regular,CLE,Run offense,309,Run success rate,40.6%,22
 2026|regular|DAL|309,2026,regular,DAL,Run offense,309,Run success rate,47.2%,2
 2026|regular|DEN|309,2026,regular,DEN,Run offense,309,Run success rate,40.2%,23
-2026|regular|DET|309,2026,regular,DET,Run offense,309,Run success rate,46.0%,4
+2026|regular|DET|309,2026,regular,DET,Run offense,309,Run success rate,46.0%,3
 2026|regular|GB|309,2026,regular,GB,Run offense,309,Run success rate,38.1%,28
 2026|regular|HOU|309,2026,regular,HOU,Run offense,309,Run success rate,34.5%,32
-2026|regular|IND|309,2026,regular,IND,Run offense,309,Run success rate,45.2%,6
+2026|regular|IND|309,2026,regular,IND,Run offense,309,Run success rate,45.1%,6
 2026|regular|JAX|309,2026,regular,JAX,Run offense,309,Run success rate,43.3%,10
 2026|regular|KC|309,2026,regular,KC,Run offense,309,Run success rate,45.7%,5
 2026|regular|LA|309,2026,regular,LA,Run offense,309,Run success rate,50.4%,1
 2026|regular|LAC|309,2026,regular,LAC,Run offense,309,Run success rate,39.5%,25
-2026|regular|LV|309,2026,regular,LV,Run offense,309,Run success rate,36.0%,30
+2026|regular|LV|309,2026,regular,LV,Run offense,309,Run success rate,35.8%,30
 2026|regular|MIA|309,2026,regular,MIA,Run offense,309,Run success rate,34.7%,31
 2026|regular|MIN|309,2026,regular,MIN,Run offense,309,Run success rate,42.0%,15
 2026|regular|NE|309,2026,regular,NE,Run offense,309,Run success rate,39.3%,26
 2026|regular|NO|309,2026,regular,NO,Run offense,309,Run success rate,38.8%,27
-2026|regular|NYG|309,2026,regular,NYG,Run offense,309,Run success rate,41.6%,17
+2026|regular|NYG|309,2026,regular,NYG,Run offense,309,Run success rate,41.5%,17
 2026|regular|NYJ|309,2026,regular,NYJ,Run offense,309,Run success rate,44.7%,9
-2026|regular|PHI|309,2026,regular,PHI,Run offense,309,Run success rate,36.5%,29
-2026|regular|PIT|309,2026,regular,PIT,Run offense,309,Run success rate,39.8%,24
+2026|regular|PHI|309,2026,regular,PHI,Run offense,309,Run success rate,36.6%,29
+2026|regular|PIT|309,2026,regular,PIT,Run offense,309,Run success rate,39.7%,24
 2026|regular|SEA|309,2026,regular,SEA,Run offense,309,Run success rate,41.4%,19
 2026|regular|SF|309,2026,regular,SF,Run offense,309,Run success rate,44.9%,7
 2026|regular|TB|309,2026,regular,TB,Run offense,309,Run success rate,41.5%,18
@@ -17868,7 +17868,7 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|DET|310,2026,regular,DET,Run offense,310,Rushing TDs,23,1
 2026|regular|GB|310,2026,regular,GB,Run offense,310,Rushing TDs,8,27
 2026|regular|HOU|310,2026,regular,HOU,Run offense,310,Rushing TDs,6,30
-2026|regular|IND|310,2026,regular,IND,Run offense,310,Rushing TDs,19,4
+2026|regular|IND|310,2026,regular,IND,Run offense,310,Rushing TDs,18,6
 2026|regular|JAX|310,2026,regular,JAX,Run offense,310,Rushing TDs,17,7
 2026|regular|KC|310,2026,regular,KC,Run offense,310,Rushing TDs,14,14
 2026|regular|LA|310,2026,regular,LA,Run offense,310,Rushing TDs,17,7
@@ -17887,16 +17887,16 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|TB|310,2026,regular,TB,Run offense,310,Rushing TDs,17,7
 2026|regular|TEN|310,2026,regular,TEN,Run offense,310,Rushing TDs,10,20
 2026|regular|WAS|310,2026,regular,WAS,Run offense,310,Rushing TDs,9,22
-2026|regular|ARI|311,2026,regular,ARI,Run offense,311,Big runs (10+ yds),6.8%,28
+2026|regular|ARI|311,2026,regular,ARI,Run offense,311,Big runs (10+ yds),6.8%,27
 2026|regular|ATL|311,2026,regular,ATL,Run offense,311,Big runs (10+ yds),9.7%,12
 2026|regular|BAL|311,2026,regular,BAL,Run offense,311,Big runs (10+ yds),11.3%,5
 2026|regular|BUF|311,2026,regular,BUF,Run offense,311,Big runs (10+ yds),11.0%,7
 2026|regular|CAR|311,2026,regular,CAR,Run offense,311,Big runs (10+ yds),10.7%,8
 2026|regular|CHI|311,2026,regular,CHI,Run offense,311,Big runs (10+ yds),8.0%,21
 2026|regular|CIN|311,2026,regular,CIN,Run offense,311,Big runs (10+ yds),12.0%,3
-2026|regular|CLE|311,2026,regular,CLE,Run offense,311,Big runs (10+ yds),6.7%,30
+2026|regular|CLE|311,2026,regular,CLE,Run offense,311,Big runs (10+ yds),6.7%,29
 2026|regular|DAL|311,2026,regular,DAL,Run offense,311,Big runs (10+ yds),7.3%,26
-2026|regular|DEN|311,2026,regular,DEN,Run offense,311,Big runs (10+ yds),6.5%,31
+2026|regular|DEN|311,2026,regular,DEN,Run offense,311,Big runs (10+ yds),6.5%,30
 2026|regular|DET|311,2026,regular,DET,Run offense,311,Big runs (10+ yds),13.0%,1
 2026|regular|GB|311,2026,regular,GB,Run offense,311,Big runs (10+ yds),7.5%,23
 2026|regular|HOU|311,2026,regular,HOU,Run offense,311,Big runs (10+ yds),7.4%,25
@@ -17905,14 +17905,14 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|KC|311,2026,regular,KC,Run offense,311,Big runs (10+ yds),12.2%,2
 2026|regular|LA|311,2026,regular,LA,Run offense,311,Big runs (10+ yds),9.9%,10
 2026|regular|LAC|311,2026,regular,LAC,Run offense,311,Big runs (10+ yds),9.1%,15
-2026|regular|LV|311,2026,regular,LV,Run offense,311,Big runs (10+ yds),8.0%,20
+2026|regular|LV|311,2026,regular,LV,Run offense,311,Big runs (10+ yds),8.1%,20
 2026|regular|MIA|311,2026,regular,MIA,Run offense,311,Big runs (10+ yds),9.5%,13
 2026|regular|MIN|311,2026,regular,MIN,Run offense,311,Big runs (10+ yds),9.8%,11
 2026|regular|NE|311,2026,regular,NE,Run offense,311,Big runs (10+ yds),8.2%,19
 2026|regular|NO|311,2026,regular,NO,Run offense,311,Big runs (10+ yds),7.5%,24
-2026|regular|NYG|311,2026,regular,NYG,Run offense,311,Big runs (10+ yds),6.9%,27
+2026|regular|NYG|311,2026,regular,NYG,Run offense,311,Big runs (10+ yds),6.7%,28
 2026|regular|NYJ|311,2026,regular,NYJ,Run offense,311,Big runs (10+ yds),9.4%,14
-2026|regular|PHI|311,2026,regular,PHI,Run offense,311,Big runs (10+ yds),6.7%,29
+2026|regular|PHI|311,2026,regular,PHI,Run offense,311,Big runs (10+ yds),6.5%,31
 2026|regular|PIT|311,2026,regular,PIT,Run offense,311,Big runs (10+ yds),8.5%,16
 2026|regular|SEA|311,2026,regular,SEA,Run offense,311,Big runs (10+ yds),8.0%,22
 2026|regular|SF|311,2026,regular,SF,Run offense,311,Big runs (10+ yds),11.8%,4
@@ -17932,20 +17932,20 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|DET|312,2026,regular,DET,Run offense,312,Stuffed (0 or fewer yds),21.4%,22
 2026|regular|GB|312,2026,regular,GB,Run offense,312,Stuffed (0 or fewer yds),22.2%,23
 2026|regular|HOU|312,2026,regular,HOU,Run offense,312,Stuffed (0 or fewer yds),24.2%,29
-2026|regular|IND|312,2026,regular,IND,Run offense,312,Stuffed (0 or fewer yds),19.8%,20
+2026|regular|IND|312,2026,regular,IND,Run offense,312,Stuffed (0 or fewer yds),19.9%,20
 2026|regular|JAX|312,2026,regular,JAX,Run offense,312,Stuffed (0 or fewer yds),19.3%,15
 2026|regular|KC|312,2026,regular,KC,Run offense,312,Stuffed (0 or fewer yds),16.2%,3
 2026|regular|LA|312,2026,regular,LA,Run offense,312,Stuffed (0 or fewer yds),13.2%,1
 2026|regular|LAC|312,2026,regular,LAC,Run offense,312,Stuffed (0 or fewer yds),23.5%,26
-2026|regular|LV|312,2026,regular,LV,Run offense,312,Stuffed (0 or fewer yds),26.0%,31
+2026|regular|LV|312,2026,regular,LV,Run offense,312,Stuffed (0 or fewer yds),26.1%,31
 2026|regular|MIA|312,2026,regular,MIA,Run offense,312,Stuffed (0 or fewer yds),25.2%,30
 2026|regular|MIN|312,2026,regular,MIN,Run offense,312,Stuffed (0 or fewer yds),18.2%,10
 2026|regular|NE|312,2026,regular,NE,Run offense,312,Stuffed (0 or fewer yds),19.4%,16
 2026|regular|NO|312,2026,regular,NO,Run offense,312,Stuffed (0 or fewer yds),23.3%,25
 2026|regular|NYG|312,2026,regular,NYG,Run offense,312,Stuffed (0 or fewer yds),19.8%,19
 2026|regular|NYJ|312,2026,regular,NYJ,Run offense,312,Stuffed (0 or fewer yds),20.9%,21
-2026|regular|PHI|312,2026,regular,PHI,Run offense,312,Stuffed (0 or fewer yds),27.9%,32
-2026|regular|PIT|312,2026,regular,PIT,Run offense,312,Stuffed (0 or fewer yds),23.7%,27
+2026|regular|PHI|312,2026,regular,PHI,Run offense,312,Stuffed (0 or fewer yds),28.0%,32
+2026|regular|PIT|312,2026,regular,PIT,Run offense,312,Stuffed (0 or fewer yds),23.8%,27
 2026|regular|SEA|312,2026,regular,SEA,Run offense,312,Stuffed (0 or fewer yds),18.2%,9
 2026|regular|SF|312,2026,regular,SF,Run offense,312,Stuffed (0 or fewer yds),17.6%,8
 2026|regular|TB|312,2026,regular,TB,Run offense,312,Stuffed (0 or fewer yds),17.1%,5
@@ -17991,7 +17991,7 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|CHI|314,2026,regular,CHI,Pass defense,314,EPA per dropback allowed,-0.001,8
 2026|regular|CIN|314,2026,regular,CIN,Pass defense,314,EPA per dropback allowed,0.063,19
 2026|regular|CLE|314,2026,regular,CLE,Pass defense,314,EPA per dropback allowed,0.011,11
-2026|regular|DAL|314,2026,regular,DAL,Pass defense,314,EPA per dropback allowed,0.197,31
+2026|regular|DAL|314,2026,regular,DAL,Pass defense,314,EPA per dropback allowed,0.198,31
 2026|regular|DEN|314,2026,regular,DEN,Pass defense,314,EPA per dropback allowed,0.027,12
 2026|regular|DET|314,2026,regular,DET,Pass defense,314,EPA per dropback allowed,0.071,20
 2026|regular|GB|314,2026,regular,GB,Pass defense,314,EPA per dropback allowed,0.028,13
@@ -18000,7 +18000,7 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|JAX|314,2026,regular,JAX,Pass defense,314,EPA per dropback allowed,-0.051,3
 2026|regular|KC|314,2026,regular,KC,Pass defense,314,EPA per dropback allowed,-0.058,2
 2026|regular|LA|314,2026,regular,LA,Pass defense,314,EPA per dropback allowed,0.003,9
-2026|regular|LAC|314,2026,regular,LAC,Pass defense,314,EPA per dropback allowed,0.090,24
+2026|regular|LAC|314,2026,regular,LAC,Pass defense,314,EPA per dropback allowed,0.091,24
 2026|regular|LV|314,2026,regular,LV,Pass defense,314,EPA per dropback allowed,0.158,28
 2026|regular|MIA|314,2026,regular,MIA,Pass defense,314,EPA per dropback allowed,0.174,29
 2026|regular|MIN|314,2026,regular,MIN,Pass defense,314,EPA per dropback allowed,-0.078,1
@@ -18014,7 +18014,7 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|SF|314,2026,regular,SF,Pass defense,314,EPA per dropback allowed,0.005,10
 2026|regular|TB|314,2026,regular,TB,Pass defense,314,EPA per dropback allowed,-0.045,4
 2026|regular|TEN|314,2026,regular,TEN,Pass defense,314,EPA per dropback allowed,0.187,30
-2026|regular|WAS|314,2026,regular,WAS,Pass defense,314,EPA per dropback allowed,0.073,21
+2026|regular|WAS|314,2026,regular,WAS,Pass defense,314,EPA per dropback allowed,0.076,21
 2026|regular|ARI|315,2026,regular,ARI,Pass defense,315,Pass success rate allowed,48.6%,26
 2026|regular|ATL|315,2026,regular,ATL,Pass defense,315,Pass success rate allowed,48.4%,25
 2026|regular|BAL|315,2026,regular,BAL,Pass defense,315,Pass success rate allowed,45.3%,13
@@ -18023,7 +18023,7 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|CHI|315,2026,regular,CHI,Pass defense,315,Pass success rate allowed,43.0%,6
 2026|regular|CIN|315,2026,regular,CIN,Pass defense,315,Pass success rate allowed,48.6%,27
 2026|regular|CLE|315,2026,regular,CLE,Pass defense,315,Pass success rate allowed,42.1%,3
-2026|regular|DAL|315,2026,regular,DAL,Pass defense,315,Pass success rate allowed,51.6%,31
+2026|regular|DAL|315,2026,regular,DAL,Pass defense,315,Pass success rate allowed,51.7%,31
 2026|regular|DEN|315,2026,regular,DEN,Pass defense,315,Pass success rate allowed,43.8%,8
 2026|regular|DET|315,2026,regular,DET,Pass defense,315,Pass success rate allowed,48.0%,24
 2026|regular|GB|315,2026,regular,GB,Pass defense,315,Pass success rate allowed,47.3%,19
@@ -18032,21 +18032,21 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|JAX|315,2026,regular,JAX,Pass defense,315,Pass success rate allowed,41.8%,2
 2026|regular|KC|315,2026,regular,KC,Pass defense,315,Pass success rate allowed,43.8%,9
 2026|regular|LA|315,2026,regular,LA,Pass defense,315,Pass success rate allowed,45.5%,14
-2026|regular|LAC|315,2026,regular,LAC,Pass defense,315,Pass success rate allowed,48.9%,28
+2026|regular|LAC|315,2026,regular,LAC,Pass defense,315,Pass success rate allowed,49.0%,28
 2026|regular|LV|315,2026,regular,LV,Pass defense,315,Pass success rate allowed,51.4%,30
 2026|regular|MIA|315,2026,regular,MIA,Pass defense,315,Pass success rate allowed,50.8%,29
 2026|regular|MIN|315,2026,regular,MIN,Pass defense,315,Pass success rate allowed,42.2%,4
 2026|regular|NE|315,2026,regular,NE,Pass defense,315,Pass success rate allowed,47.5%,21
 2026|regular|NO|315,2026,regular,NO,Pass defense,315,Pass success rate allowed,46.7%,17
-2026|regular|NYG|315,2026,regular,NYG,Pass defense,315,Pass success rate allowed,47.5%,20
+2026|regular|NYG|315,2026,regular,NYG,Pass defense,315,Pass success rate allowed,47.4%,20
 2026|regular|NYJ|315,2026,regular,NYJ,Pass defense,315,Pass success rate allowed,47.6%,22
-2026|regular|PHI|315,2026,regular,PHI,Pass defense,315,Pass success rate allowed,46.1%,15
+2026|regular|PHI|315,2026,regular,PHI,Pass defense,315,Pass success rate allowed,46.2%,15
 2026|regular|PIT|315,2026,regular,PIT,Pass defense,315,Pass success rate allowed,45.2%,12
 2026|regular|SEA|315,2026,regular,SEA,Pass defense,315,Pass success rate allowed,42.9%,5
 2026|regular|SF|315,2026,regular,SF,Pass defense,315,Pass success rate allowed,44.9%,11
 2026|regular|TB|315,2026,regular,TB,Pass defense,315,Pass success rate allowed,44.3%,10
 2026|regular|TEN|315,2026,regular,TEN,Pass defense,315,Pass success rate allowed,52.9%,32
-2026|regular|WAS|315,2026,regular,WAS,Pass defense,315,Pass success rate allowed,47.8%,23
+2026|regular|WAS|315,2026,regular,WAS,Pass defense,315,Pass success rate allowed,47.9%,23
 2026|regular|ARI|316,2026,regular,ARI,Pass defense,316,Completion % allowed,61.4%,26
 2026|regular|ATL|316,2026,regular,ATL,Pass defense,316,Completion % allowed,64.6%,30
 2026|regular|BAL|316,2026,regular,BAL,Pass defense,316,Completion % allowed,60.3%,22
@@ -18146,12 +18146,12 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|ARI|319,2026,regular,ARI,Pass defense,319,Big pass plays (20+ yds) allowed,9.6%,31
 2026|regular|ATL|319,2026,regular,ATL,Pass defense,319,Big pass plays (20+ yds) allowed,8.1%,19
 2026|regular|BAL|319,2026,regular,BAL,Pass defense,319,Big pass plays (20+ yds) allowed,7.0%,10
-2026|regular|BUF|319,2026,regular,BUF,Pass defense,319,Big pass plays (20+ yds) allowed,9.2%,28
+2026|regular|BUF|319,2026,regular,BUF,Pass defense,319,Big pass plays (20+ yds) allowed,9.2%,29
 2026|regular|CAR|319,2026,regular,CAR,Pass defense,319,Big pass plays (20+ yds) allowed,6.6%,5
 2026|regular|CHI|319,2026,regular,CHI,Pass defense,319,Big pass plays (20+ yds) allowed,8.7%,22
 2026|regular|CIN|319,2026,regular,CIN,Pass defense,319,Big pass plays (20+ yds) allowed,9.2%,27
 2026|regular|CLE|319,2026,regular,CLE,Pass defense,319,Big pass plays (20+ yds) allowed,7.8%,17
-2026|regular|DAL|319,2026,regular,DAL,Pass defense,319,Big pass plays (20+ yds) allowed,9.3%,30
+2026|regular|DAL|319,2026,regular,DAL,Pass defense,319,Big pass plays (20+ yds) allowed,9.2%,28
 2026|regular|DEN|319,2026,regular,DEN,Pass defense,319,Big pass plays (20+ yds) allowed,7.0%,9
 2026|regular|DET|319,2026,regular,DET,Pass defense,319,Big pass plays (20+ yds) allowed,7.4%,16
 2026|regular|GB|319,2026,regular,GB,Pass defense,319,Big pass plays (20+ yds) allowed,5.5%,1
@@ -18162,7 +18162,7 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|LA|319,2026,regular,LA,Pass defense,319,Big pass plays (20+ yds) allowed,6.9%,8
 2026|regular|LAC|319,2026,regular,LAC,Pass defense,319,Big pass plays (20+ yds) allowed,8.1%,20
 2026|regular|LV|319,2026,regular,LV,Pass defense,319,Big pass plays (20+ yds) allowed,8.9%,23
-2026|regular|MIA|319,2026,regular,MIA,Pass defense,319,Big pass plays (20+ yds) allowed,9.3%,29
+2026|regular|MIA|319,2026,regular,MIA,Pass defense,319,Big pass plays (20+ yds) allowed,9.3%,30
 2026|regular|MIN|319,2026,regular,MIN,Pass defense,319,Big pass plays (20+ yds) allowed,6.6%,7
 2026|regular|NE|319,2026,regular,NE,Pass defense,319,Big pass plays (20+ yds) allowed,9.2%,26
 2026|regular|NO|319,2026,regular,NO,Pass defense,319,Big pass plays (20+ yds) allowed,8.5%,21
@@ -18178,15 +18178,15 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|ARI|320,2026,regular,ARI,Run defense,320,Yards per carry allowed,3.9,16
 2026|regular|ATL|320,2026,regular,ATL,Run defense,320,Yards per carry allowed,4.3,27
 2026|regular|BAL|320,2026,regular,BAL,Run defense,320,Yards per carry allowed,3.4,2
-2026|regular|BUF|320,2026,regular,BUF,Run defense,320,Yards per carry allowed,3.9,12
+2026|regular|BUF|320,2026,regular,BUF,Run defense,320,Yards per carry allowed,3.9,13
 2026|regular|CAR|320,2026,regular,CAR,Run defense,320,Yards per carry allowed,4.4,29
 2026|regular|CHI|320,2026,regular,CHI,Run defense,320,Yards per carry allowed,4.2,25
 2026|regular|CIN|320,2026,regular,CIN,Run defense,320,Yards per carry allowed,4.2,24
 2026|regular|CLE|320,2026,regular,CLE,Run defense,320,Yards per carry allowed,4.2,26
-2026|regular|DAL|320,2026,regular,DAL,Run defense,320,Yards per carry allowed,5.0,32
+2026|regular|DAL|320,2026,regular,DAL,Run defense,320,Yards per carry allowed,4.9,32
 2026|regular|DEN|320,2026,regular,DEN,Run defense,320,Yards per carry allowed,4.1,19
 2026|regular|DET|320,2026,regular,DET,Run defense,320,Yards per carry allowed,3.7,9
-2026|regular|GB|320,2026,regular,GB,Run defense,320,Yards per carry allowed,4.2,20
+2026|regular|GB|320,2026,regular,GB,Run defense,320,Yards per carry allowed,4.2,21
 2026|regular|HOU|320,2026,regular,HOU,Run defense,320,Yards per carry allowed,3.9,11
 2026|regular|IND|320,2026,regular,IND,Run defense,320,Yards per carry allowed,4.7,31
 2026|regular|JAX|320,2026,regular,JAX,Run defense,320,Yards per carry allowed,3.4,4
@@ -18195,27 +18195,27 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|LAC|320,2026,regular,LAC,Run defense,320,Yards per carry allowed,4.0,18
 2026|regular|LV|320,2026,regular,LV,Run defense,320,Yards per carry allowed,4.5,30
 2026|regular|MIA|320,2026,regular,MIA,Run defense,320,Yards per carry allowed,3.9,10
-2026|regular|MIN|320,2026,regular,MIN,Run defense,320,Yards per carry allowed,4.2,21
+2026|regular|MIN|320,2026,regular,MIN,Run defense,320,Yards per carry allowed,4.2,22
 2026|regular|NE|320,2026,regular,NE,Run defense,320,Yards per carry allowed,3.9,15
 2026|regular|NO|320,2026,regular,NO,Run defense,320,Yards per carry allowed,4.4,28
-2026|regular|NYG|320,2026,regular,NYG,Run defense,320,Yards per carry allowed,4.2,22
+2026|regular|NYG|320,2026,regular,NYG,Run defense,320,Yards per carry allowed,4.1,20
 2026|regular|NYJ|320,2026,regular,NYJ,Run defense,320,Yards per carry allowed,4.2,23
-2026|regular|PHI|320,2026,regular,PHI,Run defense,320,Yards per carry allowed,3.9,14
+2026|regular|PHI|320,2026,regular,PHI,Run defense,320,Yards per carry allowed,3.9,12
 2026|regular|PIT|320,2026,regular,PIT,Run defense,320,Yards per carry allowed,3.4,3
 2026|regular|SEA|320,2026,regular,SEA,Run defense,320,Yards per carry allowed,3.2,1
 2026|regular|SF|320,2026,regular,SF,Run defense,320,Yards per carry allowed,3.5,8
-2026|regular|TB|320,2026,regular,TB,Run defense,320,Yards per carry allowed,3.9,13
+2026|regular|TB|320,2026,regular,TB,Run defense,320,Yards per carry allowed,3.9,14
 2026|regular|TEN|320,2026,regular,TEN,Run defense,320,Yards per carry allowed,4.0,17
 2026|regular|WAS|320,2026,regular,WAS,Run defense,320,Yards per carry allowed,3.5,7
-2026|regular|ARI|321,2026,regular,ARI,Run defense,321,EPA per run allowed,-0.051,12
+2026|regular|ARI|321,2026,regular,ARI,Run defense,321,EPA per run allowed,-0.052,12
 2026|regular|ATL|321,2026,regular,ATL,Run defense,321,EPA per run allowed,-0.047,16
 2026|regular|BAL|321,2026,regular,BAL,Run defense,321,EPA per run allowed,-0.048,15
 2026|regular|BUF|321,2026,regular,BUF,Run defense,321,EPA per run allowed,-0.009,28
 2026|regular|CAR|321,2026,regular,CAR,Run defense,321,EPA per run allowed,-0.013,27
-2026|regular|CHI|321,2026,regular,CHI,Run defense,321,EPA per run allowed,-0.023,24
+2026|regular|CHI|321,2026,regular,CHI,Run defense,321,EPA per run allowed,-0.023,25
 2026|regular|CIN|321,2026,regular,CIN,Run defense,321,EPA per run allowed,-0.022,26
 2026|regular|CLE|321,2026,regular,CLE,Run defense,321,EPA per run allowed,-0.059,10
-2026|regular|DAL|321,2026,regular,DAL,Run defense,321,EPA per run allowed,0.062,32
+2026|regular|DAL|321,2026,regular,DAL,Run defense,321,EPA per run allowed,0.060,32
 2026|regular|DEN|321,2026,regular,DEN,Run defense,321,EPA per run allowed,-0.049,14
 2026|regular|DET|321,2026,regular,DET,Run defense,321,EPA per run allowed,-0.036,20
 2026|regular|GB|321,2026,regular,GB,Run defense,321,EPA per run allowed,-0.037,18
@@ -18223,8 +18223,8 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|IND|321,2026,regular,IND,Run defense,321,EPA per run allowed,-0.004,29
 2026|regular|JAX|321,2026,regular,JAX,Run defense,321,EPA per run allowed,-0.175,1
 2026|regular|KC|321,2026,regular,KC,Run defense,321,EPA per run allowed,-0.103,4
-2026|regular|LA|321,2026,regular,LA,Run defense,321,EPA per run allowed,-0.077,6
-2026|regular|LAC|321,2026,regular,LAC,Run defense,321,EPA per run allowed,-0.022,25
+2026|regular|LA|321,2026,regular,LA,Run defense,321,EPA per run allowed,-0.077,7
+2026|regular|LAC|321,2026,regular,LAC,Run defense,321,EPA per run allowed,-0.024,24
 2026|regular|LV|321,2026,regular,LV,Run defense,321,EPA per run allowed,-0.031,22
 2026|regular|MIA|321,2026,regular,MIA,Run defense,321,EPA per run allowed,-0.032,21
 2026|regular|MIN|321,2026,regular,MIN,Run defense,321,EPA per run allowed,-0.057,11
@@ -18238,7 +18238,7 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|SF|321,2026,regular,SF,Run defense,321,EPA per run allowed,-0.091,5
 2026|regular|TB|321,2026,regular,TB,Run defense,321,EPA per run allowed,-0.046,17
 2026|regular|TEN|321,2026,regular,TEN,Run defense,321,EPA per run allowed,-0.027,23
-2026|regular|WAS|321,2026,regular,WAS,Run defense,321,EPA per run allowed,-0.072,7
+2026|regular|WAS|321,2026,regular,WAS,Run defense,321,EPA per run allowed,-0.077,6
 2026|regular|ARI|322,2026,regular,ARI,Run defense,322,Run success rate allowed,44.3%,26
 2026|regular|ATL|322,2026,regular,ATL,Run defense,322,Run success rate allowed,41.3%,15
 2026|regular|BAL|322,2026,regular,BAL,Run defense,322,Run success rate allowed,43.4%,22
@@ -18247,7 +18247,7 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|CHI|322,2026,regular,CHI,Run defense,322,Run success rate allowed,41.1%,12
 2026|regular|CIN|322,2026,regular,CIN,Run defense,322,Run success rate allowed,42.6%,19
 2026|regular|CLE|322,2026,regular,CLE,Run defense,322,Run success rate allowed,41.9%,16
-2026|regular|DAL|322,2026,regular,DAL,Run defense,322,Run success rate allowed,49.2%,32
+2026|regular|DAL|322,2026,regular,DAL,Run defense,322,Run success rate allowed,49.1%,32
 2026|regular|DEN|322,2026,regular,DEN,Run defense,322,Run success rate allowed,37.1%,2
 2026|regular|DET|322,2026,regular,DET,Run defense,322,Run success rate allowed,43.5%,23
 2026|regular|GB|322,2026,regular,GB,Run defense,322,Run success rate allowed,44.1%,24
@@ -18256,21 +18256,21 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|JAX|322,2026,regular,JAX,Run defense,322,Run success rate allowed,37.5%,3
 2026|regular|KC|322,2026,regular,KC,Run defense,322,Run success rate allowed,38.4%,7
 2026|regular|LA|322,2026,regular,LA,Run defense,322,Run success rate allowed,41.1%,13
-2026|regular|LAC|322,2026,regular,LAC,Run defense,322,Run success rate allowed,38.1%,5
+2026|regular|LAC|322,2026,regular,LAC,Run defense,322,Run success rate allowed,37.7%,5
 2026|regular|LV|322,2026,regular,LV,Run defense,322,Run success rate allowed,45.9%,31
 2026|regular|MIA|322,2026,regular,MIA,Run defense,322,Run success rate allowed,44.2%,25
 2026|regular|MIN|322,2026,regular,MIN,Run defense,322,Run success rate allowed,38.1%,6
 2026|regular|NE|322,2026,regular,NE,Run defense,322,Run success rate allowed,40.8%,10
 2026|regular|NO|322,2026,regular,NO,Run defense,322,Run success rate allowed,44.4%,27
-2026|regular|NYG|322,2026,regular,NYG,Run defense,322,Run success rate allowed,39.7%,9
+2026|regular|NYG|322,2026,regular,NYG,Run defense,322,Run success rate allowed,39.8%,9
 2026|regular|NYJ|322,2026,regular,NYJ,Run defense,322,Run success rate allowed,45.5%,29
-2026|regular|PHI|322,2026,regular,PHI,Run defense,322,Run success rate allowed,43.3%,21
+2026|regular|PHI|322,2026,regular,PHI,Run defense,322,Run success rate allowed,43.2%,21
 2026|regular|PIT|322,2026,regular,PIT,Run defense,322,Run success rate allowed,36.3%,1
 2026|regular|SEA|322,2026,regular,SEA,Run defense,322,Run success rate allowed,37.6%,4
 2026|regular|SF|322,2026,regular,SF,Run defense,322,Run success rate allowed,41.9%,17
 2026|regular|TB|322,2026,regular,TB,Run defense,322,Run success rate allowed,38.4%,8
 2026|regular|TEN|322,2026,regular,TEN,Run defense,322,Run success rate allowed,41.2%,14
-2026|regular|WAS|322,2026,regular,WAS,Run defense,322,Run success rate allowed,42.8%,20
+2026|regular|WAS|322,2026,regular,WAS,Run defense,322,Run success rate allowed,42.7%,20
 2026|regular|ARI|323,2026,regular,ARI,Run defense,323,Rushing TDs allowed,17,25
 2026|regular|ATL|323,2026,regular,ATL,Run defense,323,Rushing TDs allowed,16,24
 2026|regular|BAL|323,2026,regular,BAL,Run defense,323,Rushing TDs allowed,15,21
@@ -18281,7 +18281,7 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|CLE|323,2026,regular,CLE,Run defense,323,Rushing TDs allowed,12,13
 2026|regular|DAL|323,2026,regular,DAL,Run defense,323,Rushing TDs allowed,22,32
 2026|regular|DEN|323,2026,regular,DEN,Run defense,323,Rushing TDs allowed,5,1
-2026|regular|DET|323,2026,regular,DET,Run defense,323,Rushing TDs allowed,10,7
+2026|regular|DET|323,2026,regular,DET,Run defense,323,Rushing TDs allowed,10,8
 2026|regular|GB|323,2026,regular,GB,Run defense,323,Rushing TDs allowed,18,26
 2026|regular|HOU|323,2026,regular,HOU,Run defense,323,Rushing TDs allowed,15,21
 2026|regular|IND|323,2026,regular,IND,Run defense,323,Rushing TDs allowed,13,18
@@ -18294,15 +18294,15 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|MIN|323,2026,regular,MIN,Run defense,323,Rushing TDs allowed,11,11
 2026|regular|NE|323,2026,regular,NE,Run defense,323,Rushing TDs allowed,15,21
 2026|regular|NO|323,2026,regular,NO,Run defense,323,Rushing TDs allowed,19,28
-2026|regular|NYG|323,2026,regular,NYG,Run defense,323,Rushing TDs allowed,10,7
+2026|regular|NYG|323,2026,regular,NYG,Run defense,323,Rushing TDs allowed,10,8
 2026|regular|NYJ|323,2026,regular,NYJ,Run defense,323,Rushing TDs allowed,14,20
 2026|regular|PHI|323,2026,regular,PHI,Run defense,323,Rushing TDs allowed,12,13
-2026|regular|PIT|323,2026,regular,PIT,Run defense,323,Rushing TDs allowed,10,7
+2026|regular|PIT|323,2026,regular,PIT,Run defense,323,Rushing TDs allowed,10,8
 2026|regular|SEA|323,2026,regular,SEA,Run defense,323,Rushing TDs allowed,9,4
 2026|regular|SF|323,2026,regular,SF,Run defense,323,Rushing TDs allowed,6,2
 2026|regular|TB|323,2026,regular,TB,Run defense,323,Rushing TDs allowed,12,13
 2026|regular|TEN|323,2026,regular,TEN,Run defense,323,Rushing TDs allowed,21,31
-2026|regular|WAS|323,2026,regular,WAS,Run defense,323,Rushing TDs allowed,10,7
+2026|regular|WAS|323,2026,regular,WAS,Run defense,323,Rushing TDs allowed,9,4
 2026|regular|ARI|324,2026,regular,ARI,Run defense,324,Big runs (10+ yds) allowed,8.2%,11
 2026|regular|ATL|324,2026,regular,ATL,Run defense,324,Big runs (10+ yds) allowed,11.9%,31
 2026|regular|BAL|324,2026,regular,BAL,Run defense,324,Big runs (10+ yds) allowed,6.5%,4
@@ -18311,8 +18311,8 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|CHI|324,2026,regular,CHI,Run defense,324,Big runs (10+ yds) allowed,9.3%,17
 2026|regular|CIN|324,2026,regular,CIN,Run defense,324,Big runs (10+ yds) allowed,11.2%,28
 2026|regular|CLE|324,2026,regular,CLE,Run defense,324,Big runs (10+ yds) allowed,13.9%,32
-2026|regular|DAL|324,2026,regular,DAL,Run defense,324,Big runs (10+ yds) allowed,10.6%,26
-2026|regular|DEN|324,2026,regular,DEN,Run defense,324,Big runs (10+ yds) allowed,9.7%,20
+2026|regular|DAL|324,2026,regular,DAL,Run defense,324,Big runs (10+ yds) allowed,10.4%,26
+2026|regular|DEN|324,2026,regular,DEN,Run defense,324,Big runs (10+ yds) allowed,9.7%,21
 2026|regular|DET|324,2026,regular,DET,Run defense,324,Big runs (10+ yds) allowed,8.1%,10
 2026|regular|GB|324,2026,regular,GB,Run defense,324,Big runs (10+ yds) allowed,9.4%,18
 2026|regular|HOU|324,2026,regular,HOU,Run defense,324,Big runs (10+ yds) allowed,8.0%,9
@@ -18326,19 +18326,19 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|MIN|324,2026,regular,MIN,Run defense,324,Big runs (10+ yds) allowed,10.3%,25
 2026|regular|NE|324,2026,regular,NE,Run defense,324,Big runs (10+ yds) allowed,9.9%,22
 2026|regular|NO|324,2026,regular,NO,Run defense,324,Big runs (10+ yds) allowed,10.2%,24
-2026|regular|NYG|324,2026,regular,NYG,Run defense,324,Big runs (10+ yds) allowed,9.9%,21
+2026|regular|NYG|324,2026,regular,NYG,Run defense,324,Big runs (10+ yds) allowed,9.6%,20
 2026|regular|NYJ|324,2026,regular,NYJ,Run defense,324,Big runs (10+ yds) allowed,9.3%,16
 2026|regular|PHI|324,2026,regular,PHI,Run defense,324,Big runs (10+ yds) allowed,8.8%,15
 2026|regular|PIT|324,2026,regular,PIT,Run defense,324,Big runs (10+ yds) allowed,7.3%,7
-2026|regular|SEA|324,2026,regular,SEA,Run defense,324,Big runs (10+ yds) allowed,5.5%,3
+2026|regular|SEA|324,2026,regular,SEA,Run defense,324,Big runs (10+ yds) allowed,5.5%,2
 2026|regular|SF|324,2026,regular,SF,Run defense,324,Big runs (10+ yds) allowed,4.4%,1
 2026|regular|TB|324,2026,regular,TB,Run defense,324,Big runs (10+ yds) allowed,8.8%,14
 2026|regular|TEN|324,2026,regular,TEN,Run defense,324,Big runs (10+ yds) allowed,8.5%,12
-2026|regular|WAS|324,2026,regular,WAS,Run defense,324,Big runs (10+ yds) allowed,5.5%,2
+2026|regular|WAS|324,2026,regular,WAS,Run defense,324,Big runs (10+ yds) allowed,5.5%,3
 2026|regular|ARI|325,2026,regular,ARI,Run defense,325,Runs stuffed,17.5%,28
 2026|regular|ATL|325,2026,regular,ATL,Run defense,325,Runs stuffed,19.4%,21
 2026|regular|BAL|325,2026,regular,BAL,Run defense,325,Runs stuffed,23.3%,5
-2026|regular|BUF|325,2026,regular,BUF,Run defense,325,Runs stuffed,20.1%,17
+2026|regular|BUF|325,2026,regular,BUF,Run defense,325,Runs stuffed,20.1%,18
 2026|regular|CAR|325,2026,regular,CAR,Run defense,325,Runs stuffed,19.1%,23
 2026|regular|CHI|325,2026,regular,CHI,Run defense,325,Runs stuffed,22.1%,8
 2026|regular|CIN|325,2026,regular,CIN,Run defense,325,Runs stuffed,23.8%,4
@@ -18352,13 +18352,13 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|JAX|325,2026,regular,JAX,Run defense,325,Runs stuffed,21.4%,11
 2026|regular|KC|325,2026,regular,KC,Run defense,325,Runs stuffed,21.4%,9
 2026|regular|LA|325,2026,regular,LA,Run defense,325,Runs stuffed,21.4%,10
-2026|regular|LAC|325,2026,regular,LAC,Run defense,325,Runs stuffed,17.7%,27
+2026|regular|LAC|325,2026,regular,LAC,Run defense,325,Runs stuffed,17.8%,27
 2026|regular|LV|325,2026,regular,LV,Run defense,325,Runs stuffed,18.8%,25
 2026|regular|MIA|325,2026,regular,MIA,Run defense,325,Runs stuffed,19.5%,20
 2026|regular|MIN|325,2026,regular,MIN,Run defense,325,Runs stuffed,20.1%,19
 2026|regular|NE|325,2026,regular,NE,Run defense,325,Runs stuffed,20.8%,13
 2026|regular|NO|325,2026,regular,NO,Run defense,325,Runs stuffed,14.3%,32
-2026|regular|NYG|325,2026,regular,NYG,Run defense,325,Runs stuffed,22.1%,7
+2026|regular|NYG|325,2026,regular,NYG,Run defense,325,Runs stuffed,22.2%,7
 2026|regular|NYJ|325,2026,regular,NYJ,Run defense,325,Runs stuffed,15.2%,31
 2026|regular|PHI|325,2026,regular,PHI,Run defense,325,Runs stuffed,18.7%,26
 2026|regular|PIT|325,2026,regular,PIT,Run defense,325,Runs stuffed,23.8%,3
@@ -18366,4 +18366,4 @@ key,season,scope,team,side,ord,stat,value,rank
 2026|regular|SF|325,2026,regular,SF,Run defense,325,Runs stuffed,18.9%,24
 2026|regular|TB|325,2026,regular,TB,Run defense,325,Runs stuffed,24.4%,2
 2026|regular|TEN|325,2026,regular,TEN,Run defense,325,Runs stuffed,20.3%,15
-2026|regular|WAS|325,2026,regular,WAS,Run defense,325,Runs stuffed,20.1%,18
+2026|regular|WAS|325,2026,regular,WAS,Run defense,325,Runs stuffed,20.2%,17
